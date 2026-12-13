@@ -95,4 +95,31 @@ function saveRoom(){download('mon-projet-deco.json',JSON.stringify({items:roomIt
 materials.push('Toile sur châssis','Plexiglass','Adhésif décoratif');Object.assign(rates,{'Toile sur châssis':[34.9,49.9,69.9,89.9,119.9,179.9],'Plexiglass':[49.9,79.9,109.9,149.9,199.9,299.9],'Adhésif décoratif':[14.9,21.9,32.9,39.9,59.9,89.9]});Object.assign(desc,{'Toile sur châssis':'Toile montée · tarif à confirmer','Plexiglass':'Effet profondeur · tarif à confirmer','Adhésif décoratif':'Surface plane · tarif à confirmer'});
 const oldRender=render;render=function(){let route=location.hash.slice(1).split('?')[0];if(!['papiers','studio','interieur'].includes(route)&&!route.startsWith('papier/'))return oldRender();$('#header').classList.remove('menuopen');activeUpload=null;config=null;if(route==='papiers'){app.innerHTML=wallPage();showWalls()}else if(route==='studio')app.innerHTML=studioPage();else if(route==='interieur'){app.innerHTML=roomPage();roomDraw()}else{app.innerHTML=wallDetail(route.split('/')[1]);if($('#walltexture'))wallCalc()}update();window.scrollTo(0,0)};window.removeEventListener('hashchange',oldRender);window.addEventListener('hashchange',render);render();
 
+
+/* Catalogue public : chargement automatique, sans intervention dans les réglages. */
+let publicLoading=false,publicDone=false,publicErrors=0;
+function refreshPublicCatalogue(){if(document.querySelector('#results'))listProducts();let n=document.querySelector('#publiccatalogstatus');if(n)n.textContent=products().length+' œuvres référencées'+(publicLoading?' · enrichissement en cours…':publicErrors?' · certaines sources indisponibles':'');}
+const previousCatalog=catalog;
+catalog=function(params){return previousCatalog(params).replace('<div id="results"></div>','<p id="publiccatalogstatus" role="status" class="small muted" style="margin-bottom:16px"></p><div id="results"></div>')};
+async function autoPublicCatalogue(){
+if(publicLoading||publicDone)return;publicLoading=true;refreshPublicCatalogue();
+let seen=new Set(products().map(p=>p.id)),seenImg=new Set(products().map(p=>p.img));
+function accept(p){if(!valid(p)||seen.has(p.id)||seenImg.has(p.img))return;seen.add(p.id);seenImg.add(p.img);imported.push(p)}
+try{let response=await fetch('./catalogue-public.json');if(response.ok){let data=await response.json();if(Array.isArray(data))for(let p of data)accept(p)}}catch{}
+refreshPublicCatalogue();
+if(seen.size<5000){
+let jobs=[];for(let i=0;i<terms.length;i++)for(let q of terms[i].slice(0,4))jobs.push([i,q]);
+for(let page=1;page<=4&&seen.size<5000;page++){
+for(let j=0;j<jobs.length&&seen.size<5000;j+=2){
+await Promise.all(jobs.slice(j,j+2).map(async ([c,q])=>{try{let u=new URL('https://api.artic.edu/api/v1/artworks/search');u.searchParams.set('q',q);u.searchParams.set('query[term][is_public_domain]','true');u.searchParams.set('limit','100');u.searchParams.set('page',String(page));u.searchParams.set('fields','id,title,artist_title,date_display,image_id,is_public_domain');let d=await museumJSON(u);for(let p of d.data||[]){if(seen.size>=5000)break;accept(fromAIC(p,c))}}catch{publicErrors++}}));
+refreshPublicCatalogue();await cacheCatalogue();if(publicErrors>=8&&seen.size<100)break;await pause(400);
+}
+if(publicErrors>=8&&seen.size<100)break;
+}
+}
+publicLoading=false;publicDone=true;refreshPublicCatalogue();
+}
+function publicGalleryRoute(){if(location.hash.startsWith('#catalogue')){refreshPublicCatalogue();autoPublicCatalogue()}}
+window.addEventListener('hashchange',publicGalleryRoute);publicGalleryRoute();
+
 </script></body></html>
