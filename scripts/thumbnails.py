@@ -6,7 +6,7 @@ data=json.loads(Path('catalogue-public.json').read_text())
 curated=json.loads(re.search(r'const curated=(\[\{.*?\}\]); const products=',Path('index.html').read_text(),re.S).group(1))
 groups={}
 for p in data: groups.setdefault(p['cat'],[]).append(p)
-selection=curated[:]
+selection=sorted(curated, key=lambda p: not p['id'].startswith('cin-'))
 for group in groups.values(): selection.extend(group[:25])
 def fetch(url):
     req=urllib.request.Request(url,headers={'User-Agent':'MaisonDuTirage/1.0 (public domain art catalogue)','Accept':'image/*, application/json'})
