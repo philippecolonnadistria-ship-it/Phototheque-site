@@ -16,15 +16,28 @@ def query(c,q,page):
             root='https://www.artic.edu/iiif/2/'+p['image_id']
             out.append(dict(id='m'+str(p['id']),title=p['title'],artist=p.get('artist_title') or 'Artiste non renseigné',date=p.get('date_display') or '',cat=CATS[c],img=root+'/full/843,/0/default.jpg',hd=root+'/full/full/0/default.jpg',source='https://www.artic.edu/artworks/'+str(p['id']),museum='Art Institute of Chicago',license='CC0 1.0',licenseUrl='https://creativecommons.org/publicdomain/zero/1.0/',status='Domaine public indiqué par API ; fichier à contrôler',demo=False))
     except Exception as e: print(q,page,e,flush=True)
+    try:
+        data=get('https://openaccess-api.clevelandart.org/api/artworks/',{'q':q,'cc0':1,'has_image':1,'limit':100,'skip':(page-1)*100})
+        for p in data:
+            images=p.get('images') or {}
+            web=images.get('web') or {}
+            hd=images.get('full') or images.get('print') or {}
+            if p.get('share_license_status')!='CC0' or not web.get('url') or not hd.get('url'): continue
+            accession=p['accession_number']
+            out.append(dict(id='c'+accession,title=p['title'],artist=' · '.join(x.get('description') or x.get('name') or '' for x in p.get('creators',[])) or 'Artiste non renseigné',date=p.get('creation_date') or '',cat=CATS[c],img=web['url'],hd=hd['url'],source='https://www.clevelandart.org/art/'+accession,museum='Cleveland Museum of Art',license='CC0 1.0',licenseUrl='https://creativecommons.org/publicdomain/zero/1.0/',status='CC0 indiqué par API ; fichier à contrôler',demo=False))
+    except Exception as e: print('Cleveland',q,page,e,flush=True)
     return out
-for page in range(1,7):
+seen_images={p['img'] for p in items.values()}
+for page in range(1,13):
     jobs=[(c,q,page) for c,qs in enumerate(TERMS) for q in qs]
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
         for batch in pool.map(lambda x:query(*x),jobs):
             for p in batch:
-                if len(items)<5000: items.setdefault(p['id'],p)
+                if len(items)<20000 and p['id'] not in items and p['img'] not in seen_images:
+                    items[p['id']]=p
+                    seen_images.add(p['img'])
             time.sleep(.25)
     print('Notices:',len(items),flush=True)
-    if len(items)>=5000: break
+    if len(items)>=20000: break
 if not items: raise RuntimeError('Aucune notice reçue')
 path.write_text(json.dumps(list(items.values()),ensure_ascii=False),encoding='utf-8')
