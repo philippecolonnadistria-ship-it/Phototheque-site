@@ -10,7 +10,7 @@ def classify(p):
     if match(r'^\s*(jar|vase|bowl|cup|amphora|alabastron|aryballos|amphoriskos|oinochoe|pyxis|kantharos|pitcher|dish|plate|saucer|teapot|fragment|figurine|statuette|coin|ring|necklace|bracelet|chair|table|cabinet|textile fragment|bottle|ewer|bead|seal|sword|helmet|box|basket|container|vessel|doll|miniature room)\b',t): return None
     if match(r'\b(corsica|corse|ajaccio|bastia|calvi|corte|sanguinaires|porto-vecchio|ile-rousse|bonifacio)\b',t):
         if match(r'\b(map|carte|atlas|plan of)\b',t): return 'Cartographie'
-        if match(r'\b(corsica|corse|ajaccio|bastia|sanguinaires|porto-vecchio|ile-rousse)\b',t) or match(r'\b(view|port|harbor|harbour|vue|citadel|citadelle|bay|baie)\b',t): return 'Corse rétro'
+        if match(r'\b(view|port|harbor|harbour|vue|citadel|citadelle|bay|baie|island|ile|landscape|paysage|village|street|rue|coast|cote|town|city|ville|photograph|photographie)\b',t): return 'Corse rétro'
     if match(r'\b(map of|map showing|atlas|carte de|world map|city plan|plan of the city|cartographic)\b',t): return 'Cartographie'
     if match(r'\b(hokusai|hiroshige|utamaro|kuniyoshi|kunisada|shunsho|kiyonaga|harunobu|sharaku|eisen|toyokuni|yoshitoshi|shinsui|hasui|koson)\b',a) or match(r'\b(ukiyo-e|edo period|japanese woodblock)\b',t): return 'Art japonais'
     if match(r'\b(redoute|georg dionysius ehret|maria sibylla merian)\b',a) or match(r'\b(botanical|rosa [a-z]+|orchid|passiflora|tulip|lily|iris|flower study|flower studies|plant study|herbarium|botanique)\b',t): return 'Botanique'
