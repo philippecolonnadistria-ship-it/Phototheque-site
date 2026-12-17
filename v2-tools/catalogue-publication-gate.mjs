@@ -15,11 +15,18 @@ export function publicationErrors(work) {
   return [...new Set(errors)];
 }
 export function validateCatalogue(works, minimum=100) {
-  const ids=new Set(), rejected=[];
+  const ids=new Set(), sources=new Set(), rejected=[];
   for (const work of works) {
     const errors=publicationErrors(work);
     if (ids.has(work?.id)) errors.push('duplicate id');
     ids.add(work?.id);
+    // Canonical institutional record URL, ignoring query and fragment.
+    try {
+      const url = new URL(work.sourceUrl);
+      const key = url.origin + url.pathname.replace(/\/+$/, '');
+      if (sources.has(key)) errors.push('duplicate institutional source');
+      sources.add(key);
+    } catch { /* malformed URL already rejected */ }
     if(errors.length) rejected.push({id:work?.id,errors});
   }
   return {ready:works.length>=minimum && rejected.length===0,count:works.length,rejected};
