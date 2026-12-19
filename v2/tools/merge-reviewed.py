@@ -1,7 +1,6 @@
 """Merge reviewed JSON candidates and image audit evidence; no network or publication.
 Usage: python merge-reviewed.py reviewed.json audit.json output.json
-Audit input is an array of {id,image_url,decoded,width,height}; adapt explicitly
-if the audit exporter uses a different schema. Never infer rights or geography.
+Audit input is an array of {id,image_url,ok,width,height} from audit-image-decode.py. Never infer rights or geography.
 """
 import json
 import sys
@@ -27,7 +26,7 @@ def merge(rows, audits):
                 and all(isinstance(r.get(k), str) and r[k].strip()
                         for k in ("title_fr", "title_original", "rights_source", "source_url"))
                 and str(r.get("image_url", "")).startswith("https://")
-                and a.get("decoded") is True
+                and a.get("ok") is True
                 and type(a.get("width")) is int and a["width"] > 0
                 and type(a.get("height")) is int and a["height"] > 0):
             continue
