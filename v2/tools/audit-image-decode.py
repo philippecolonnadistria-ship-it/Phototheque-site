@@ -1,54 +1,93 @@
-"""La Fifoutheque: full preview decoding, not rights or print approval.
+"""La Fifoutheque: audit des aperçus AIC et CMA, hors publication.
 Usage: python audit-image-decode.py candidates.json report.json
-Requires Pillow (local dependency only). No automatic publication.
+Tests locaux: python audit-image-decode.py --self-test
+Dépendance: Pillow. Aucune validation des droits ou du fichier maître.
 """
-import io, json, re, sys, time, urllib.request
+import hashlib, io, json, re, sys, time, urllib.request, unittest
 from datetime import datetime, timezone
 from PIL import Image
 
-PATTERN = re.compile(r"https://www\.artic\.edu/iiif/2/[a-fA-F0-9-]+/full/843,/0/default\.jpg")
+AIC = re.compile(r'https://www\.artic\.edu/iiif/2/[a-fA-F0-9-]+/full/(?:400|843),/0/default\.jpg')
+CMA = re.compile(r'https://openaccess-cdn\.clevelandart\.org/([A-Za-z0-9][A-Za-z0-9.-]*)/\1_web\.jpg')
 MAX_BYTES = 12 * 1024 * 1024
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
 
+def supported(url):
+    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url))
+
+def decode(data):
+    if len(data) > MAX_BYTES:
+        raise ValueError('Preview exceeds size limit')
+    with Image.open(io.BytesIO(data)) as im:
+        if im.format != 'JPEG':
+            raise ValueError('Not JPEG')
+        im.verify()
+    with Image.open(io.BytesIO(data)) as im:
+        im.load()
+        w, h = im.size
+    return {'ok': True, 'width': w, 'height': h, 'bytes': len(data),
+            'sha256': hashlib.sha256(data).hexdigest()}
+
 def audit(url):
-    if not isinstance(url, str) or not PATTERN.fullmatch(url):
-        return {"ok": False, "error": "Unsupported preview URL"}
+    if not supported(url):
+        return {'ok': False, 'error': 'Unsupported preview URL'}
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "La Fifoutheque preview audit"})
+        req = urllib.request.Request(url, headers={'User-Agent': 'La Fifoutheque preview audit'})
         with urllib.request.build_opener(NoRedirect()).open(req, timeout=20) as res:
-            if res.status != 200 or res.headers.get_content_type() != "image/jpeg":
-                raise ValueError("Unexpected HTTP status or MIME")
+            if res.status != 200 or res.headers.get_content_type() != 'image/jpeg':
+                raise ValueError('Unexpected HTTP status or MIME')
             data = res.read(MAX_BYTES + 1)
-        if len(data) > MAX_BYTES:
-            raise ValueError("Preview exceeds size limit")
-        with Image.open(io.BytesIO(data)) as im:
-            if im.format != "JPEG":
-                raise ValueError("Not JPEG")
-            im.verify()
-        with Image.open(io.BytesIO(data)) as im:
-            im.load()
-            w, h = im.size
-        return {"ok": True, "width": w, "height": h, "bytes": len(data)}
+        return decode(data)
     except Exception as exc:
-        return {"ok": False, "error": str(exc)}
+        return {'ok': False, 'error': str(exc)}
 
 def main():
-    with open(sys.argv[1], encoding="utf-8") as f:
+    with open(sys.argv[1], encoding='utf-8') as f:
         rows = json.load(f)
     if not isinstance(rows, list):
-        raise ValueError("Expected catalogue array")
+        raise ValueError('Expected catalogue array')
     report = []
     for row in rows:
-        url = row.get("image_url")
-        report.append({"id": row.get("id"), "image_url": url,
-                       "checked_at": datetime.now(timezone.utc).isoformat(), **audit(url)})
+        url = row.get('image_url')
+        report.append({'id': row.get('id'), 'image_url': url,
+                       'checked_at': datetime.now(timezone.utc).isoformat(), **audit(url)})
         time.sleep(1)
-    with open(sys.argv[2], "w", encoding="utf-8") as f:
+    with open(sys.argv[2], 'x', encoding='utf-8') as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
-    return 0 if report and all(r["ok"] for r in report) else 1
+    return 0 if report and all(r['ok'] for r in report) else 1
 
-if __name__ == "__main__":
+class Tests(unittest.TestCase):
+    def test_aic(self):
+        self.assertTrue(supported('https://www.artic.edu/iiif/2/abcd-1234/full/843,/0/default.jpg'))
+    def test_cma(self):
+        self.assertTrue(supported('https://openaccess-cdn.clevelandart.org/1998.78.14/1998.78.14_web.jpg'))
+    def test_reject(self):
+        for u in ['http://openaccess-cdn.clevelandart.org/1998.78.14/1998.78.14_web.jpg',
+                  'https://openaccess-cdn.clevelandart.org/1998.78.14/other_web.jpg',
+                  'https://openaccess-cdn.clevelandart.org/1998.78.14/1998.78.14_print.jpg',
+                  'https://openaccess-cdn.clevelandart.org.evil.test/1/1_web.jpg',
+                  'https://openaccess-cdn.clevelandart.org/1/1_web.jpg?x=1', None]:
+            self.assertFalse(supported(u))
+    def test_decode(self):
+        buf = io.BytesIO()
+        Image.new('RGB', (32, 24)).save(buf, format='JPEG')
+        data = buf.getvalue()
+        result = decode(data)
+        self.assertEqual((result['width'], result['height']), (32, 24))
+        self.assertEqual(result['sha256'], hashlib.sha256(data).hexdigest())
+    def test_invalid(self):
+        with self.assertRaises(Exception):
+            decode(b'<html>not an image</html>')
+    def test_truncated(self):
+        buf = io.BytesIO()
+        Image.new('RGB', (32, 24)).save(buf, format='JPEG')
+        with self.assertRaises(Exception):
+            decode(buf.getvalue()[:-20])
+
+if __name__ == '__main__':
+    if sys.argv[1:] == ['--self-test']:
+        unittest.main(argv=[sys.argv[0]])
     sys.exit(main())
