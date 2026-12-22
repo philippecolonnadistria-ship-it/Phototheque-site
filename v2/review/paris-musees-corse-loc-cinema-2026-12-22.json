@@ -1,0 +1,268 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-22",
+  "status": "review-only",
+  "method": "Notices et trois manifestes IIIF institutionnels consultés le 22 décembre 2026 ; droits CC0 de chaque canvas Paris Musées explicitement documentés. Les liens de reproduction LOC restent des identifiants de ressource et non des images directes.",
+  "network": "DNS local AIC indisponible ; API AIC 21720 inaccessible via web ; trois manifestes Paris Musées accessibles via web, tentative miniature Ajaccio non accessible. Aucun téléchargement décodé.",
+  "tests": {
+    "unit": "non exécutés",
+    "browser_local": "non exécuté",
+    "browser_public": "non exécuté"
+  },
+  "counts": {
+    "records": 8,
+    "dimensions_verified": 8,
+    "rights_verified": 3,
+    "image_verified": 0,
+    "promoted": 0
+  },
+  "records": [
+    {
+      "id": "parismusees-160021211",
+      "institution": "Paris Musées — Petit Palais",
+      "accession": "PPD3577",
+      "title_fr": "Ajaccio",
+      "title_original": "Ajaccio",
+      "title_fr_reviewed": true,
+      "artist": "Henry Brokman",
+      "date": "1920",
+      "category": "Corse",
+      "geography": "Corse — Ajaccio",
+      "geography_verified": true,
+      "geography_evidence": "Ajaccio explicitement indexé comme lieu représenté, indépendamment du lieu d'exécution.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+      "original_dimensions": "13.3 × 9 cm (largeur × hauteur, œuvre seule)",
+      "dimensions_verified": true,
+      "dimensions_cm": {
+        "width": 13.3,
+        "height": 9
+      },
+      "rights": "CC0 1.0",
+      "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_verified": true,
+      "rights_evidence": {
+        "manifest": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+        "scope": "Image du canvas, déclaration CC0 explicite par le musée",
+        "checkedAt": "2026-12-22",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris"
+      },
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/47572-2.jpg?itok=laRnaP-K",
+      "image_master_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/47572-2.jpg?itok=duM_8Nbm",
+      "image_master_pixels_reported": {
+        "width": 2910,
+        "height": 2160
+      },
+      "image_verified": false,
+      "image_check_note": "URL de miniature et ressource JPEG extraites du manifeste institutionnel ; pas de décodage ni contrôle de disponibilité réussi.",
+      "print_note": "Dimensions du canvas déclarées, non mesurées sur le fichier."
+    },
+    {
+      "id": "parismusees-160051383",
+      "institution": "Paris Musées — Petit Palais",
+      "accession": null,
+      "title_fr": "Corte, matinée",
+      "title_original": "Corte, matinée",
+      "title_fr_reviewed": true,
+      "artist": "Alexandre Nozal",
+      "date": "1903-04-24",
+      "category": "Corse",
+      "geography": "Corse — Corte",
+      "geography_verified": true,
+      "geography_evidence": "Titre, inscription datée et description iconographique du paysage corse.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+      "original_dimensions": "27.6 × 21.9 cm (largeur × hauteur, œuvre seule)",
+      "dimensions_verified": true,
+      "dimensions_cm": {
+        "width": 27.6,
+        "height": 21.9
+      },
+      "rights": "CC0 1.0",
+      "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_verified": true,
+      "rights_evidence": {
+        "manifest": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+        "scope": "Image du canvas, déclaration CC0 explicite par le musée",
+        "checkedAt": "2026-12-22",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris"
+      },
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=OR811bmt",
+      "image_master_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=4HrOHf3Z",
+      "image_master_pixels_reported": {
+        "width": 3000,
+        "height": 1251
+      },
+      "image_verified": false,
+      "image_check_note": "URL de miniature et ressource JPEG extraites du manifeste institutionnel ; pas de décodage ni contrôle de disponibilité réussi.",
+      "print_note": "Le ratio du canvas diffère du ratio de l’œuvre : vérifier cadrage et contenu de la reproduction avant impression."
+    },
+    {
+      "id": "parismusees-160023174",
+      "institution": "Paris Musées — Petit Palais",
+      "accession": "PPD2047",
+      "title_fr": "Entrée du couvent de Bastia",
+      "title_original": "Entrée du couvent de Bastia",
+      "title_fr_reviewed": true,
+      "artist": "Lucien J. Simon",
+      "date": null,
+      "category": "Corse",
+      "geography": "Corse — Bastia",
+      "geography_verified": true,
+      "geography_evidence": "Lieu représenté explicitement nommé par le titre de la notice ; pas de déduction du lieu de production.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/entree-du-couvent-de-bastia",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160023174/manifest",
+      "original_dimensions": "100.2 × 73.8 cm (largeur × hauteur, œuvre seule)",
+      "dimensions_verified": true,
+      "dimensions_cm": {
+        "width": 100.2,
+        "height": 73.8
+      },
+      "rights": "CC0 1.0",
+      "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_verified": true,
+      "rights_evidence": {
+        "manifest": "https://apicollections.parismusees.paris.fr/iiif/160023174/manifest",
+        "scope": "Image du canvas, déclaration CC0 explicite par le musée",
+        "checkedAt": "2026-12-22",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris"
+      },
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/aze_ppd02047_001.jpg?itok=33gbmAbS",
+      "image_master_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd02047_001.jpg?itok=33uqWh-y",
+      "image_master_pixels_reported": {
+        "width": 2955,
+        "height": 2160
+      },
+      "image_verified": false,
+      "image_check_note": "URL de miniature et ressource JPEG extraites du manifeste institutionnel ; pas de décodage ni contrôle de disponibilité réussi.",
+      "print_note": "Dimensions du canvas déclarées, non mesurées sur le fichier."
+    },
+    {
+      "id": "loc-2008680364",
+      "institution": "Library of Congress",
+      "title_fr": "La veuve du marin",
+      "title_original": "La veuve du marin",
+      "title_fr_reviewed": true,
+      "artist": "Candido Aragonese Faria",
+      "date": "1907",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/item/2008680364/",
+      "original_dimensions": "117,5 × 158 cm (affiche) ; 122 × 162 cm (feuille), ordre de la notice",
+      "dimensions_verified": true,
+      "digital_resource_urls": [
+        "https://hdl.loc.gov/loc.pnp/cph.3g13895",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13896"
+      ],
+      "image_url": null,
+      "image_verified": false,
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/item/2008680364/",
+      "rights_advisory": "Aucune restriction de publication connue aux États-Unis ; droits hors États-Unis à vérifier.",
+      "rights_note": "Avis institutionnel distinct d'une licence CC0 ; examen des droits en France requis.",
+      "editorial_note": "Deux numérisations gauche/droite : ne pas assimiler une moitié à une affiche complète."
+    },
+    {
+      "id": "loc-2004671446",
+      "institution": "Library of Congress",
+      "title_fr": "Les stratagèmes de l'amour",
+      "title_original": "Love's stratagem",
+      "title_fr_reviewed": true,
+      "artist": null,
+      "date": "1909",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/item/2004671446/",
+      "original_dimensions": "101,8 × 68 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "digital_resource_urls": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.05539"
+      ],
+      "image_url": null,
+      "image_verified": false,
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/item/2004671446/",
+      "rights_advisory": "Aucune restriction de publication connue.",
+      "rights_note": "Avis institutionnel distinct d'une licence CC0 ; examen des droits en France requis.",
+      "editorial_note": "Traduction éditoriale ; vérifier le titre français de distribution si disponible."
+    },
+    {
+      "id": "loc-2013648050",
+      "institution": "Library of Congress",
+      "title_fr": "Quo Vadis — Vinitius courtise Lygie",
+      "title_original": "Quo Vadis Vinitius makes love to Lygia.",
+      "title_fr_reviewed": true,
+      "artist": null,
+      "date": "1913",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/item/2013648050/",
+      "original_dimensions": "56 × 35 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "digital_resource_urls": [
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03725"
+      ],
+      "image_url": null,
+      "image_verified": false,
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/item/2013648050/",
+      "rights_advisory": "Aucune restriction de publication connue.",
+      "rights_note": "Avis institutionnel distinct d'une licence CC0 ; examen des droits en France requis.",
+      "editorial_note": "Titre français descriptif."
+    },
+    {
+      "id": "loc-2007676115",
+      "institution": "Library of Congress",
+      "title_fr": "Le spectacle de cinéma Pastime",
+      "title_original": "The Pastime moving picture show",
+      "title_fr_reviewed": true,
+      "artist": null,
+      "date": "1913",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/item/2007676115/",
+      "original_dimensions": "76 × 58 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "digital_resource_urls": [
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03750"
+      ],
+      "image_url": null,
+      "image_verified": false,
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/item/2007676115/",
+      "rights_advisory": "Aucune restriction de publication connue.",
+      "rights_note": "Avis institutionnel distinct d'une licence CC0 ; examen des droits en France requis.",
+      "editorial_note": "Affiche publicitaire pour une projection, pas une affiche de film identifié."
+    },
+    {
+      "id": "loc-2003689462",
+      "institution": "Library of Congress",
+      "title_fr": "La grande merveille d'Edison : le Vitascope",
+      "title_original": "Edison's greatest marvel--The Vitascope",
+      "title_fr_reviewed": true,
+      "artist": null,
+      "date": "1896",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/item/2003689462/",
+      "original_dimensions": "73 × 97 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "digital_resource_urls": [
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.05943"
+      ],
+      "image_url": null,
+      "image_verified": false,
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/item/2003689462/",
+      "rights_advisory": "Aucune restriction de publication connue.",
+      "rights_note": "Avis institutionnel distinct d'une licence CC0 ; examen des droits en France requis.",
+      "editorial_note": "Affiche de projection ; ne pas déduire le format standard d'un pays."
+    }
+  ]
+}
