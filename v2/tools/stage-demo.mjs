@@ -1,0 +1,65 @@
+// La Fifoutheque — préparer un répertoire statique minimal pour recette locale.
+// Ne publie rien. N'exécute aucun workflow. Node.js, sans dépendance.
+// node v2/tools/stage-demo.mjs --self-test
+// node v2/tools/stage-demo.mjs /chemin/vers/repertoire-neuf
+import {readFileSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {resolve,dirname,join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+function prepareCatalogue(rows,minimum=100){
+  if(!Array.isArray(rows)||!Number.isSafeInteger(minimum)||minimum<1||rows.length<minimum)throw Error('Palier non atteint');
+  const str=x=>typeof x==='string'&&x.trim().length>0;
+  const url=x=>typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s#]*)?(?:#[^\s]*)?$/i.test(x)&&!x.includes('\\');
+  const canon=x=>x.split(/[?#]/)[0].replace(/\/+$/,'');
+  const ids=new Set(),sources=new Set(),images=new Set(),hashes=new Set();
+  return rows.map(r=>{
+    if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
+    const a=r.image_audit;
+    if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
+    if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)))throw Error('Lieu non documenté');
+    for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,canon(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
+    const fields=['id','title_fr','title_original','artist','institution','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence'];
+    const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
+    out.image_audit={bytes:a.bytes,sha256:a.sha256,checked_at:a.checked_at};
+    return out;
+  });
+}
+function selfTest(){
+ const r={id:'a',title_fr:'Titre',title_original:'Title',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
+ const reject=(rows,n=1)=>{try{prepareCatalogue(rows,n);return false}catch{return true}};
+ const cases=[
+ ()=>prepareCatalogue([r],1).length===1,
+ ()=>!Object.hasOwn(prepareCatalogue([r],1)[0],'internal_note'),
+ ()=>reject([r],100),
+ ()=>reject([{...r,image_verified:false}]),
+ ()=>reject([{...r,rights_verified:false}]),
+ ()=>reject([{...r,image_audit:null}]),
+ ()=>reject([{...r,geography:'Corse'}]),
+ ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'}],2),
+ ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'?x=1',image_audit:{...r.image_audit,sha256:'b'.repeat(64)}}],2),
+ ()=>prepareCatalogue(Array.from({length:100},(_,i)=>({...r,id:String(i),source_url:'https://museum.example/'+i,image_url:'https://museum.example/'+i+'.jpg',image_audit:{...r.image_audit,sha256:i.toString(16).padStart(64,'0')}}))).length===100
+ ];
+ cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
+}
+export {prepareCatalogue};
+if(process.argv[2]==='--self-test'){console.log(selfTest()+' tests synthétiques réussis');}
+else if(process.argv.length===3){
+ const base=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+ const out=resolve(process.argv[2]);
+ if(out===base||out.startsWith(base+'/'))throw Error('Choisir un nouveau répertoire hors de v2');
+ const html=readFileSync(join(base,'index.html'),'utf8');
+ if(!html.includes('<title>La Fifoutheque</title>')||!html.includes('noindex,nofollow'))throw Error('Identité ou marquage démo absent');
+ const rows=prepareCatalogue(JSON.parse(readFileSync(join(base,'catalogue-validated.json'),'utf8')));
+ // mkdir sans recursive : refuse tout chemin existant, même vide.
+ mkdirSync(out);
+ try{
+  writeFileSync(join(out,'index.html'),html,{flag:'wx'});
+  writeFileSync(join(out,'catalogue-validated.json'),JSON.stringify(rows)+'\n',{flag:'wx'});
+ }catch(e){rmSync(out,{recursive:true,force:true});throw e;}
+ console.log(rows.length+' œuvres préparées dans deux fichiers. Aucun déploiement.');
+}else{console.error('Usage : stage-demo.mjs REPERTOIRE_NEUF | --self-test');process.exitCode=2;}
+// Journal 2026-12-23 : 10 tests synthétiques des fonctions exactes en moteur JS.
+// Exécution CLI Node et recette navigateur non réalisées. Catalogue validé absent.
+// DNS local AIC/CMA/GitHub indisponible, accès web aux endpoints d'œuvres refusé.
+// Politique CMA consultée : https://www.clevelandart.org/open-access
+// Documentation API CMA v4 désormais archivée, v5 à vérifier : https://openaccess-api.clevelandart.org/
+// Ce paquet exclut review/, tools/, anciens pipelines et données internes. Il ne rend pas les images distantes accessibles et ne constitue pas une autorisation de publier.
