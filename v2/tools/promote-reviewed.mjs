@@ -1,0 +1,92 @@
+// La Fifoutheque — promotion locale du catalogue, sans réseau ni déploiement.
+// Remplace pour la V2 le merge-reviewed.py historique (schéma incompatible).
+// Exécuter avec Node.js : node v2/tools/promote-reviewed.mjs --self-test
+// node v2/tools/promote-reviewed.mjs candidats.json audit.json v2/catalogue-validated.json
+// Le résultat ne sera écrit que si 100 fiches au moins passent les contrôles.
+// L'audit doit provenir du décodage des URL institutionnelles (audit-image-decode.py).
+// Les droits, les titres et les dimensions doivent être approuvés indépendamment.
+// L'absence de lieu représenté documenté n'empêche pas la promotion.
+// Aucun changement d'état de validation dans les fichiers sources.
+import {readFileSync,writeFileSync} from 'node:fs';
+function rowsOf(input) {
+  const rows=Array.isArray(input)?input:input?.records;
+  if(!Array.isArray(rows)||rows.some(r=>!r||typeof r!=='object'||Array.isArray(r))) throw Error('Tableau de fiches attendu');
+  return rows;
+}
+
+function nonempty(x){return typeof x==='string'&&x.trim().length>0;}
+
+function https(x){return typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s#]*)?(?:#[^\s]*)?$/i.test(x)&&!x.includes('\\');}
+
+function canonical(x){return https(x)?x.split(/[?#]/)[0].replace(/\/+$/,''):'';}
+
+function stamp(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|\+00:00)$/.test(x)&&Number.isFinite(Date.parse(x));}
+
+function promote(input,auditInput,minimum=100){
+  if(!Number.isSafeInteger(minimum)||minimum<1)throw Error('Seuil invalide');
+  const rows=rowsOf(input),audits=rowsOf(auditInput),evidence=new Map(),ids=new Map(),sources=new Map(),images=new Map(),hashes=new Map();
+  const inc=(m,k)=>{if(k)m.set(k,(m.get(k)||0)+1);};
+  for(const a of audits){
+    if(!nonempty(a.id)||!https(a.image_url))throw Error('Audit sans identité ou URL HTTPS');
+    const k=JSON.stringify([a.id,a.image_url]);
+    if(evidence.has(k))throw Error('Preuve dupliquée: '+a.id);
+    evidence.set(k,a);
+    if(a.ok===true&&typeof a.sha256==='string')inc(hashes,a.sha256.toLowerCase());
+  }
+  for(const r of rows){inc(ids,nonempty(r.id)?r.id.trim():'');inc(sources,canonical(r.source_url));inc(images,canonical(r.image_url));}
+  const accepted=[],rejected=[];
+  for(const r of rows){
+    const why=[];
+    if(!nonempty(r.id)||r.id!==r.id.trim()||ids.get(r.id)!==1)why.push('identifiant');
+    if(!nonempty(r.title_fr)||r.title_fr_reviewed!==true||!nonempty(r.title_original))why.push('titre');
+    if(!https(r.source_url)||sources.get(canonical(r.source_url))!==1)why.push('notice');
+    if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
+    if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
+    if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)))why.push('géographie');
+    if(!https(r.image_url)||images.get(canonical(r.image_url))!==1)why.push('URL image');
+    const a=evidence.get(JSON.stringify([r.id,r.image_url]));
+    if(!a||a.ok!==true||![a.width,a.height,a.bytes].every(n=>Number.isSafeInteger(n)&&n>0)||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||hashes.get(a.sha256.toLowerCase())!==1||!stamp(a.checked_at))why.push('décodage image');
+    if(why.length){rejected.push({id:r.id,why});continue;}
+    accepted.push({...r,image_verified:true,preview_width:a.width,preview_height:a.height,image_audit:{checked_at:a.checked_at,sha256:a.sha256,bytes:a.bytes}});
+  }
+  return {ready:accepted.length>=minimum,accepted,rejected};
+}
+
+function selfTest(){
+  const r={id:'a',title_fr:'Titre',title_fr_reviewed:true,title_original:'Title',rights_verified:true,rights_url:'https://museum.example/rights',source_url:'https://museum.example/1',original_dimensions:'10 × 20 cm',dimensions_verified:true,image_url:'https://museum.example/1.jpg'};
+  const a={id:'a',image_url:r.image_url,ok:true,width:843,height:600,bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T12:00:00Z'};
+  const b={...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'};
+  const ba={...a,id:'b',image_url:b.image_url,sha256:'b'.repeat(64)};
+  const cases=[
+    ['wrapped inputs and no invented location',()=>promote({records:[r]},{records:[a]},1).accepted.length===1],
+    ['initial minimum',()=>!promote([r],[a]).ready],
+    ['unverified rights rejected',()=>!promote([{...r,rights_verified:false}],[a],1).ready],
+    ['unreviewed French title rejected',()=>!promote([{...r,title_fr_reviewed:false}],[a],1).ready],
+    ['unverified dimensions rejected',()=>!promote([{...r,dimensions_verified:false}],[a],1).ready],
+    ['wrong image URL rejected',()=>!promote([r],[{...a,image_url:b.image_url}],1).ready],
+    ['missing hash rejected',()=>!promote([r],[{...a,sha256:undefined}],1).ready],
+    ['duplicate image bytes rejected',()=>promote([r,b],[a,{...ba,sha256:a.sha256}],1).accepted.length===0],
+    ['duplicate source rejected',()=>promote([r,{...b,source_url:r.source_url+'?x=1'}],[a,ba],1).accepted.length===0],
+    ['geography requires evidence',()=>!promote([{...r,geography:'Corse'}],[a],1).ready],
+    ['distinct images and notices accepted',()=>promote([r,b],[a,ba],2).ready],
+    ['100 distinct synthetic entries',()=>{const rows=Array.from({length:100},(_,i)=>({...r,id:String(i),source_url:'https://museum.example/'+i,image_url:'https://museum.example/'+i+'.jpg'}));const checks=rows.map((x,i)=>({...a,id:x.id,image_url:x.image_url,sha256:i.toString(16).padStart(64,'0')}));return promote(rows,checks).ready;}],
+    ['duplicates of audit records rejected',()=>{try{promote([r],[a,a],1);return false;}catch{return true;}}],
+    ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0]
+  ];
+  for(const [name,fn] of cases)if(!fn())throw Error('FAIL '+name);
+  return cases.length;
+}
+export {promote};
+if(process.argv[2]==='--self-test')console.log(selfTest()+' tests synthétiques réussis');
+else if(process.argv.length===5){
+ const result=promote(JSON.parse(readFileSync(process.argv[2],'utf8')),JSON.parse(readFileSync(process.argv[3],'utf8')));
+ console.log(JSON.stringify({ready:result.ready,accepted:result.accepted.length,rejected:result.rejected},null,2));
+ if(!result.ready)process.exitCode=1;
+ else writeFileSync(process.argv[4],JSON.stringify(result.accepted,null,2)+'\n',{encoding:'utf8',flag:'wx'});
+}else if(process.argv[1]?.endsWith('/promote-reviewed.mjs')){console.error('Arguments : candidats.json audit.json sortie.json');process.exitCode=2;}
+// Recette du 22 décembre 2026 : 14 tests des fonctions dans un moteur JS, données synthétiques.
+// Lot réel blob 68cc7ca99bb1c9ec603d7b4b0ae8361ea7ee7ad0 : 0 acceptée(s), 100 rejetée(s).
+// Motifs (non exclusifs) : {"droits":100,"décodage image":100,"dimensions":98}.
+// Aucun audit réel fourni : DNS local en échec sur IIIF, requêtes web directes indisponibles.
+// Documentation : https://api.artic.edu/docs/ ; https://github.com/art-institute-of-chicago/api-data
+// Pas de test CLI Node, ni test navigateur lors de cette modification. Aucun déploiement.
