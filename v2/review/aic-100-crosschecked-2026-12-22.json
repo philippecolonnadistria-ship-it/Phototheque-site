@@ -10,8 +10,8 @@
       "id": "aic-24645",
       "institution": "Art Institute of Chicago",
       "accession": "1925.3245",
-      "title_fr": "La Grande Vague au large de Kanagawa",
-      "title_fr_reviewed": false,
+      "title_fr": "La Grande Vague au large de Kanagawa, de la série « Trente-six vues du mont Fuji »",
+      "title_fr_reviewed": true,
       "title_original": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -60,14 +60,15 @@
         "height": 4577,
         "source": "https://api.artic.edu/api/v1/artworks/24645"
       },
-      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement."
+      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-21720",
       "institution": "Art Institute of Chicago",
       "accession": "1925.2331",
       "title_fr": "Grues sur un pin enneigé",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Cranes on snow-covered pine",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -89,14 +90,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-87008",
       "institution": "Art Institute of Chicago",
       "accession": "1925.3244",
       "title_fr": "Averse sous le sommet, de la série « Trente-six vues du mont Fuji »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -120,7 +122,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/87008",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -128,7 +130,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1929.511",
       "title_fr": "Hara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Hara, from the series \"\"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -152,7 +154,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Hara, from the series \"\"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/2914",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -160,7 +162,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1929.507",
       "title_fr": "Odawara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Odawara, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -184,7 +186,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Odawara, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/2906",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -192,7 +194,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1929.546",
       "title_fr": "Sakanoshita, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -216,7 +218,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/3035",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -224,7 +226,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1943.602",
       "title_fr": "Kohada Koheiji, de la série « Cent histoires de fantômes »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -246,7 +248,7 @@
       "editorial_status": "dimensions et domaine public institutionnel confirmés ; droits image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images",
       "dimensions_verified": true,
       "dimensions_source": "https://api.artic.edu/api/v1/artworks/47398",
@@ -274,7 +276,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1929.499",
       "title_fr": "Shinagawa, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Shinagawa, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -298,7 +300,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Shinagawa, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/2887",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -306,7 +308,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1925.3373",
       "title_fr": "Chrysanthème et taon, de la série sans titre des Grandes Fleurs",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -328,7 +330,7 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -336,7 +338,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1929.517",
       "title_fr": "Fuchū, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Fuchu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -360,15 +362,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fuchu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/2927",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3652",
       "institution": "Art Institute of Chicago",
       "accession": "1929.752",
-      "title_fr": "Le pont Togetsu à Arashiyama",
-      "title_fr_reviewed": false,
+      "title_fr": "Le pont Togetsu à Arashiyama, dans la province de Yamashiro, de la série « Vues insolites de ponts célèbres dans diverses provinces »",
+      "title_fr_reviewed": true,
       "title_original": "Togetsu Bridge at Arashiyama in Yamashiro Province (Yamashiro Arashiyama no Togetsukyo), from the series \"Unusual Views of Famous Bridges in Various Provinces (Shokoku meikyo kiran)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -392,14 +394,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Togetsu Bridge at Arashiyama in Yamashiro Province (Yamashiro Arashiyama no Togetsukyo), from the series \"Unusual Views of Famous Bridges in Various Provinces (Shokoku meikyo kiran)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/3652",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-100626",
       "institution": "Art Institute of Chicago",
       "accession": "1983.582",
-      "title_fr": "Chasse à la baleine au large des îles Gotō",
-      "title_fr_reviewed": false,
+      "title_fr": "Chasse à la baleine au large des îles Gotō, de la série « Mille images de l’océan »",
+      "title_fr_reviewed": true,
       "title_original": "Whaling off the Coast of the Goto Islands (Goto kujira tsuki), from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -423,14 +426,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Whaling off the Coast of the Goto Islands (Goto kujira tsuki), from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/100626",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-100627",
       "institution": "Art Institute of Chicago",
       "accession": "1983.583",
-      "title_fr": "Bateaux de pêche à Chōshi",
-      "title_fr_reviewed": false,
+      "title_fr": "Bateaux de pêche à Chōshi, dans la province de Shimōsa, de la série « Mille images de l’océan »",
+      "title_fr_reviewed": true,
       "title_original": "Fishing Boats at Choshi in Shimosa (Soshu Choshi) from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -454,14 +458,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fishing Boats at Choshi in Shimosa (Soshu Choshi) from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/100627",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-81212",
       "institution": "Art Institute of Chicago",
       "accession": "1954.625",
       "title_fr": "Autoportrait en pêcheur",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Self-Portrait as a Fisherman",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -483,14 +488,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-23650",
       "institution": "Art Institute of Chicago",
       "accession": "1925.2962",
       "title_fr": "La station de Fujieda sur le Tōkaidō",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Fujieda station on the Tokaido",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -514,14 +520,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fujieda station on the Tokaido",
       "geography_evidence_url": "https://www.artic.edu/artworks/23650",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-2885",
       "institution": "Art Institute of Chicago",
       "accession": "1929.498",
       "title_fr": "Nihonbashi, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Nihonbashi, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -545,7 +552,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Nihonbashi, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/2885",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -553,7 +560,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1954.642",
       "title_fr": "Le mont Fuji et les cerisiers en fleurs",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Mount Fuji with Cherry Trees in Bloom",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -577,14 +584,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Mount Fuji with Cherry Trees in Bloom",
       "geography_evidence_url": "https://www.artic.edu/artworks/81248",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-57271",
       "institution": "Art Institute of Chicago",
       "accession": "1900.674",
-      "title_fr": "Un paysan traverse un pont",
-      "title_fr_reviewed": false,
+      "title_fr": "Un paysan traverse un pont, de la série « Miroir fidèle de poèmes chinois et japonais »",
+      "title_fr_reviewed": true,
       "title_original": "A Peasant Crossing a Bridge, from the series A True Mirror of Chinese and Japanese Poems",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -606,14 +614,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-25183",
       "institution": "Art Institute of Chicago",
       "accession": "1925.3389",
-      "title_fr": "Les chutes d'Ono sur la route du Kisokaidō",
-      "title_fr_reviewed": false,
+      "title_fr": "Les chutes d’Ono sur la route du Kisokaidō, de la série « Voyage au fil des cascades des provinces »",
+      "title_fr_reviewed": true,
       "title_original": "Ono Falls on the Kisokaidō Road (Kisokaidō Ono no bakufu), from the series Tour of the Waterfalls in Various Provinces (Shokoku taki meguri)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -637,14 +646,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Ono Falls on the Kisokaidō Road (Kisokaidō Ono no bakufu), from the series Tour of the Waterfalls in Various Provinces (Shokoku taki meguri)",
       "geography_evidence_url": "https://www.artic.edu/artworks/25183",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
     },
     {
       "id": "aic-3028",
       "institution": "Art Institute of Chicago",
       "accession": "1929.544",
       "title_fr": "Kameyama, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Kameyama, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -668,7 +678,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Kameyama, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/3028",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -3088,6 +3098,13 @@
       "browser_public": "non exécuté",
       "publication": "aucune",
       "note": "Deux fiches officielles API JSON accessibles via consultation web ; identité et identifiant IIIF recoupés. Huit autres requêtes API et deux requêtes IIIF non accessibles. Aucune œuvre promue."
+    },
+    "title_fr_reviewed": 20,
+    "french_title_review_20261222": {
+      "count": 20,
+      "scope": "Relu et complété à partir des titres institutionnels conservés dans les 20 premières fiches. Aucun champ de droit, de dimension, de géographie ou d’image modifié.",
+      "network": "Tentatives directes API et IIIF : DNS local indisponible ; quatre notices API et page de politique non accessibles par consultation web. Documentation officielle https://api.artic.edu/docs/ accessible par recherche.",
+      "tests": "Contrôle des 100 identifiants et du nombre de titres relus ; aucun test navigateur ni publication."
     }
   }
 }
