@@ -686,7 +686,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1962.1002",
       "title_fr": "Ichikawa Danjūrō VI",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Ichikawa Danjuro VI",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -708,14 +708,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-3046",
       "institution": "Art Institute of Chicago",
       "accession": "1929.549",
-      "title_fr": "Ishibe, de la série « Les Cinquante-trois Stations du Tōkaidō »",
-      "title_fr_reviewed": false,
+      "title_fr": "Ishibe (Ishibei dans la notice), de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "title_fr_reviewed": true,
       "title_original": "Ishibei, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -739,7 +740,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Ishibei, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/3046",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -747,7 +748,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1928.1094",
       "title_fr": "Ariwara no Narihira, de la série « Cent poèmes expliqués par la nourrice »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Ariwara no Narihirafrom the series One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Katsushika Hokusai",
@@ -769,7 +770,7 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -777,7 +778,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1972.324",
       "title_fr": "Spécimen botanique",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Botanical Specimen",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Henry Fox Talbot",
@@ -799,14 +800,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-150828",
       "institution": "Art Institute of Chicago",
       "accession": "1998.698",
       "title_fr": "Roses dans un vase",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Roses in a Vase",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Georges Seurat",
@@ -828,14 +830,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-39146",
       "institution": "Art Institute of Chicago",
       "accession": "1972.389",
       "title_fr": "Windrush",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Windrush",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -857,14 +860,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-102142",
       "institution": "Art Institute of Chicago",
       "accession": "1984.85",
       "title_fr": "Tulipe et rose",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Tulip and Rose",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -886,14 +890,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-39157",
       "institution": "Art Institute of Chicago",
       "accession": "1972.391",
       "title_fr": "Nielle des blés",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Corncockle",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -915,14 +920,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-52412",
       "institution": "Art Institute of Chicago",
       "accession": "1978.192",
       "title_fr": "Acanthe",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Acanthus",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -944,14 +950,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-105102",
       "institution": "Art Institute of Chicago",
       "accession": "1986.23",
       "title_fr": "Chêne",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Oak",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -973,14 +980,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-39149",
       "institution": "Art Institute of Chicago",
       "accession": "1972.390",
       "title_fr": "Tulipe",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Tulip",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1002,14 +1010,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-45884",
       "institution": "Art Institute of Chicago",
       "accession": "1973.691",
       "title_fr": "Tapis « Lys »",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "\"Lily\" Carpet",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1031,14 +1040,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-39143",
       "institution": "Art Institute of Chicago",
       "accession": "1972.388a",
       "title_fr": "Souci",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Marigold",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1060,14 +1070,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-103911",
       "institution": "Art Institute of Chicago",
       "accession": "1985.64",
       "title_fr": "Oiseau",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Bird",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1089,14 +1100,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-74713",
       "institution": "Art Institute of Chicago",
       "accession": "1989.563",
       "title_fr": "Wey",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Wey",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1118,14 +1130,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-145349",
       "institution": "Art Institute of Chicago",
       "accession": "1996.65",
       "title_fr": "Florence",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Florence",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "John Henry Dearle",
@@ -1147,14 +1160,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-240421",
       "institution": "Art Institute of Chicago",
       "accession": "1974.419b",
       "title_fr": "Cray",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Cray",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "William Morris",
@@ -1176,14 +1190,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-14620",
       "institution": "Art Institute of Chicago",
       "accession": "1933.443",
       "title_fr": "Promenade sur la falaise à Pourville",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Cliff Walk at Pourville",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Claude Monet",
@@ -1212,14 +1227,15 @@
         "source": "https://artwalkchicago.app/artwork/14620",
         "rights": "CC0 selon https://meaninglayer.com/artwork/aic-14620/ ; cette notice rapporte un contrôle API du 27 août 2026"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-91",
       "institution": "Art Institute of Chicago",
       "accession": "1887.522",
       "title_fr": "Saint Guillaume de Maleval",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Saint William of Maleval",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Salvator Rosa",
@@ -1241,14 +1257,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-90048",
       "institution": "Art Institute of Chicago",
       "accession": "1946.396",
       "title_fr": "Vue lointaine des chutes du Niagara",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Distant View of Niagara Falls",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Thomas Cole",
@@ -1272,14 +1289,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Distant View of Niagara Falls",
       "geography_evidence_url": "https://www.artic.edu/artworks/90048",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-114835",
       "institution": "Art Institute of Chicago",
       "accession": "1993.248.1728",
       "title_fr": "L'Adoration des mages",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Adoration of the Magi",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Bonifacio de Pitati",
@@ -1301,14 +1319,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-105764",
       "institution": "Art Institute of Chicago",
       "accession": "1915.544",
       "title_fr": "Les deux Marie découvrent le tombeau vide, dans une initiale historiée M",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Two Marys Discover the Empty Tomb in a Historiated Initial “M”",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Bonifacio Bembo, workshop of",
@@ -1330,14 +1349,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-16241",
       "institution": "Art Institute of Chicago",
       "accession": "1933.1035",
       "title_fr": "Diptyque de la Vierge à l'Enfant en majesté et de la Crucifixion",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Diptych of the Virgin and Child Enthroned and the Crucifixion",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Eastern Mediterranean",
@@ -1359,14 +1379,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-100476",
       "institution": "Art Institute of Chicago",
       "accession": "1983.513",
       "title_fr": "Plage à Cabasson (Baigne-Cul)",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Beach at Cabasson (Baigne-Cul)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri Edmond Cross",
@@ -1390,14 +1411,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Beach at Cabasson (Baigne-Cul)",
       "geography_evidence_url": "https://www.artic.edu/artworks/100476",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-126485",
       "institution": "Art Institute of Chicago",
       "accession": "1971.577.2",
       "title_fr": "Ciel nuageux, mer Méditerranée",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Cloudy Sky, Mediterranean Sea",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Gustave Le Gray",
@@ -1421,14 +1443,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cloudy Sky, Mediterranean Sea",
       "geography_evidence_url": "https://www.artic.edu/artworks/126485",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-146701",
       "institution": "Art Institute of Chicago",
       "accession": "1997.365",
       "title_fr": "Ruisseau de montagne",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Mountain Brook",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Albert Bierstadt",
@@ -1450,14 +1473,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-2158",
       "institution": "Art Institute of Chicago",
       "accession": "1956.126",
       "title_fr": "Noah Smith",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Noah Smith",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Ralph Earl",
@@ -1479,14 +1503,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-15132",
       "institution": "Art Institute of Chicago",
       "accession": "1962.764",
-      "title_fr": "Abécédaire brodé (carte)",
-      "title_fr_reviewed": false,
+      "title_fr": "Ouvrage de broderie (carte)",
+      "title_fr_reviewed": true,
       "title_original": "Sampler (Map)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -1508,14 +1533,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196347",
       "institution": "Art Institute of Chicago",
       "accession": "15.148.1966",
-      "title_fr": "Plan de Chicago : diagramme de la croissance urbaine",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago (Illinois) : diagramme de la croissance urbaine",
+      "title_fr_reviewed": true,
       "title_original": "Plan of Chicago, Chicago, Illinois, Diagram Showing City Growth",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -1539,14 +1565,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Diagram Showing City Growth",
       "geography_evidence_url": "https://www.artic.edu/artworks/196347",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-14859",
       "institution": "Art Institute of Chicago",
       "accession": "1933.537",
       "title_fr": "La Carte",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "The Map",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Mary Cassatt",
@@ -1568,14 +1595,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-77855",
       "institution": "Art Institute of Chicago",
       "accession": "1952.657",
       "title_fr": "Carte de l'Amérique du Nord (mouchoir)",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of North America (Handkerchief)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "R. Gray",
@@ -1599,14 +1627,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of North America (Handkerchief)",
       "geography_evidence_url": "https://www.artic.edu/artworks/77855",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-185220",
       "institution": "Art Institute of Chicago",
       "accession": "2015.755",
-      "title_fr": "Le Champ de Mars de la Rome antique",
-      "title_fr_reviewed": false,
+      "title_fr": "Le Champ de Mars de la Rome antique, œuvre de G. B. Piranèse, membre de la Société royale des antiquaires de Londres",
+      "title_fr_reviewed": true,
       "title_original": "The Campus Martius of Ancient Rome, the Work of G.B. Piranesi, Fellow of the Royal Society of Antiquaries, London",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Giovanni Battista Piranesi",
@@ -1630,14 +1659,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : The Campus Martius of Ancient Rome, the Work of G.B. Piranesi, Fellow of the Royal Society of Antiquaries, London",
       "geography_evidence_url": "https://www.artic.edu/artworks/185220",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-16398",
       "institution": "Art Institute of Chicago",
       "accession": "1933.1088",
       "title_fr": "La Leçon de musique",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "The Music Lesson",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jacob Ochtervelt",
@@ -1659,14 +1689,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-23430",
       "institution": "Art Institute of Chicago",
       "accession": "1965.380",
-      "title_fr": "Carte brodée",
-      "title_fr_reviewed": false,
+      "title_fr": "Ouvrage de broderie cartographique",
+      "title_fr_reviewed": true,
       "title_original": "Map Sampler",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -1688,14 +1719,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-23436",
       "institution": "Art Institute of Chicago",
       "accession": "1965.382",
       "title_fr": "Panneau (carte)",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Panel (Map)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -1717,14 +1749,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-106549",
       "institution": "Art Institute of Chicago",
       "accession": "1964.1064",
       "title_fr": "Carte céleste du ciel austral",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Celestial Map of the Southern Sky (Imagines coeli meridionales)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Albrecht Dürer",
@@ -1746,14 +1779,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-106550",
       "institution": "Art Institute of Chicago",
       "accession": "1964.1065",
       "title_fr": "Carte céleste du ciel boréal et les douze signes du zodiaque",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Celestial Map of the Northern Sky with the Twelve Zodiac Signs",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Albrecht Dürer",
@@ -1775,14 +1809,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196336",
       "institution": "Art Institute of Chicago",
       "accession": "11.148.1966",
-      "title_fr": "Plan de Chicago (1909), planche 75 : circuits intérieurs",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago (1909), planche 75 : diagramme de la ville présentant le système complet des circuits intérieurs",
+      "title_fr_reviewed": true,
       "title_original": "Plate 75 from The Plan of Chicago, 1909: Chicago. Diagram of the City, Showing Complete System of Inner Circuits",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -1806,14 +1841,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 75 from The Plan of Chicago, 1909: Chicago. Diagram of the City, Showing Complete System of Inner Circuits",
       "geography_evidence_url": "https://www.artic.edu/artworks/196336",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-152509",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1569.4",
       "title_fr": "Carte du monde",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of the World",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "John Paul Cimerlin",
@@ -1837,14 +1873,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World",
       "geography_evidence_url": "https://www.artic.edu/artworks/152509",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196332",
       "institution": "Art Institute of Chicago",
       "accession": "9.148.1966",
-      "title_fr": "Plan de Chicago : circuits ferroviaires",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago (Illinois) : diagramme des circuits ferroviaires",
+      "title_fr_reviewed": true,
       "title_original": "Plan of Chicago, Chicago, Illinois, Railroad Circuits Diagram",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -1868,14 +1905,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Railroad Circuits Diagram",
       "geography_evidence_url": "https://www.artic.edu/artworks/196332",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-31874",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1570.10",
       "title_fr": "Cartes : projections",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Maps: Projections",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -1897,14 +1935,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-39492",
       "institution": "Art Institute of Chicago",
       "accession": "1901.434",
       "title_fr": "Nature morte",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Still Life",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Hugo Charlemont",
@@ -1926,14 +1965,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196346",
       "institution": "Art Institute of Chicago",
       "accession": "14.148.1966",
-      "title_fr": "Plan de Chicago (1909), planche 80 : transports du centre-ville",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago (1909), planche 80 : diagramme du centre-ville présentant l’agencement projeté des gares de voyageurs, le réseau complet de transport, notamment le transport rapide, le métro et les voies surélevées, ainsi que la ligne de métro circulaire",
+      "title_fr_reviewed": true,
       "title_original": "Plate 80 from The Plan of Chicago, 1909: Chicago. Diagram of City Center, Showing the Proposed Arrangement of Railroad Passenger Stations, the Complete Traction System, Including Rapid Transit, Subway, and Elevated Roads, and the Circuit Subway Line.",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -1957,14 +1997,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 80 from The Plan of Chicago, 1909: Chicago. Diagram of City Center, Showing the Proposed Arrangement of Railroad Passenger Stations, the Complete Traction System, Including Rapid Transit, Subway, and Elevated Roads, and the Circuit Subway Line.",
       "geography_evidence_url": "https://www.artic.edu/artworks/196346",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196335",
       "institution": "Art Institute of Chicago",
       "accession": "10.148.1966",
-      "title_fr": "Plan de Chicago (1909), planche 74 : gares de marchandises et tunnels",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago (1909), planche 74 : diagramme du centre-ville indiquant l’emplacement général des gares de marchandises et des voies ferrées existantes, le réseau de tunnels actuel, le circuit projeté et les raccordements de ces services vers les gares de triage centrales",
+      "title_fr_reviewed": true,
       "title_original": "Plate 74 from The Plan of Chicago,1909: Chicago. Diagram of the City Center, Showing the General Location of Existing Freight Yards and Railroad Lines, the Present Tunnel System and Proposed Circuit, and Connections for all these Services, Running to the Central Clearing Yards.",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -1988,14 +2029,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 74 from The Plan of Chicago,1909: Chicago. Diagram of the City Center, Showing the General Location of Existing Freight Yards and Railroad Lines, the Present Tunnel System and Proposed Circuit, and Connections for all these Services, Running to the Central Clearing Yards.",
       "geography_evidence_url": "https://www.artic.edu/artworks/196335",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-31870",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1570.6",
       "title_fr": "Carte de la Libye, du Moyen-Orient et de l'Afrique du Nord",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of Libya, the Middle East and North Africa",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Francesco Berlinghieri",
@@ -2019,14 +2061,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Libya, the Middle East and North Africa",
       "geography_evidence_url": "https://www.artic.edu/artworks/31870",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-31867",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1570.3",
       "title_fr": "Carte du monde : alizés",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of the World: Tradewinds",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Bernardi Sylvani",
@@ -2050,14 +2093,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World: Tradewinds",
       "geography_evidence_url": "https://www.artic.edu/artworks/31867",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-196348",
       "institution": "Art Institute of Chicago",
       "accession": "16.148.1966",
-      "title_fr": "Plan de Chicago, planche 91 : voies diagonales projetées",
-      "title_fr_reviewed": false,
+      "title_fr": "Plan de Chicago, planche 91 : artères diagonales projetées",
+      "title_fr_reviewed": true,
       "title_original": "Plate 91 from The Plan of Chicago, Chicago, Proposed Diagonal Arteries",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Daniel Hudson Burnham",
@@ -2081,14 +2125,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 91 from The Plan of Chicago, Chicago, Proposed Diagonal Arteries",
       "geography_evidence_url": "https://www.artic.edu/artworks/196348",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-152512",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1569.7",
       "title_fr": "Carte en projection de Mercator",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of the Mercator Projection",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -2110,14 +2155,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-31876",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1570.12",
-      "title_fr": "Oronce Fine",
-      "title_fr_reviewed": false,
+      "title_fr": "Oronce Fine (Orontius Finaeus)",
+      "title_fr_reviewed": true,
       "title_original": "Orontius Finaeus",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Robert Thorne",
@@ -2139,14 +2185,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-31869",
       "institution": "Art Institute of Chicago",
       "accession": "1926.1570.5",
       "title_fr": "Carte de Rome",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Map of Rome",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": null,
@@ -2170,14 +2217,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Rome",
       "geography_evidence_url": "https://www.artic.edu/artworks/31869",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-111986",
       "institution": "Art Institute of Chicago",
       "accession": "1925.844",
       "title_fr": "Zodiaque (La Plume)",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Zodiaque (\"La Plume\")",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Alphonse Marie Mucha",
@@ -2199,14 +2247,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-82287",
       "institution": "Art Institute of Chicago",
       "accession": "1954.1193",
       "title_fr": "Moulin Rouge, La Goulue",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Moulin Rouge, La Goulue",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2233,14 +2282,15 @@
         "source": "https://www.artheonmuseum.org/artwork/moulin-rouge-la-goulue-aic-82287",
         "rights": "Domaine public selon cette notice secondaire"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-13598",
       "institution": "Art Institute of Chicago",
       "accession": "1932.1319",
       "title_fr": "Aristide Bruant",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Aristide Bruant",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2262,14 +2312,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-13606",
       "institution": "Art Institute of Chicago",
       "accession": "1932.1322",
       "title_fr": "La Revue blanche",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "La revue blanche",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2291,14 +2342,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-88629",
       "institution": "Art Institute of Chicago",
       "accession": "1927.6114",
       "title_fr": "Reine de joie",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Reine de Joie",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2320,14 +2372,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-13602",
       "institution": "Art Institute of Chicago",
       "accession": "1932.1320",
       "title_fr": "L'Artisan moderne",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "L'Artisan Moderne",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2349,14 +2402,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-63620",
       "institution": "Art Institute of Chicago",
       "accession": "1948.450",
       "title_fr": "Ambassadeurs : Aristide Bruant",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Ambassadeurs: Aristide Bruant",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2378,14 +2432,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-7945",
       "institution": "Art Institute of Chicago",
       "accession": "1931.155",
       "title_fr": "Le Hun ou le foyer ?",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Hun or Home?",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henry Patrick Raleigh",
@@ -2407,7 +2462,7 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
@@ -2415,7 +2470,7 @@
       "institution": "Art Institute of Chicago",
       "accession": "1925.829",
       "title_fr": "La Samaritaine",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "La Samaritaine",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Alphonse Marie Mucha",
@@ -2437,14 +2492,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-13591",
       "institution": "Art Institute of Chicago",
       "accession": "1932.1317",
       "title_fr": "La Vache enragée",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "La vache enragée",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2466,14 +2522,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-67181",
       "institution": "Art Institute of Chicago",
       "accession": "1949.1009",
       "title_fr": "Jane Avril",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Jane Avril",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2495,14 +2552,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-67166",
       "institution": "Art Institute of Chicago",
       "accession": "1949.1002",
       "title_fr": "Divan japonais",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Divan Japonais",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2524,14 +2582,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-110647",
       "institution": "Art Institute of Chicago",
       "accession": "1936.220",
       "title_fr": "La troupe de Mademoiselle Églantine",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Mademoiselle Eglantine's Troupe",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2553,14 +2612,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-67194",
       "institution": "Art Institute of Chicago",
       "accession": "1949.1024",
       "title_fr": "Eldorado : Aristide Bruant",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Eldorado: Aristide Bruant",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2582,14 +2642,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-63622",
       "institution": "Art Institute of Chicago",
       "accession": "1948.451",
       "title_fr": "May Milton",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "May Milton",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2611,14 +2672,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-67172",
       "institution": "Art Institute of Chicago",
       "accession": "1949.1005",
       "title_fr": "Aristide Bruant dans son cabaret",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Aristide Bruant, in His Cabaret",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2640,14 +2702,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-77145",
       "institution": "Art Institute of Chicago",
       "accession": "1919.1048",
-      "title_fr": "Croix-Rouge : Our Day, 1917",
-      "title_fr_reviewed": false,
+      "title_fr": "Croix-Rouge : « Our Day », 1917",
+      "title_fr_reviewed": true,
       "title_original": "Red Cross Our Day 1917",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "John Singer Sargent",
@@ -2669,14 +2732,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-60649",
       "institution": "Art Institute of Chicago",
       "accession": "1947.440",
       "title_fr": "Au pied de l'échafaud",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Au Pied de l'Echafaud",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2698,14 +2762,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-29979",
       "institution": "Art Institute of Chicago",
       "accession": "1968.483",
       "title_fr": "Affiche pour Die Brücke",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Poster for Die Brücke",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Ernst Ludwig Kirchner",
@@ -2727,14 +2792,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-183283",
       "institution": "Art Institute of Chicago",
       "accession": "2005.6",
-      "title_fr": "Projet d'affiche pour la cantate Le Naufrage de Wagenaar",
-      "title_fr_reviewed": false,
+      "title_fr": "Projet visuel d’affiche pour la cantate « Le Naufrage » de Wagenaar",
+      "title_fr_reviewed": true,
       "title_original": "Image Design for a Poster, Wagenaar's Cantata 'The Shipwreck'",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jan Toorop",
@@ -2756,14 +2822,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-67370",
       "institution": "Art Institute of Chicago",
       "accession": "1949.1101",
       "title_fr": "Le deuxième volume de Bruant",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "The Second Volume by Bruant",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2785,14 +2852,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-63598",
       "institution": "Art Institute of Chicago",
       "accession": "1948.442",
       "title_fr": "Affiche pour Elles",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Poster for Elles",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2814,14 +2882,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-45334",
       "institution": "Art Institute of Chicago",
       "accession": "1973.488",
       "title_fr": "May Belfort",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "May Belfort",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Henri de Toulouse-Lautrec",
@@ -2843,14 +2912,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-55394",
       "institution": "Art Institute of Chicago",
       "accession": "1979.59",
       "title_fr": "Joueur d'orgue",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Joueur d'orgue (Organ Player)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -2872,14 +2942,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-70742",
       "institution": "Art Institute of Chicago",
       "accession": "1987.378",
       "title_fr": "Marchand d'abat-jours",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Marchand abat-jours",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -2901,14 +2972,15 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-18967",
       "institution": "Art Institute of Chicago",
       "accession": "1963.986",
       "title_fr": "Versailles, coin de parc",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Versailles, Coin de Parc",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -2932,14 +3004,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Coin de Parc",
       "geography_evidence_url": "https://www.artic.edu/artworks/18967",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-223184",
       "institution": "Art Institute of Chicago",
       "accession": "2014.659",
       "title_fr": "Cabaret de l'Homme Armé, rue des Blancs-Manteaux",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Cabaret de l'Homme Armé, Rue des Blancs-Manteaux",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -2963,14 +3036,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cabaret de l'Homme Armé, Rue des Blancs-Manteaux",
       "geography_evidence_url": "https://www.artic.edu/artworks/223184",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-124050",
       "institution": "Art Institute of Chicago",
       "accession": "1963.1006",
       "title_fr": "Versailles, Grand Trianon",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Versailles, Grand Trianon",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -2994,14 +3068,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Grand Trianon",
       "geography_evidence_url": "https://www.artic.edu/artworks/124050",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-60482",
       "institution": "Art Institute of Chicago",
       "accession": "1980.351",
       "title_fr": "Olivier, Nice",
-      "title_fr_reviewed": false,
+      "title_fr_reviewed": true,
       "title_original": "Olivier, Nice (Olive Tree, Nice)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -3025,14 +3100,15 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Olivier, Nice (Olive Tree, Nice)",
       "geography_evidence_url": "https://www.artic.edu/artworks/60482",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     },
     {
       "id": "aic-55402",
       "institution": "Art Institute of Chicago",
       "accession": "1979.61",
-      "title_fr": "Porteuse de pain",
-      "title_fr_reviewed": false,
+      "title_fr": "Porteuse de pain, de la série « Petits Métiers »",
+      "title_fr_reviewed": true,
       "title_original": "Porteuse de pain, from the series \"Small Trades\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
       "artist": "Jean-Eugène-Auguste Atget",
@@ -3054,7 +3130,8 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
     }
   ],
   "editorial_review": {
@@ -3106,5 +3183,14 @@
       "network": "Tentatives directes API et IIIF : DNS local indisponible ; quatre notices API et page de politique non accessibles par consultation web. Documentation officielle https://api.artic.edu/docs/ accessible par recherche.",
       "tests": "Contrôle des 100 identifiants et du nombre de titres relus ; aucun test navigateur ni publication."
     }
+  },
+  "editorial_review_2026_12_22": {
+    "scope": "Titres français et titres sources uniquement",
+    "newly_reviewed": 80,
+    "total_reviewed": 100,
+    "source": "Export institutionnel déjà associé à chaque fiche ; relecture du texte enregistré, sans nouvelle consultation individuelle.",
+    "direct_network": "2026-12-22 : accès à quatre notices API et à la politique d’images via web indisponible ; curl local DNS non résolu. Documentation générale accessible : https://api.artic.edu/docs/. Aucun statut droits/images/dimensions modifié.",
+    "tests": "Contrôle structurel des titres, unicité des 100 identifiants ; aucun test navigateur ou public.",
+    "hosting": "https://developers.cloudflare.com/pages/platform/limits/ ; https://developers.cloudflare.com/pages/functions/pricing/ : actifs statiques gratuits, 20 000 fichiers au maximum sur Free ; aucun hébergement créé."
   }
 }
