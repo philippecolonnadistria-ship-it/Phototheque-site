@@ -15,9 +15,10 @@ SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="50"><rect widt
 
 def run():
     rows = [dict(id=str(i), title_fr=f'Épreuve {i:02d}', title_original=f'Fixture {i:02d}',
-                 artist='Test local', rights_verified=True, image_verified=True,
+                 artist='Test local', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True,
+                 original_dimensions='30 × 40 cm', source_url='https://fixture.invalid/notice', rights_url='https://fixture.invalid/rights',
                  image_url=f'https://fixture.invalid/{i}.svg') for i in range(25)]
-    rows.append(dict(rows[0], id='unverified', title_fr='Interdite', rights_verified=False))
+    rows.append(dict(rows[0], id='unverified', title_fr='Interdite', rights_verified=False, image_url='https://fixture.invalid/unverified.svg'))
     rows.append(dict(rows[0], id='broken', title_fr='Image cassée', image_url='https://fixture.invalid/broken.svg'))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
