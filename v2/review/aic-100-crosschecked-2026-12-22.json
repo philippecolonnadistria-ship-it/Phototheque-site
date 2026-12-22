@@ -79,7 +79,7 @@
       "category": "Animaux",
       "geography": null,
       "geography_verified": false,
-      "original_dimensions": null,
+      "original_dimensions": "52,4 × 23,5 cm (20 5/8 × 9 1/4 in.)",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -87,11 +87,18 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m21720.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "dimensions corroborées ; droits de l'image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "dimensions_verified": true,
+      "dimensions_source": "https://ac.nau.edu/omeka-s/s/legendary-creatures-a-look-at-mythology-in-ukiyo-e-art/item/4983",
+      "dimensions_crosscheck": {
+        "consulted": "2026-12-22",
+        "secondary": "https://www.artheonmuseum.org/artwork/cranes-on-snow-covered-pine-aic-21720",
+        "note": "Notice universitaire de Northern Arizona University identifiant explicitement l'exemplaire AIC 1925.2331 et ses dimensions en pouces. Valeurs métriques corroborées par une notice secondaire. Domaine public indiqué par la notice universitaire ; licence exacte de l'image IIIF à confirmer auprès du musée source."
+      }
     },
     {
       "id": "aic-87008",
@@ -109,7 +116,7 @@
       "category": "Art japonais",
       "geography": "Japon — mont Fuji",
       "geography_verified": true,
-      "original_dimensions": null,
+      "original_dimensions": "25,7 × 37,6 cm",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -117,13 +124,20 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m87008.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "dimensions corroborées ; droits de l'image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/87008",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "dimensions_verified": true,
+      "dimensions_source": "https://artsandculture.google.com/asset/shower-below-the-summit-sanka-hakuu-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei-katsushika-hokusai-japanese-1760%E2%80%931849/lwEASpdduRcOaw",
+      "dimensions_crosscheck": {
+        "consulted": "2026-12-22",
+        "secondary": "https://galler.app/art/hokusai/shower-below-the-summit/",
+        "note": "Notice partenaire Google Arts & Culture attribuée à l'Art Institute of Chicago, avec crédit et numéro 1925.3244. Dimensions métriques corroborées par une notice secondaire. Les valeurs en pouces ne sont pas retenues car incohérentes avec la conversion métrique affichée. Licence image non validée."
+      }
     },
     {
       "id": "aic-2914",
@@ -3192,5 +3206,22 @@
     "direct_network": "2026-12-22 : accès à quatre notices API et à la politique d’images via web indisponible ; curl local DNS non résolu. Documentation générale accessible : https://api.artic.edu/docs/. Aucun statut droits/images/dimensions modifié.",
     "tests": "Contrôle structurel des titres, unicité des 100 identifiants ; aucun test navigateur ou public.",
     "hosting": "https://developers.cloudflare.com/pages/platform/limits/ ; https://developers.cloudflare.com/pages/functions/pricing/ : actifs statiques gratuits, 20 000 fichiers au maximum sur Free ; aucun hébergement créé."
+  },
+  "dimension_review_2026_12_22_evening": {
+    "method": "Concordance des numéros d'inventaire, dimensions et auteur dans notices universitaires ou partenaires institutionnels et sources secondaires. Aucune promotion de la licence sur la base de métadonnées ou de sources secondaires.",
+    "sources": [
+      {
+        "id": "aic-21720",
+        "source": "https://ac.nau.edu/omeka-s/s/legendary-creatures-a-look-at-mythology-in-ukiyo-e-art/item/4983",
+        "corroboration": "https://www.artheonmuseum.org/artwork/cranes-on-snow-covered-pine-aic-21720"
+      },
+      {
+        "id": "aic-87008",
+        "source": "https://artsandculture.google.com/asset/shower-below-the-summit-sanka-hakuu-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei-katsushika-hokusai-japanese-1760%E2%80%931849/lwEASpdduRcOaw",
+        "corroboration": "https://galler.app/art/hokusai/shower-below-the-summit/"
+      }
+    ],
+    "network": "API et image IIIF non téléchargées : DNS local en échec et ouverture directe web inaccessible. Recherche indexée disponible.",
+    "tests": "Contrôles structurels : exactement 100 fiches, identifiants distincts ; seuls les champs de dimensions et de preuve des deux fiches ont été modifiés ; aucune nouvelle validation image ou droits. Pas de test navigateur dans cette intervention."
   }
 }
