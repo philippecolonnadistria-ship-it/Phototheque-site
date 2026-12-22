@@ -19,9 +19,9 @@
       "source_url": "https://www.artic.edu/artworks/24645",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1830/33",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Kanagawa et mont Fuji",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -30,7 +30,17 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m24645.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/24645",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "secondary_dimensions_evidence": {
+        "dimensions": "25,4 × 37,6 cm",
+        "source": "https://niceartinstitute.org/gallery/24645?from=%2Fgallery%2Fartists%2Fby-Katsushika%2520Hokusai",
+        "rights": "CC0 selon cette notice secondaire"
+      },
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-21720",
@@ -45,7 +55,7 @@
       "source_url": "https://www.artic.edu/artworks/21720",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1834",
-      "category": null,
+      "category": "Animaux",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -56,13 +66,16 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m21720.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-87008",
       "institution": "Art Institute of Chicago",
       "accession": "1925.3244",
-      "title_fr": "Averse sous le sommet",
+      "title_fr": "Averse sous le sommet, de la série « Trente-six vues du mont Fuji »",
       "title_fr_reviewed": false,
       "title_original": "Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -71,9 +84,9 @@
       "source_url": "https://www.artic.edu/artworks/87008",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1830/33",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — mont Fuji",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -82,13 +95,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m87008.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/87008",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2914",
       "institution": "Art Institute of Chicago",
       "accession": "1929.511",
-      "title_fr": "Hara, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Hara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Hara, from the series \"\"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -97,9 +116,9 @@
       "source_url": "https://www.artic.edu/artworks/2914",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Hara, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -108,13 +127,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2914.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Hara, from the series \"\"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/2914",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2906",
       "institution": "Art Institute of Chicago",
       "accession": "1929.507",
-      "title_fr": "Odawara, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Odawara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Odawara, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -123,9 +148,9 @@
       "source_url": "https://www.artic.edu/artworks/2906",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Odawara, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -134,13 +159,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2906.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Odawara, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/2906",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3035",
       "institution": "Art Institute of Chicago",
       "accession": "1929.546",
-      "title_fr": "Sakanoshita, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Sakanoshita, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -149,9 +180,9 @@
       "source_url": "https://www.artic.edu/artworks/3035",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Sakanoshita, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -160,13 +191,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m3035.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/3035",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-47398",
       "institution": "Art Institute of Chicago",
       "accession": "1943.602",
-      "title_fr": "Kohada Koheiji, les cent histoires de fantômes",
+      "title_fr": "Kohada Koheiji, de la série « Cent histoires de fantômes »",
       "title_fr_reviewed": false,
       "title_original": "Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -175,7 +212,7 @@
       "source_url": "https://www.artic.edu/artworks/47398",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1831-32",
-      "category": null,
+      "category": "Légendes et mythes",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -186,13 +223,17 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m47398.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2887",
       "institution": "Art Institute of Chicago",
       "accession": "1929.499",
-      "title_fr": "Shinagawa, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Shinagawa, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Shinagawa, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -201,9 +242,9 @@
       "source_url": "https://www.artic.edu/artworks/2887",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Shinagawa, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -212,13 +253,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2887.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Shinagawa, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/2887",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-25110",
       "institution": "Art Institute of Chicago",
       "accession": "1925.3373",
-      "title_fr": "Chrysanthème et taon",
+      "title_fr": "Chrysanthème et taon, de la série sans titre des Grandes Fleurs",
       "title_fr_reviewed": false,
       "title_original": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -227,7 +274,7 @@
       "source_url": "https://www.artic.edu/artworks/25110",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1831–33",
-      "category": null,
+      "category": "Botanique et fleurs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -238,13 +285,17 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m25110.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2927",
       "institution": "Art Institute of Chicago",
       "accession": "1929.517",
-      "title_fr": "Fuchū, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Fuchū, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Fuchu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -253,9 +304,9 @@
       "source_url": "https://www.artic.edu/artworks/2927",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Fuchū, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -264,7 +315,13 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2927.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fuchu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/2927",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3652",
@@ -279,9 +336,9 @@
       "source_url": "https://www.artic.edu/artworks/3652",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1833/34",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Arashiyama, pont Togetsu",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -290,7 +347,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m3652.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Togetsu Bridge at Arashiyama in Yamashiro Province (Yamashiro Arashiyama no Togetsukyo), from the series \"Unusual Views of Famous Bridges in Various Provinces (Shokoku meikyo kiran)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/3652",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100626",
@@ -305,9 +367,9 @@
       "source_url": "https://www.artic.edu/artworks/100626",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1831–33",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — îles Gotō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -316,7 +378,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m100626.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Whaling off the Coast of the Goto Islands (Goto kujira tsuki), from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/100626",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100627",
@@ -331,9 +398,9 @@
       "source_url": "https://www.artic.edu/artworks/100627",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1833/34",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Chōshi",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -342,7 +409,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m100627.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fishing Boats at Choshi in Shimosa (Soshu Choshi) from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/100627",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-81212",
@@ -357,7 +429,7 @@
       "source_url": "https://www.artic.edu/artworks/81212",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1835",
-      "category": null,
+      "category": "Portraits",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -368,7 +440,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m81212.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23650",
@@ -383,9 +458,9 @@
       "source_url": "https://www.artic.edu/artworks/23650",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1796",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Fujieda, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -394,13 +469,18 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m23650.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fujieda station on the Tokaido",
+      "geography_evidence_url": "https://www.artic.edu/artworks/23650",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2885",
       "institution": "Art Institute of Chicago",
       "accession": "1929.498",
-      "title_fr": "Nihonbashi, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Nihonbashi, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Nihonbashi, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -409,9 +489,9 @@
       "source_url": "https://www.artic.edu/artworks/2885",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Nihonbashi, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -420,7 +500,13 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2885.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Nihonbashi, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/2885",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-81248",
@@ -435,9 +521,9 @@
       "source_url": "https://www.artic.edu/artworks/81248",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1801/05",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — mont Fuji",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -446,7 +532,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m81248.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Mount Fuji with Cherry Trees in Bloom",
+      "geography_evidence_url": "https://www.artic.edu/artworks/81248",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-57271",
@@ -461,7 +552,7 @@
       "source_url": "https://www.artic.edu/artworks/57271",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "late 1830s",
-      "category": null,
+      "category": "Art japonais",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -472,7 +563,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m57271.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-25183",
@@ -487,9 +581,9 @@
       "source_url": "https://www.artic.edu/artworks/25183",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1833",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — chutes d’Ono, route du Kisokaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -498,13 +592,18 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m25183.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Ono Falls on the Kisokaidō Road (Kisokaidō Ono no bakufu), from the series Tour of the Waterfalls in Various Provinces (Shokoku taki meguri)",
+      "geography_evidence_url": "https://www.artic.edu/artworks/25183",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3028",
       "institution": "Art Institute of Chicago",
       "accession": "1929.544",
-      "title_fr": "Kameyama, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Kameyama, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Kameyama, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -513,9 +612,9 @@
       "source_url": "https://www.artic.edu/artworks/3028",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Kameyama, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -524,7 +623,13 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m3028.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Kameyama, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/3028",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-15817",
@@ -539,7 +644,7 @@
       "source_url": "https://www.artic.edu/artworks/15817",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1792/93",
-      "category": null,
+      "category": "Portraits",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -550,13 +655,16 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m15817.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3046",
       "institution": "Art Institute of Chicago",
       "accession": "1929.549",
-      "title_fr": "Ishibe, les cinquante-trois stations du Tōkaidō",
+      "title_fr": "Ishibe, de la série « Les Cinquante-trois Stations du Tōkaidō »",
       "title_fr_reviewed": false,
       "title_original": "Ishibei, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -565,9 +673,9 @@
       "source_url": "https://www.artic.edu/artworks/3046",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1806",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art japonais",
+      "geography": "Japon — Ishibe, route du Tōkaidō",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -576,13 +684,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m3046.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Ishibei, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+      "geography_evidence_url": "https://www.artic.edu/artworks/3046",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-89524",
       "institution": "Art Institute of Chicago",
       "accession": "1928.1094",
-      "title_fr": "Ariwara no Narihira",
+      "title_fr": "Ariwara no Narihira, de la série « Cent poèmes expliqués par la nourrice »",
       "title_fr_reviewed": false,
       "title_original": "Ariwara no Narihirafrom the series One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki)",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -591,7 +705,7 @@
       "source_url": "https://www.artic.edu/artworks/89524",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1835–36",
-      "category": null,
+      "category": "Art japonais",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -602,7 +716,11 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m89524.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-38927",
@@ -617,7 +735,7 @@
       "source_url": "https://www.artic.edu/artworks/38927",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1835",
-      "category": null,
+      "category": "Botanique et fleurs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -628,7 +746,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m38927.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-150828",
@@ -643,7 +764,7 @@
       "source_url": "https://www.artic.edu/artworks/150828",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1881/83",
-      "category": null,
+      "category": "Botanique et fleurs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -654,7 +775,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m150828.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39146",
@@ -669,7 +793,7 @@
       "source_url": "https://www.artic.edu/artworks/39146",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1883, made 1917–25",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -680,7 +804,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m39146.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-102142",
@@ -695,7 +822,7 @@
       "source_url": "https://www.artic.edu/artworks/102142",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1876",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -706,7 +833,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m102142.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39157",
@@ -721,7 +851,7 @@
       "source_url": "https://www.artic.edu/artworks/39157",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1883, made 1917–25",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -732,7 +862,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m39157.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-52412",
@@ -747,7 +880,7 @@
       "source_url": "https://www.artic.edu/artworks/52412",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1876, made 1877–1917",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -758,7 +891,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m52412.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-105102",
@@ -773,7 +909,7 @@
       "source_url": "https://www.artic.edu/artworks/105102",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Designed 1881",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -784,7 +920,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m105102.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39149",
@@ -799,7 +938,7 @@
       "source_url": "https://www.artic.edu/artworks/39149",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1875, made 1917–25",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -810,7 +949,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m39149.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-45884",
@@ -825,7 +967,7 @@
       "source_url": "https://www.artic.edu/artworks/45884",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design by 1877, made 1877–1940",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -836,7 +978,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m45884.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39143",
@@ -851,7 +996,7 @@
       "source_url": "https://www.artic.edu/artworks/39143",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1875, made 1917–25",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -862,7 +1007,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m39143.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-103911",
@@ -877,7 +1025,7 @@
       "source_url": "https://www.artic.edu/artworks/103911",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1878",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -888,7 +1036,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m103911.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-74713",
@@ -903,7 +1054,7 @@
       "source_url": "https://www.artic.edu/artworks/74713",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design c. 1883",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -914,7 +1065,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m74713.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-145349",
@@ -929,7 +1083,7 @@
       "source_url": "https://www.artic.edu/artworks/145349",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design c. 1890, made 1890–1917",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -940,7 +1094,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m145349.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-240421",
@@ -955,7 +1112,7 @@
       "source_url": "https://www.artic.edu/artworks/240421",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "Design 1884, made 1884–1917",
-      "category": null,
+      "category": "Motifs décoratifs",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -966,7 +1123,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m240421.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-14620",
@@ -981,9 +1141,9 @@
       "source_url": "https://www.artic.edu/artworks/14620",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1882",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Paysages",
+      "geography": "France — Pourville",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -992,7 +1152,17 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m14620.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cliff Walk at Pourville",
+      "geography_evidence_url": "https://www.artic.edu/artworks/14620",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "secondary_dimensions_evidence": {
+        "dimensions": "66,5 × 82,3 cm (toile, hors cadre)",
+        "source": "https://artwalkchicago.app/artwork/14620",
+        "rights": "CC0 selon https://meaninglayer.com/artwork/aic-14620/ ; cette notice rapporte un contrôle API du 27 août 2026"
+      },
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-91",
@@ -1007,7 +1177,7 @@
       "source_url": "https://www.artic.edu/artworks/91",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1780",
-      "category": null,
+      "category": "Art religieux",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1018,7 +1188,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m91.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-90048",
@@ -1033,9 +1206,9 @@
       "source_url": "https://www.artic.edu/artworks/90048",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1830",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Art religieux",
+      "geography": "Amérique du Nord — chutes du Niagara",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1044,7 +1217,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m90048.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Distant View of Niagara Falls",
+      "geography_evidence_url": "https://www.artic.edu/artworks/90048",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-114835",
@@ -1059,7 +1237,7 @@
       "source_url": "https://www.artic.edu/artworks/114835",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1827",
-      "category": null,
+      "category": "Art religieux",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1070,7 +1248,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m114835.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-105764",
@@ -1085,7 +1266,7 @@
       "source_url": "https://www.artic.edu/artworks/105764",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1475/99",
-      "category": null,
+      "category": "Art religieux",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1096,7 +1277,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m105764.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16241",
@@ -1111,7 +1295,7 @@
       "source_url": "https://www.artic.edu/artworks/16241",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1280",
-      "category": null,
+      "category": "Art religieux",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1122,7 +1306,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m16241.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100476",
@@ -1137,9 +1324,9 @@
       "source_url": "https://www.artic.edu/artworks/100476",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1891–92",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Paysages",
+      "geography": "France — Cabasson",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1148,7 +1335,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m100476.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Beach at Cabasson (Baigne-Cul)",
+      "geography_evidence_url": "https://www.artic.edu/artworks/100476",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-126485",
@@ -1163,9 +1355,9 @@
       "source_url": "https://www.artic.edu/artworks/126485",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1857",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Paysages",
+      "geography": "Mer Méditerranée",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1174,7 +1366,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m126485.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cloudy Sky, Mediterranean Sea",
+      "geography_evidence_url": "https://www.artic.edu/artworks/126485",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-146701",
@@ -1189,7 +1386,7 @@
       "source_url": "https://www.artic.edu/artworks/146701",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1863",
-      "category": null,
+      "category": "Paysages",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1200,7 +1397,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m146701.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2158",
@@ -1215,7 +1415,7 @@
       "source_url": "https://www.artic.edu/artworks/2158",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1798",
-      "category": null,
+      "category": "Portraits",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1226,7 +1426,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m2158.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-15132",
@@ -1241,7 +1444,7 @@
       "source_url": "https://www.artic.edu/artworks/15132",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1800",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1252,7 +1455,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m15132.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196347",
@@ -1267,9 +1473,9 @@
       "source_url": "https://www.artic.edu/artworks/196347",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1278,7 +1484,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196347.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Diagram Showing City Growth",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196347",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-14859",
@@ -1293,7 +1504,7 @@
       "source_url": "https://www.artic.edu/artworks/14859",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1890",
-      "category": null,
+      "category": "Art figuratif",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1304,7 +1515,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m14859.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-77855",
@@ -1319,9 +1533,9 @@
       "source_url": "https://www.artic.edu/artworks/77855",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1811",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Amérique du Nord",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1330,7 +1544,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m77855.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of North America (Handkerchief)",
+      "geography_evidence_url": "https://www.artic.edu/artworks/77855",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-185220",
@@ -1345,9 +1564,9 @@
       "source_url": "https://www.artic.edu/artworks/185220",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1762",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Italie — Rome antique",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1356,7 +1575,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m185220.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : The Campus Martius of Ancient Rome, the Work of G.B. Piranesi, Fellow of the Royal Society of Antiquaries, London",
+      "geography_evidence_url": "https://www.artic.edu/artworks/185220",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16398",
@@ -1371,7 +1595,7 @@
       "source_url": "https://www.artic.edu/artworks/16398",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1671",
-      "category": null,
+      "category": "Scènes de vie",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1382,7 +1606,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m16398.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23430",
@@ -1397,7 +1624,7 @@
       "source_url": "https://www.artic.edu/artworks/23430",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1800",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1408,7 +1635,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m23430.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23436",
@@ -1423,7 +1653,7 @@
       "source_url": "https://www.artic.edu/artworks/23436",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1784",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1434,7 +1664,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m23436.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-106549",
@@ -1449,7 +1682,7 @@
       "source_url": "https://www.artic.edu/artworks/106549",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1515",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1460,7 +1693,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m106549.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-106550",
@@ -1475,7 +1711,7 @@
       "source_url": "https://www.artic.edu/artworks/106550",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1515",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1486,7 +1722,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m106550.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196336",
@@ -1501,9 +1740,9 @@
       "source_url": "https://www.artic.edu/artworks/196336",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1512,7 +1751,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196336.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 75 from The Plan of Chicago, 1909: Chicago. Diagram of the City, Showing Complete System of Inner Circuits",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196336",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-152509",
@@ -1527,9 +1771,9 @@
       "source_url": "https://www.artic.edu/artworks/152509",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1889",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Monde",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1538,7 +1782,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m152509.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World",
+      "geography_evidence_url": "https://www.artic.edu/artworks/152509",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196332",
@@ -1553,9 +1802,9 @@
       "source_url": "https://www.artic.edu/artworks/196332",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1564,7 +1813,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196332.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Railroad Circuits Diagram",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196332",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31874",
@@ -1579,7 +1833,7 @@
       "source_url": "https://www.artic.edu/artworks/31874",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1540/1552, reprinted 1889",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1590,7 +1844,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m31874.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39492",
@@ -1605,7 +1862,7 @@
       "source_url": "https://www.artic.edu/artworks/39492",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1883",
-      "category": null,
+      "category": "Nature morte",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1616,7 +1873,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m39492.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196346",
@@ -1631,9 +1891,9 @@
       "source_url": "https://www.artic.edu/artworks/196346",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1642,7 +1902,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196346.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 80 from The Plan of Chicago, 1909: Chicago. Diagram of City Center, Showing the Proposed Arrangement of Railroad Passenger Stations, the Complete Traction System, Including Rapid Transit, Subway, and Elevated Roads, and the Circuit Subway Line.",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196346",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196335",
@@ -1657,9 +1922,9 @@
       "source_url": "https://www.artic.edu/artworks/196335",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1668,7 +1933,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196335.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 74 from The Plan of Chicago,1909: Chicago. Diagram of the City Center, Showing the General Location of Existing Freight Yards and Railroad Lines, the Present Tunnel System and Proposed Circuit, and Connections for all these Services, Running to the Central Clearing Yards.",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196335",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31870",
@@ -1683,9 +1953,9 @@
       "source_url": "https://www.artic.edu/artworks/31870",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1478, reprinted 1889",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Afrique du Nord et Moyen-Orient",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1694,7 +1964,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m31870.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Libya, the Middle East and North Africa",
+      "geography_evidence_url": "https://www.artic.edu/artworks/31870",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31867",
@@ -1709,9 +1984,9 @@
       "source_url": "https://www.artic.edu/artworks/31867",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1511, reprinted 1889",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Monde",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1720,7 +1995,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m31867.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World: Tradewinds",
+      "geography_evidence_url": "https://www.artic.edu/artworks/31867",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196348",
@@ -1735,9 +2015,9 @@
       "source_url": "https://www.artic.edu/artworks/196348",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1909",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "États-Unis — Chicago",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1746,7 +2026,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m196348.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 91 from The Plan of Chicago, Chicago, Proposed Diagonal Arteries",
+      "geography_evidence_url": "https://www.artic.edu/artworks/196348",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-152512",
@@ -1761,7 +2046,7 @@
       "source_url": "https://www.artic.edu/artworks/152512",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1595, reprinted 1889",
-      "category": null,
+      "category": "Cartes et plans",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1772,7 +2057,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m152512.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31876",
@@ -1787,7 +2075,7 @@
       "source_url": "https://www.artic.edu/artworks/31876",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1531, reprinted 1889",
-      "category": null,
+      "category": "Histoire des sciences",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1798,7 +2086,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m31876.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31869",
@@ -1813,9 +2104,9 @@
       "source_url": "https://www.artic.edu/artworks/31869",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1538, reprinted 1889",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Cartes et plans",
+      "geography": "Italie — Rome",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -1824,7 +2115,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m31869.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Rome",
+      "geography_evidence_url": "https://www.artic.edu/artworks/31869",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-111986",
@@ -1839,7 +2135,7 @@
       "source_url": "https://www.artic.edu/artworks/111986",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1896–97",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1850,7 +2146,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m111986.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-82287",
@@ -1865,7 +2164,7 @@
       "source_url": "https://www.artic.edu/artworks/82287",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1891",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1876,7 +2175,15 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m82287.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "secondary_dimensions_evidence": {
+        "dimensions": "Image : 189 × 115,7 cm ; feuille visible : 191 × 117 cm",
+        "source": "https://www.artheonmuseum.org/artwork/moulin-rouge-la-goulue-aic-82287",
+        "rights": "Domaine public selon cette notice secondaire"
+      },
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13598",
@@ -1891,7 +2198,7 @@
       "source_url": "https://www.artic.edu/artworks/13598",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1893",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1902,7 +2209,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m13598.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13606",
@@ -1917,7 +2227,7 @@
       "source_url": "https://www.artic.edu/artworks/13606",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1895",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1928,7 +2238,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m13606.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-88629",
@@ -1943,7 +2256,7 @@
       "source_url": "https://www.artic.edu/artworks/88629",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1892",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1954,7 +2267,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m88629.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13602",
@@ -1969,7 +2285,7 @@
       "source_url": "https://www.artic.edu/artworks/13602",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1896",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -1980,7 +2296,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m13602.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63620",
@@ -1995,7 +2314,7 @@
       "source_url": "https://www.artic.edu/artworks/63620",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1892",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2006,13 +2325,16 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m63620.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-7945",
       "institution": "Art Institute of Chicago",
       "accession": "1931.155",
-      "title_fr": "L'ennemi ou le foyer ?",
+      "title_fr": "Le Hun ou le foyer ?",
       "title_fr_reviewed": false,
       "title_original": "Hun or Home?",
       "title_original_note": "Titre de la notice institutionnelle, pas nécessairement dans la langue de création.",
@@ -2021,7 +2343,7 @@
       "source_url": "https://www.artic.edu/artworks/7945",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1918",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2032,7 +2354,11 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m7945.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16907",
@@ -2047,7 +2373,7 @@
       "source_url": "https://www.artic.edu/artworks/16907",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1897",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2058,7 +2384,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m16907.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13591",
@@ -2073,7 +2402,7 @@
       "source_url": "https://www.artic.edu/artworks/13591",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1896",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2084,7 +2413,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m13591.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67181",
@@ -2099,7 +2431,7 @@
       "source_url": "https://www.artic.edu/artworks/67181",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1899",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2110,7 +2442,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m67181.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67166",
@@ -2125,7 +2460,7 @@
       "source_url": "https://www.artic.edu/artworks/67166",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1893",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2136,7 +2471,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m67166.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-110647",
@@ -2151,7 +2489,7 @@
       "source_url": "https://www.artic.edu/artworks/110647",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1896",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2162,7 +2500,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m110647.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67194",
@@ -2177,7 +2518,7 @@
       "source_url": "https://www.artic.edu/artworks/67194",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1892",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2188,7 +2529,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m67194.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63622",
@@ -2203,7 +2547,7 @@
       "source_url": "https://www.artic.edu/artworks/63622",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1895",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2214,7 +2558,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m63622.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67172",
@@ -2229,7 +2576,7 @@
       "source_url": "https://www.artic.edu/artworks/67172",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1893",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2240,7 +2587,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m67172.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-77145",
@@ -2255,7 +2605,7 @@
       "source_url": "https://www.artic.edu/artworks/77145",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1917",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2266,7 +2616,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m77145.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-60649",
@@ -2281,7 +2634,7 @@
       "source_url": "https://www.artic.edu/artworks/60649",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1893",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2292,7 +2645,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m60649.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-29979",
@@ -2307,7 +2663,7 @@
       "source_url": "https://www.artic.edu/artworks/29979",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1907",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2318,7 +2674,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m29979.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-183283",
@@ -2333,7 +2692,7 @@
       "source_url": "https://www.artic.edu/artworks/183283",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1899",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2344,7 +2703,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m183283.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67370",
@@ -2359,7 +2721,7 @@
       "source_url": "https://www.artic.edu/artworks/67370",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1893",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2370,7 +2732,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m67370.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63598",
@@ -2385,7 +2750,7 @@
       "source_url": "https://www.artic.edu/artworks/63598",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1896",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2396,7 +2761,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m63598.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-45334",
@@ -2411,7 +2779,7 @@
       "source_url": "https://www.artic.edu/artworks/45334",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1895",
-      "category": null,
+      "category": "Arts graphiques",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2422,7 +2790,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m45334.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-55394",
@@ -2437,7 +2808,7 @@
       "source_url": "https://www.artic.edu/artworks/55394",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1898/99",
-      "category": null,
+      "category": "Photographie ancienne",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2448,7 +2819,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m55394.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-70742",
@@ -2463,7 +2837,7 @@
       "source_url": "https://www.artic.edu/artworks/70742",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1899/1900",
-      "category": null,
+      "category": "Photographie ancienne",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2474,7 +2848,10 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m70742.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-18967",
@@ -2489,9 +2866,9 @@
       "source_url": "https://www.artic.edu/artworks/18967",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1904",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Photographie ancienne",
+      "geography": "France — Versailles",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -2500,7 +2877,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m18967.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Coin de Parc",
+      "geography_evidence_url": "https://www.artic.edu/artworks/18967",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-223184",
@@ -2515,9 +2897,9 @@
       "source_url": "https://www.artic.edu/artworks/223184",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1900",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Photographie ancienne",
+      "geography": "France — Paris, rue des Blancs-Manteaux",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -2526,7 +2908,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m223184.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cabaret de l'Homme Armé, Rue des Blancs-Manteaux",
+      "geography_evidence_url": "https://www.artic.edu/artworks/223184",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-124050",
@@ -2541,9 +2928,9 @@
       "source_url": "https://www.artic.edu/artworks/124050",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "1905",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Photographie ancienne",
+      "geography": "France — Versailles, Grand Trianon",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -2552,7 +2939,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m124050.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Grand Trianon",
+      "geography_evidence_url": "https://www.artic.edu/artworks/124050",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-60482",
@@ -2567,9 +2959,9 @@
       "source_url": "https://www.artic.edu/artworks/60482",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1900",
-      "category": null,
-      "geography": null,
-      "geography_verified": false,
+      "category": "Photographie ancienne",
+      "geography": "France — Nice",
+      "geography_verified": true,
       "original_dimensions": null,
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
@@ -2578,7 +2970,12 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m60482.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Olivier, Nice (Olive Tree, Nice)",
+      "geography_evidence_url": "https://www.artic.edu/artworks/60482",
+      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-55402",
@@ -2593,7 +2990,7 @@
       "source_url": "https://www.artic.edu/artworks/55402",
       "source_dataset_blob": "545dcf62ada424bf00668b02e9418576908cc523",
       "date": "c. 1899/1900",
-      "category": null,
+      "category": "Photographie ancienne",
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
@@ -2604,7 +3001,38 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m55402.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier"
+      "editorial_status": "à vérifier",
+      "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
+      "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
+      "rights_source": "https://www.artic.edu/open-access/open-access-images"
     }
-  ]
+  ],
+  "editorial_review": {
+    "date": "2026-12-22",
+    "method": "Catégorisation thématique des 100 titres issus de l’export institutionnel. Toponymes explicites uniquement ; aucune déduction à partir de la nationalité ou des motifs. Les dimensions et droits cités par des sources secondaires sont des indices, jamais des validations. Aucun test de téléchargement/décodage réussi lors de ce contrôle.",
+    "categories": {
+      "Art japonais": 18,
+      "Animaux": 1,
+      "Légendes et mythes": 1,
+      "Botanique et fleurs": 3,
+      "Portraits": 3,
+      "Motifs décoratifs": 12,
+      "Paysages": 4,
+      "Art religieux": 5,
+      "Cartes et plans": 19,
+      "Art figuratif": 1,
+      "Scènes de vie": 1,
+      "Nature morte": 1,
+      "Histoire des sciences": 1,
+      "Arts graphiques": 23,
+      "Photographie ancienne": 7
+    },
+    "geography_documented": 36,
+    "translated_titles_corrected": 13,
+    "secondary_evidence_count": 3,
+    "rights_verified": 0,
+    "image_verified": 0,
+    "source_policy": "https://api.artic.edu/docs/#copyright",
+    "network": "Requête directe API et image inaccessible, tentative locale DNS en échec; documentation publique consultée."
+  }
 }
