@@ -1,0 +1,74 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-22",
+  "status": "Revue institutionnelle indépendante, non publiée",
+  "notes": [
+    "Deux notices distinctes contrôlées auprès du Met et deux reproductions effectivement affichées en consultation web.",
+    "Aucun accès local aux octets, aucune empreinte ni dimensions pixel certifiées : ne pas promouvoir dans le catalogue actif.",
+    "La géographie décrit le sujet et non le lieu de création. Le deuxième format original doit encore être confirmé pour un tirage de la double page.",
+    "Aucun navigateur local ou public de la boutique testé pendant cette revue. Aucun déploiement."
+  ],
+  "records": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "title_fr_reviewed": true,
+      "rights_verified": true,
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "license": "CC0 1.0",
+      "dimensions_verified": true,
+      "geography": "Corse",
+      "geography_verified": true,
+      "image_verified": false,
+      "image_visual_check": {
+        "date": "2026-12-22",
+        "method": "Affichage effectif de la reproduction institutionnelle par consultation web, contrôle visuel de concordance avec la notice ; téléchargement et SHA-256 locaux non effectués."
+      },
+      "status": "Candidat non publié : audit binaire et décodage local requis",
+      "category": "Corse",
+      "id": "met-415970",
+      "accession": "59.654.17(28)",
+      "title_fr": "Habit de la Corse, de la série « Costumes des Peuples Étrangers »",
+      "title_original": "Hab.t de la Corse, from the playing cards (for quartets) \"Costumes des Peuples Étrangers\"",
+      "artist": "Anonyme français, XVIIIe siècle",
+      "date": "1700–1799",
+      "medium": "Eau-forte et aquarelle",
+      "original_dimensions": "8,1 × 5,3 cm (hauteur × largeur)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/415970",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/415970/776523/main-image",
+      "geography_evidence": "Titre et inscription Hab.t de la Corse visibles sur la carte ; classement costume corse, non paysage ou lieu de création.",
+      "rights_evidence": "Notice portant la mention Public Domain et politique institutionnelle autorisant la réutilisation commerciale CC0.",
+      "visual_observation": "Deux personnages en costume, carte gravée coloriée, inscription corse."
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "title_fr_reviewed": true,
+      "rights_verified": true,
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "license": "CC0 1.0",
+      "dimensions_verified": false,
+      "geography": "Corse",
+      "geography_verified": true,
+      "image_verified": false,
+      "image_visual_check": {
+        "date": "2026-12-22",
+        "method": "Affichage effectif de la reproduction institutionnelle par consultation web, contrôle visuel de concordance avec la notice ; téléchargement et SHA-256 locaux non effectués."
+      },
+      "status": "Candidat non publié : audit binaire et décodage local requis",
+      "category": "Corse",
+      "id": "met-16082",
+      "accession": "50.130.151kk verso",
+      "title_fr": "Corse, 1904 (extrait d’un carnet de croquis)",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "date": "1904",
+      "medium": "Graphite et aquarelle sur papier",
+      "original_dimensions": "14,9 × 21,9 cm (hauteur × largeur, selon la notice ; ne pas assimiler au ratio de la reproduction)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "geography_evidence": "Le titre de la notice identifie explicitement la Corse, inscription Corsica visible ; site précis non établi.",
+      "rights_evidence": "Notice portant la mention Public Domain et autorisant explicitement la réutilisation commerciale. Politique CC0 du musée. L’ancien lien de téléchargement direct ne répond pas, mais l’URL IIIF affichée ici a rendu une image.",
+      "visual_observation": "Paysage montagneux côtier en double page ; vérifier si les dimensions cataloguées se rapportent à une page avant de proposer un format original.",
+      "dimensions_notice_verified": true
+    }
+  ]
+}
