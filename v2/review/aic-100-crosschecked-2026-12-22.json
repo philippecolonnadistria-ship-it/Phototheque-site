@@ -4,7 +4,7 @@
   "status": "review-only",
   "source_dataset": "https://github.com/art-institute-of-chicago/api-data/blob/main/getting-started/allArtworks.jsonl",
   "source_blob": "545dcf62ada424bf00668b02e9418576908cc523",
-  "method": "100 identifiants et titres contrôlés contre l’export institutionnel, rapprochement en lecture seule avec les URL et l’index des miniatures de l’ancien dépôt. Les droits, dimensions et images ne sont pas encore vérifiés. Les catégories anciennes ne sont pas réutilisées. Titres français proposés, non relus.",
+  "method": "100 identifiants et titres contrôlés contre l’export institutionnel ; vérifications individuelles consignées dans chaque fiche. Les anciennes catégories ne sont pas réutilisées. Les titres français restent des propositions éditoriales.",
   "records": [
     {
       "id": "aic-24645",
@@ -22,7 +22,7 @@
       "category": "Art japonais",
       "geography": "Japon — Kanagawa et mont Fuji",
       "geography_verified": true,
-      "original_dimensions": null,
+      "original_dimensions": "25.4 × 37.6 cm (10 × 14 3/4 in.)",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -30,7 +30,7 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m24645.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "dimensions et domaine public institutionnel confirmés ; droits image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/24645",
@@ -40,7 +40,27 @@
         "source": "https://niceartinstitute.org/gallery/24645?from=%2Fgallery%2Fartists%2Fby-Katsushika%2520Hokusai",
         "rights": "CC0 selon cette notice secondaire"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "dimensions_verified": true,
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/24645",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/24645",
+        "consulted": "2026-12-22",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "b3974542-b9b4-7568-fc4b-966738f61d78",
+        "source_updated_at": "2026-06-17T09:53:49-05:00",
+        "api_timestamp": "2026-12-21T22:06:17-06:00",
+        "policy": "https://api.artic.edu/docs/#copyright",
+        "note": "Statut domaine public de la fiche et identifiant image confirmés par l’API officielle. La licence CC0 de métadonnées n’est pas assimilée à une licence d’image. Politique spécifique de reproduction et accessibilité de l’image à confirmer avant publication."
+      },
+      "image_master_pixels_reported": {
+        "width": 6679,
+        "height": 4577,
+        "source": "https://api.artic.edu/api/v1/artworks/24645"
+      },
+      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement."
     },
     {
       "id": "aic-21720",
@@ -215,7 +235,7 @@
       "category": "Légendes et mythes",
       "geography": null,
       "geography_verified": false,
-      "original_dimensions": null,
+      "original_dimensions": "25.6 × 18.1 cm (10 1/8 × 7 3/16 in.)",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -223,11 +243,31 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m47398.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "dimensions et domaine public institutionnel confirmés ; droits image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "Traduction éditoriale corrigée à partir du titre source ; validation finale en attente.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "dimensions_verified": true,
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/47398",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/47398",
+        "consulted": "2026-12-22",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "792d6c6e-1782-dc76-f75a-35e8d1a60357",
+        "source_updated_at": "2026-07-09T09:42:03-05:00",
+        "api_timestamp": "2026-12-16T09:09:50-06:00",
+        "policy": "https://api.artic.edu/docs/#copyright",
+        "note": "Statut domaine public de la fiche et identifiant image confirmés par l’API officielle. La licence CC0 de métadonnées n’est pas assimilée à une licence d’image. Politique spécifique de reproduction et accessibilité de l’image à confirmer avant publication."
+      },
+      "image_master_pixels_reported": {
+        "width": 5785,
+        "height": 8045,
+        "source": "https://api.artic.edu/api/v1/artworks/47398"
+      },
+      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement."
     },
     {
       "id": "aic-2887",
@@ -3033,6 +3073,21 @@
     "rights_verified": 0,
     "image_verified": 0,
     "source_policy": "https://api.artic.edu/docs/#copyright",
-    "network": "Requête directe API et image inaccessible, tentative locale DNS en échec; documentation publique consultée."
+    "network": "Requête directe API et image inaccessible, tentative locale DNS en échec; documentation publique consultée.",
+    "institutional_public_domain_verified": 2,
+    "dimensions_verified": 2,
+    "latest_check": {
+      "date": "2026-12-22",
+      "api_success": 2,
+      "api_unavailable": 8,
+      "iiif_success": 0,
+      "iiif_attempts": 2,
+      "local_network": "DNS indisponible",
+      "unit_tests": "non exécutés",
+      "browser_local": "non exécuté",
+      "browser_public": "non exécuté",
+      "publication": "aucune",
+      "note": "Deux fiches officielles API JSON accessibles via consultation web ; identité et identifiant IIIF recoupés. Huit autres requêtes API et deux requêtes IIIF non accessibles. Aucune œuvre promue."
+    }
   }
 }
