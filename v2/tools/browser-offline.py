@@ -1,0 +1,117 @@
+"""La Fifoutheque — local Chromium UI test, in-memory fixture transport.
+No external requests, no real artworks, no deployment. Requires local Playwright + Chromium.
+Usage: python tools/browser-offline.py [index.html]
+
+2026-12-22: Chromium 144.0.7559.96, source Git blob
+8075d06cb1c9529baf5c7068ad7e9521f9410460, verified with git hash-object.
+PASS desktop 1280x800; PASS mobile 390x844; PASS missing catalogue.
+Normal page.goto blocked (ERR_BLOCKED_BY_ADMINISTRATOR), including intercepted test origin.
+The in-memory DOM test does not certify HTTP hosting, real images or public navigation.
+100 synthetic valid rows + one synthetic rejected row; no catalogue promoted.
+Institutional API DNS failure locally; direct AIC/CMA requests via web also inaccessible.
+CMA policy: https://www.clevelandart.org/open-access
+AIC documentation: https://api.artic.edu/docs/
+"""
+import base64
+import json
+import os
+import sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+
+INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / 'index.html'
+HTML = INDEX.read_bytes()
+ORIGIN = 'https://fifoutheque.test'
+PIXEL = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
+
+def fixture(i):
+    return dict(id=f'test-{i}', title_fr=f'Épreuve fictive {i:03}', title_original=f'Test {i:03}',
+                title_fr_reviewed=True, artist='Artiste fictif', category='Estampe' if i < 50 else 'Peinture',
+                geography='Corse' if i == 0 else None, geography_verified=i == 0,
+                geography_evidence='Fixture synthétique' if i == 0 else '',
+                original_dimensions='20 × 30 cm', dimensions_verified=True,
+                rights_verified=True, image_verified=True,
+                source_url=f'{ORIGIN}/notice/{i}', rights_url=f'{ORIGIN}/rights',
+                image_url=f'{ORIGIN}/image/{i}.png')
+
+ROWS = [fixture(i) for i in range(100)]
+ROWS.append(dict(fixture(100), rights_verified=False))
+
+def run(browser, viewport, missing_catalogue=False):
+    page = browser.new_page(viewport=viewport)
+    page.set_default_timeout(5000)
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    # Inject a fixture transport in an isolated about:blank document; no network navigation.
+    # The application HTML/JS is otherwise unchanged. Image decode uses actual data PNGs.
+    payload = json.dumps(ROWS, ensure_ascii=True)
+    pixel = base64.b64encode(PIXEL).decode('ascii')
+    shim = f"""<script>
+    window.fetch = async (url) => {{
+      if (url !== './catalogue-validated.json') throw Error('Unexpected request');
+      return {{ok: {str(not missing_catalogue).lower()}, json: async () => {payload}}};
+    }};
+    const srcDescriptor=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');
+    Object.defineProperty(HTMLImageElement.prototype,'src',{{...srcDescriptor,set(url){{
+      if (!url.startsWith('{ORIGIN}/image/')) throw Error('Unexpected image');
+      srcDescriptor.set.call(this,url.endsWith('/1.png')?'data:image/png;base64,AAAA':'data:image/png;base64,{pixel}');
+    }}}});
+    </script>"""
+    page.route('**/*', lambda route: route.abort())
+    page.set_content(HTML.decode('utf-8').replace('<script type="module">',shim+'<script type="module">',1),wait_until='domcontentloaded')
+    expect(page).to_have_title('La Fifoutheque')
+    if missing_catalogue:
+        expect(page.locator('#status')).to_contain_text('aucune œuvre publiée')
+        expect(page.locator('#grid article')).to_have_count(0)
+        expect(page.locator('#order')).to_be_disabled()
+    else:
+        expect(page.locator('#status')).to_have_text('100 œuvres')
+        expect(page.locator('#grid article')).to_have_count(24)
+        expect(page.locator('#page')).to_have_text('1 / 5')
+        page.locator('#next').click()
+        expect(page.locator('#page')).to_have_text('2 / 5')
+        expect(page.locator('#grid h2').first).to_have_text('Épreuve fictive 024')
+        page.locator('#category').select_option('Peinture')
+        expect(page.locator('#status')).to_have_text('50 œuvres')
+        page.locator('#category').select_option('')
+        page.locator('#geography').select_option('Corse')
+        expect(page.locator('#grid article')).to_have_count(1)
+        expect(page.locator('#grid')).to_contain_text('Lieu représenté : Corse')
+        page.locator('#geography').select_option('')
+        page.locator('#q').fill('epreuve fictive 000')
+        card = page.locator('#grid article')
+        expect(card).to_have_count(1)
+        expect(card.locator('a')).to_have_count(2)
+        selects = card.locator('select')
+        selects.nth(0).select_option('3900')
+        selects.nth(1).select_option('2500')
+        selects.nth(2).select_option('1000')
+        expect(card.locator('form p')).to_contain_text('74,00')
+        card.locator('button').scroll_into_view_if_needed()
+        expect(card.locator('button')).to_be_enabled()
+        card.locator('button').click()
+        expect(page.locator('#total')).to_contain_text('74,00')
+        page.locator('#order').click()
+        expect(page.locator('#confirmation')).to_contain_text('Aucun paiement')
+        page.get_by_role('button', name='Retirer').click()
+        expect(page.locator('#order')).to_be_disabled()
+        page.locator('#q').fill('epreuve fictive 001')
+        expect(card).to_contain_text('Image indisponible')
+        expect(card.locator('button')).to_be_disabled()
+        page.locator('#q').fill('epreuve fictive 100')
+        expect(page.locator('#grid article')).to_have_count(0)
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Horizontal overflow'
+    assert not errors, errors
+    page.close()
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH', '/usr/bin/chromium'),
+                                headless=True, args=['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])
+    print('Chromium', browser.version)
+    run(browser, {'width': 1280, 'height': 800})
+    print('PASS desktop: pagination, filters, rights gate, pricing, cart, fake order, broken image')
+    run(browser, {'width': 390, 'height': 844})
+    print('PASS mobile: same scenarios')
+    run(browser, {'width': 390, 'height': 844}, missing_catalogue=True)
+    print('PASS unavailable catalogue: no products, no order')
+    browser.close()
