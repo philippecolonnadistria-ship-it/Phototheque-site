@@ -1,0 +1,67 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-22",
+  "status": "review-only",
+  "source": "Ancien dépôt, branche par défaut, lecture seule. Ces miniatures ne sont ni copiées ni autorisées pour publication.",
+  "candidate_blob": "630c562c1d7bff4c5a2a6d612993efad76495bb3",
+  "method": "Récupération des octets Base64 via GitHub, vérification SOI/EOI et dimensions de segment SOF. Ce n'est pas un décodage JPEG ni une preuve de correspondance avec la notice institutionnelle. Aucun champ image_verified ou rights_verified modifié.",
+  "network": "DNS local indisponible pour les URL de l'Art Institute of Chicago; notices directes également indisponibles via recherche web.",
+  "rights_policy": "https://api.artic.edu/docs/",
+  "counts": {
+    "attempted": 5,
+    "structurally_valid": 5,
+    "distinct_blob_shas": 5
+  },
+  "audit": [
+    {
+      "id": "aic-24645",
+      "path": "thumbs/m24645.jpg",
+      "blob_sha": "8c286e9cbd9a8c354dc7c3f01a2b5df2ddf0a410",
+      "bytes": 118958,
+      "width": 800,
+      "height": 549,
+      "jpeg_header_and_end": true,
+      "status": "structure JPEG contrôlée; décodage intégral, identité visuelle et droits non vérifiés"
+    },
+    {
+      "id": "aic-21720",
+      "path": "thumbs/m21720.jpg",
+      "blob_sha": "f13017f9d2d4f9f7ebea876b85cde76af368883d",
+      "bytes": 84949,
+      "width": 368,
+      "height": 800,
+      "jpeg_header_and_end": true,
+      "status": "structure JPEG contrôlée; décodage intégral, identité visuelle et droits non vérifiés"
+    },
+    {
+      "id": "aic-87008",
+      "path": "thumbs/m87008.jpg",
+      "blob_sha": "b02a49012acfd20077824c3fbc545dbac2496920",
+      "bytes": 73719,
+      "width": 800,
+      "height": 553,
+      "jpeg_header_and_end": true,
+      "status": "structure JPEG contrôlée; décodage intégral, identité visuelle et droits non vérifiés"
+    },
+    {
+      "id": "aic-2914",
+      "path": "thumbs/m2914.jpg",
+      "blob_sha": "b92f3598c18ca9908eb4b9dff109d5575ec7a5dd",
+      "bytes": 119323,
+      "width": 570,
+      "height": 800,
+      "jpeg_header_and_end": true,
+      "status": "structure JPEG contrôlée; décodage intégral, identité visuelle et droits non vérifiés"
+    },
+    {
+      "id": "aic-2906",
+      "path": "thumbs/m2906.jpg",
+      "blob_sha": "a059e4faeae6b09e8e0fac7298a85f3f0b5491a9",
+      "bytes": 122492,
+      "width": 558,
+      "height": 800,
+      "jpeg_header_and_end": true,
+      "status": "structure JPEG contrôlée; décodage intégral, identité visuelle et droits non vérifiés"
+    }
+  ]
+}
