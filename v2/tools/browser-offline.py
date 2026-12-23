@@ -38,7 +38,7 @@ def fixture(i):
 ROWS = [fixture(i) for i in range(100)]
 ROWS.append(dict(fixture(100), rights_verified=False))
 
-def run(browser, viewport, missing_catalogue=False, below_minimum=False):
+def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore=False):
     page = browser.new_page(viewport=viewport)
     page.set_default_timeout(5000)
     errors = []
@@ -47,7 +47,23 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False):
     # The application HTML/JS is otherwise unchanged. Image decode uses actual data PNGs.
     payload = json.dumps(ROWS[:99] if below_minimum else ROWS, ensure_ascii=True)
     pixel = base64.b64encode(PIXEL).decode('ascii')
+    # Synthetic localStorage: about:blank has no stable origin in this test transport.
+    # Check restored items independently of real browser-origin persistence.
+    opts = '50 × 70 cm / Toile / Protection mate'
+    seed = [
+        dict(id='test-0', title=ROWS[0]['title_fr'], options=opts, price=7400),
+        dict(id='test-0', title=ROWS[0]['title_fr'], options=opts, price=1),
+        dict(id='test-1', title=ROWS[1]['title_fr'], options=opts, price=7400),
+        dict(id='test-100', title=ROWS[100]['title_fr'], options=opts, price=7400),
+        dict(id='test-2', title='Titre obsolète', options=opts, price=7400),
+    ] if restore else []
+    seed_json = json.dumps(json.dumps(seed, ensure_ascii=True), ensure_ascii=True)
     shim = f"""<script>
+    const cartMemory = new Map([['la-fifoutheque:v2:cart', {seed_json}]]);
+    Object.defineProperty(window, 'localStorage', {{configurable:true,value:{{
+      getItem: key => cartMemory.get(key) ?? null,
+      setItem: (key,value) => cartMemory.set(key,String(value))
+    }}}});
     window.fetch = async (url) => {{
       if (url !== './catalogue-validated.json') throw Error('Unexpected request');
       return {{ok: {str(not missing_catalogue).lower()}, json: async () => {payload}}};
@@ -69,6 +85,19 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False):
         expect(page.locator('#status')).to_contain_text('minimum de 100 œuvres validées non atteint')
         expect(page.locator('#grid article')).to_have_count(0)
         expect(page.locator('#order')).to_be_disabled()
+    elif restore:
+        expect(page.locator('#status')).to_have_text('100 œuvres')
+        expect(page.locator('#cart > p')).to_have_count(1)
+        expect(page.locator('#cart')).to_contain_text(ROWS[0]['title_fr'])
+        expect(page.locator('#total')).to_contain_text('74,00')
+        expect(page.locator('#order')).to_be_enabled()
+        assert page.evaluate("""() => {
+            const rows=JSON.parse(localStorage.getItem('la-fifoutheque:v2:cart'));
+            return rows.length===1 && rows[0].id==='test-0' && rows[0].price===7400;
+        }""")
+        page.get_by_role('button', name='Retirer').click()
+        expect(page.locator('#order')).to_be_disabled()
+        assert page.evaluate("JSON.parse(localStorage.getItem('la-fifoutheque:v2:cart')).length===0")
     else:
         expect(page.locator('#status')).to_have_text('100 œuvres')
         expect(page.locator('#grid article')).to_have_count(24)
@@ -121,4 +150,6 @@ with sync_playwright() as p:
     print('PASS unavailable catalogue: no products, no order')
     run(browser, {'width': 390, 'height': 844}, below_minimum=True)
     print('PASS 99 valid rows: catalogue and order blocked')
+    run(browser, {'width': 390, 'height': 844}, restore=True)
+    print('PASS synthetic cart restoration: stale title, altered price, rejected artwork, failed image excluded; removal persisted in shim')
     browser.close()
