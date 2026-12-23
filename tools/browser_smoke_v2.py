@@ -1,9 +1,22 @@
-"""Local Chromium smoke test. Synthetic fixtures only, never deploy.
+"""Local Chromium smoke test. Synthetic fixtures intercepted in memory only.
 Run: python tools/browser_smoke_v2.py (requires Playwright and Chromium).
-2026-12-21: attempted local HTTP navigation; blocked by browser administrator
-policy before assertions. No browser pass claimed.
+Set CHROMIUM_SINGLE_PROCESS=1 only in a restricted local test sandbox.
+Set FIFOUTHEQUE_DOM_ONLY=1 for the simulated DOM test (no HTTP navigation).
+This does not validate any real artwork, rights, image or public deployment.
+
+2026-12-23: Chromium 144.0.7559.96, DOM-only mode: PASS threshold 100,
+PASS 1440px and 390px (pagination, filters, search, rights exclusion,
+original format, price, cart reload, fake order, broken image).
+Tested HTML blob 9b88601063e5619a3108ce14fd380912deb48f44, copied locally
+excluding trailing journal comments; executable prefix matched 13764
+UTF-16 code units and FNV-1a 665812933. Mocked fetch, images and storage.
+HTTP-local mode: ERR_BLOCKED_BY_ADMINISTRATOR at 127.0.0.1 before assertions.
+AIC API local DNS failed again; https://api.artic.edu/docs/ accessible by
+web search. No real catalogue validation, no public browser test, no
+deployment, no new unit-test claim. IA suspended.
 """
 import functools
+import json
 import http.server
 import os
 from pathlib import Path
@@ -13,48 +26,109 @@ from playwright.sync_api import sync_playwright, expect
 ROOT = Path(__file__).resolve().parents[1] / 'v2'
 SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="50"><rect width="40" height="50" fill="gray"/></svg>'
 
+
 def run():
-    rows = [dict(id=str(i), title_fr=f'Épreuve {i:02d}', title_original=f'Fixture {i:02d}',
+    rows = [dict(id=str(i), title_fr=f'Épreuve {i:03d}', title_original=f'Fixture {i:03d}',
                  artist='Test local', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True,
                  original_dimensions='30 × 40 cm', source_url=f'https://fixture.invalid/notice/{i}', rights_url='https://fixture.invalid/rights',
-                 image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50, image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z')) for i in range(25)]
-    rows.append(dict(rows[0], id='unverified', title_fr='Interdite', rights_verified=False, image_url='https://fixture.invalid/unverified.svg'))
-    rows.append(dict(rows[0], id='broken', title_fr='Image cassée', image_url='https://fixture.invalid/broken.svg'))
-    for j, row in enumerate(rows):
-        if row is not None:
-            row['source_url'] = f'https://fixture.invalid/notice/{j}'
-            row['image_audit'] = dict(bytes=100, sha256=f'{j:064x}', checked_at='2026-12-23T09:00:00Z')
+                 image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50,
+                 image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'),
+                 category='Peinture') for i in range(100)]
+    rows[0].update(category='Affiches de cinéma', original_dimensions='120 × 160 cm (ordre de la notice)',
+                   geography='Corse', geography_verified=True, geography_evidence='Fixture locale uniquement')
+    rows.append(dict(rows[1], id='unverified', title_fr='Interdite', rights_verified=False,
+                     source_url='https://fixture.invalid/notice/100', image_url='https://fixture.invalid/unverified.svg',
+                     image_audit=dict(bytes=100, sha256=f'{100:064x}', checked_at='2026-12-23T09:00:00Z')))
+    rows.append(dict(rows[1], id='broken', title_fr='Image cassée', source_url='https://fixture.invalid/notice/101',
+                     image_url='https://fixture.invalid/broken.svg',
+                     image_audit=dict(bytes=100, sha256=f'{101:064x}', checked_at='2026-12-23T09:00:00Z')))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_BIN', '/usr/bin/chromium'), args=['--no-sandbox'])
-            for width in (1280, 390):
-                page = browser.new_page(viewport={'width': width, 'height': 850})
-                errors = []
-                page.on('pageerror', lambda error: errors.append(str(error)))
-                page.route('**/catalogue-validated.json', lambda route: route.fulfill(json=rows))
+            args = ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu']
+            if os.getenv('CHROMIUM_SINGLE_PROCESS') == '1':
+                args += ['--no-zygote', '--single-process']
+            browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_BIN', '/usr/bin/chromium'), args=args, timeout=10000)
+            print('Chromium', browser.version, flush=True)
+            url = f'http://127.0.0.1:{server.server_port}/index.html'
+            # Reuse a single context in single-process mode; clear storage between scenarios.
+            context = browser.new_context(viewport={'width': 1440, 'height': 850})
+            page = context.new_page()
+            errors = []
+            page.on('pageerror', lambda error: errors.append(str(error)))
+            in_memory = os.getenv('FIFOUTHEQUE_DOM_ONLY') == '1'
+            fixture = rows[:99]
+            def load(saved=None):
+                if not in_memory:
+                    page.goto(url, timeout=10000)
+                    return
+                # No network navigation: inject synthetic fetch, image and storage adapters.
+                import base64
+                payload = json.dumps(fixture, ensure_ascii=False).replace('</', '<\\/')
+                image = 'data:image/svg+xml;base64,' + base64.b64encode(SVG.encode()).decode()
+                setup = f"""<script>
+                const fixture={payload};
+                const store=new Map(Object.entries({json.dumps(saved or {})}));
+                Object.defineProperty(window,'localStorage',{{configurable:true,value:{{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),clear:()=>store.clear()}}}});
+                window.snapshotFixtureStorage=()=>Object.fromEntries(store);
+                window.fetch=async()=>({{ok:true,json:async()=>fixture}});
+                const original=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');
+                Object.defineProperty(HTMLImageElement.prototype,'src',{{configurable:true,get:original.get,set(v){{original.set.call(this,String(v).includes('broken')?'data:image/png;base64,invalid':{json.dumps(image)});}}}});
+                </script>"""
+                # A fresh document and JS global for every synthetic reload.
+                page.goto('about:blank', timeout=10000)
+                html=(ROOT/'index.html').read_text(encoding='utf-8')
+                page.set_content(html.replace('<script type="module">', setup+'<script type="module">', 1), timeout=10000)
+            if not in_memory:
                 page.route('https://fixture.invalid/**', lambda route: route.fulfill(status=404, body='') if 'broken' in route.request.url else route.fulfill(content_type='image/svg+xml', body=SVG))
-                page.goto(f'http://127.0.0.1:{server.server_port}/index.html')
+                page.route('**/catalogue-validated.json', lambda route: route.fulfill(json=fixture))
+            load()
+            expect(page.locator('#status')).to_contain_text('minimum de 100')
+            expect(page.locator('article')).to_have_count(0)
+            expect(page.locator('#order')).to_be_disabled()
+            print('PASS Chromium: initial 100-work minimum enforced', flush=True)
+            fixture = rows
+            for width in (1440, 390):
+                page.set_viewport_size({'width': width, 'height': 850})
+                load()
+                page.evaluate('localStorage.clear()')
+                load()
                 expect(page).to_have_title('La Fifoutheque')
-                expect(page.locator('#status')).to_have_text('26 œuvres')
+                expect(page.locator('#status')).to_have_text('101 œuvres')
                 expect(page.locator('article')).to_have_count(24)
                 expect(page.locator('#prev')).to_be_disabled()
-                page.locator('#next').click()
-                expect(page.locator('article')).to_have_count(2)
+                for _ in range(4):
+                    page.locator('#next').click()
+                expect(page.locator('article')).to_have_count(5)
                 expect(page.locator('#next')).to_be_disabled()
                 page.locator('#q').fill('interdite')
                 expect(page.locator('article')).to_have_count(0)
-                page.locator('#q').fill('epreuve 00')
+                page.locator('#q').fill('')
+                page.locator('#geography').select_option('Corse')
+                expect(page.locator('article')).to_have_count(1)
+                page.locator('#category').select_option('Peinture')
+                expect(page.locator('article')).to_have_count(0)
+                page.locator('#category').select_option('Affiches de cinéma')
+                expect(page.locator('article')).to_have_count(1)
+                page.locator('#geography').select_option('')
+                page.locator('#category').select_option('')
+                page.locator('#q').fill('epreuve 000')
                 expect(page.locator('article')).to_have_count(1)
                 article = page.locator('article')
                 article.scroll_into_view_if_needed()
                 expect(article.locator('button')).to_be_enabled()
-                article.locator('select').nth(0).select_option('3900')
-                article.locator('select').nth(1).select_option('2500')
-                article.locator('select').nth(2).select_option('1000')
+                expect(article.locator('select').nth(0)).to_contain_text('120 × 160 cm (ordre source)')
+                article.locator('select').nth(0).select_option('70 × 50 cm')
+                article.locator('select').nth(1).select_option('Toile')
+                article.locator('select').nth(2).select_option('Protection mate')
                 article.locator('button').click()
+                expect(page.locator('#total')).to_contain_text('74,00')
+                if in_memory:
+                    load(page.evaluate('snapshotFixtureStorage()'))
+                else:
+                    page.reload(timeout=10000)
                 expect(page.locator('#total')).to_contain_text('74,00')
                 page.locator('#order').click()
                 expect(page.locator('#confirmation')).to_contain_text('Aucun paiement')
@@ -65,8 +139,7 @@ def run():
                 expect(article).to_contain_text('Image indisponible')
                 expect(article.locator('button')).to_be_disabled()
                 assert not errors, errors
-                print(f'PASS Chromium {width}px: pagination, accent search, rights exclusion, price, cart, fake order, broken image')
-                page.close()
+                print(f'PASS Chromium {width}px ({"DOM simulé" if in_memory else "HTTP local"}): pagination, accent search, filters, rights exclusion, original format, price, cart reload, fake order, broken image', flush=True)
             browser.close()
     finally:
         server.shutdown()
