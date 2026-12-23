@@ -1,0 +1,123 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-23",
+  "status": "revue non publiée",
+  "records": [
+    {
+      "institution": "Metropolitan Museum of Art",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "license": "CC0 — Open Access, reproduction signalée Public Domain par le Met",
+      "dimensions_verified": true,
+      "title_fr_reviewed": true,
+      "image_verified": false,
+      "consulted": "2026-12-23",
+      "title_original_note": "Titre de la notice du musée, traduction éditoriale française sauf inscription visible.",
+      "rights_scope": "Statut Open Access du musée et auteurs décédés depuis plus de 70 ans ; autres droits éventuels à considérer. Pas de garantie juridique absolue.",
+      "id": "met-16083",
+      "accession": "50.130.151ll recto",
+      "title_fr": "Corse, 1904 (carnet de croquis)",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "date": "1904",
+      "medium": "Graphite et aquarelle sur papier",
+      "original_dimensions": "14.9 × 21.9 cm",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16083",
+      "category": "Corse",
+      "geography": "Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre institutionnel explicitement géographique ; inscription Corsica visible au bas de l'aquarelle. Lieu précis non établi.",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image",
+      "image_web_rendered": true,
+      "image_check_note": "Image institutionnelle effectivement rendue par la consultation web le 23 décembre 2026 ; pas d'empreinte SHA256 ni de décodage local."
+    },
+    {
+      "institution": "Metropolitan Museum of Art",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "license": "CC0 — Open Access, reproduction signalée Public Domain par le Met",
+      "dimensions_verified": true,
+      "title_fr_reviewed": true,
+      "image_verified": false,
+      "consulted": "2026-12-23",
+      "title_original_note": "Titre de la notice du musée, traduction éditoriale française sauf inscription visible.",
+      "rights_scope": "Statut Open Access du musée et auteurs décédés depuis plus de 70 ans ; autres droits éventuels à considérer. Pas de garantie juridique absolue.",
+      "id": "met-16082",
+      "accession": "50.130.151kk verso",
+      "title_fr": "Corse, 1904 (carnet de croquis)",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "date": "1904",
+      "medium": "Graphite et aquarelle sur papier",
+      "original_dimensions": "14.9 × 21.9 cm",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "category": "Corse",
+      "geography": "Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre du carnet dans la notice du musée ; lieu précis non établi. Objet distinct de 16083.",
+      "image_url": "https://images.metmuseum.org/CRDImages/ad/original/264999.jpg",
+      "image_web_rendered": false,
+      "image_check_note": "Lien de téléchargement de la notice officielle identifié ; accès direct non obtenu lors de cette consultation."
+    },
+    {
+      "institution": "Metropolitan Museum of Art",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "license": "CC0 — Open Access, reproduction signalée Public Domain par le Met",
+      "dimensions_verified": true,
+      "title_fr_reviewed": true,
+      "image_verified": false,
+      "consulted": "2026-12-23",
+      "title_original_note": "Titre de la notice du musée, traduction éditoriale française sauf inscription visible.",
+      "rights_scope": "Statut Open Access du musée et auteurs décédés depuis plus de 70 ans ; autres droits éventuels à considérer. Pas de garantie juridique absolue.",
+      "id": "met-812230",
+      "accession": "53.600.1530",
+      "title_fr": "Les Pêcheurs corses",
+      "title_original": "The Corsican Fishermen",
+      "artist": "Robert Daudet (1737–1824), d’après Joseph Vernet (1714–1789)",
+      "date": "1767",
+      "medium": "Gravure",
+      "original_dimensions": "34.3 × 43.2 cm (feuille rognée)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/812230",
+      "category": "Estampes",
+      "theme": "Corse",
+      "geography": null,
+      "geography_verified": false,
+      "geography_evidence": "Titre et inscription française attestent le thème corse ; aucune identification géographique précise du rivage représenté dans la notice. Ne pas classer comme vue certaine de l'île.",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/812230/1831421/main-image",
+      "image_web_rendered": true,
+      "image_check_note": "Gravure rendue par la consultation web et inscription LES PECHEURS CORSES lue ; pas d'empreinte SHA256 ni de décodage local."
+    }
+  ],
+  "exclusions": [
+    {
+      "source_url": "https://www.clevelandart.org/art/1936.384",
+      "title": "Corsican Washerwomen",
+      "reason": "Copyright expressément indiqué par le musée, artiste décédée en 1989."
+    },
+    {
+      "source_url": "https://www.clevelandart.org/art/2003.284",
+      "title": "Corsica e Satiro",
+      "reason": "Personnage de fiction Corisca, pas une vue de l'île ; faux positif géographique."
+    },
+    {
+      "source_url": "https://www.metmuseum.org/art/collection/search/745576",
+      "title": "Calvi, Corsica",
+      "reason": "Pas de téléchargement autorisé dans la notice et auteur décédé en 1974."
+    },
+    {
+      "source_url": "https://www.clevelandart.org/print/art/1992.107",
+      "title": "Corsican Landscape",
+      "reason": "Auteur décédé en 1969 ; droits commerciaux non établis en France."
+    }
+  ],
+  "test": {
+    "web_images_rendered": 2,
+    "local_image_decode": 0,
+    "browser_local": "non effectué",
+    "browser_public": "non effectué",
+    "network_local": "DNS API institutionnelles en échec",
+    "publication": "aucune",
+    "validation": "Trois identifiants, notices et URL d'image distincts. Aucune promotion avant audit local et contrôle de résolution."
+  }
+}
