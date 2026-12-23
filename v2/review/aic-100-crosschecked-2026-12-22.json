@@ -23,7 +23,7 @@
       "geography": "Japon — Kanagawa et mont Fuji",
       "geography_verified": true,
       "original_dimensions": "25.4 × 37.6 cm (10 × 14 3/4 in.)",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
@@ -40,7 +40,7 @@
         "source": "https://niceartinstitute.org/gallery/24645?from=%2Fgallery%2Fartists%2Fby-Katsushika%2520Hokusai",
         "rights": "CC0 selon cette notice secondaire"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "dimensions_verified": true,
       "dimensions_source": "https://api.artic.edu/api/v1/artworks/24645",
       "institutional_public_domain_verified": true,
@@ -89,7 +89,20 @@
           "public_browser": "Non effectué"
         },
         "documentation": "https://api.artic.edu/docs/"
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m24645.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m24645.jpg",
+        "git_blob_sha1": "8c286e9cbd9a8c354dc7c3f01a2b5df2ddf0a410",
+        "bytes": 118958,
+        "width": 800,
+        "height": 549,
+        "visual_render_reviewed": true,
+        "visual_subject": "Grande vague, embarcations et mont Fuji",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-21720",
@@ -108,7 +121,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": "52,4 × 23,5 cm (20 5/8 × 9 1/4 in.)",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/cc5fce96-3635-35da-e7fd-a68f4b2a26c3/full/843,/0/default.jpg",
@@ -118,7 +131,7 @@
       "editorial_status": "dimensions corroborées ; droits de l'image et accès à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "dimensions_verified": true,
       "dimensions_source": "https://ac.nau.edu/omeka-s/s/legendary-creatures-a-look-at-mythology-in-ukiyo-e-art/item/4983",
@@ -126,7 +139,20 @@
         "consulted": "2026-12-22",
         "secondary": "https://www.artheonmuseum.org/artwork/cranes-on-snow-covered-pine-aic-21720",
         "note": "Notice universitaire de Northern Arizona University identifiant explicitement l'exemplaire AIC 1925.2331 et ses dimensions en pouces. Valeurs métriques corroborées par une notice secondaire. Domaine public indiqué par la notice universitaire ; licence exacte de l'image IIIF à confirmer auprès du musée source."
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m21720.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m21720.jpg",
+        "git_blob_sha1": "f13017f9d2d4f9f7ebea876b85cde76af368883d",
+        "bytes": 84949,
+        "width": 368,
+        "height": 800,
+        "visual_render_reviewed": true,
+        "visual_subject": "Grues sur branches de pin enneigées",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-87008",
@@ -145,7 +171,7 @@
       "geography": "Japon — mont Fuji",
       "geography_verified": true,
       "original_dimensions": "25,7 × 37,6 cm",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/bbb6d024-f931-2e2f-eb95-750991834b1c/full/843,/0/default.jpg",
@@ -158,14 +184,27 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/87008",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "dimensions_verified": true,
       "dimensions_source": "https://artsandculture.google.com/asset/shower-below-the-summit-sanka-hakuu-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei-katsushika-hokusai-japanese-1760%E2%80%931849/lwEASpdduRcOaw",
       "dimensions_crosscheck": {
         "consulted": "2026-12-22",
         "secondary": "https://galler.app/art/hokusai/shower-below-the-summit/",
         "note": "Notice partenaire Google Arts & Culture attribuée à l'Art Institute of Chicago, avec crédit et numéro 1925.3244. Dimensions métriques corroborées par une notice secondaire. Les valeurs en pouces ne sont pas retenues car incohérentes avec la conversion métrique affichée. Licence image non validée."
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m87008.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m87008.jpg",
+        "git_blob_sha1": "b02a49012acfd20077824c3fbc545dbac2496920",
+        "bytes": 73719,
+        "width": 800,
+        "height": 553,
+        "visual_render_reviewed": true,
+        "visual_subject": "Mont Fuji et éclair sous le sommet",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2914",
@@ -184,7 +223,7 @@
       "geography": "Japon — Hara, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2aa38207-8079-0d50-a5bd-34df8f9ec90f/full/843,/0/default.jpg",
@@ -197,7 +236,7 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2914",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "secondary_metadata_review_2026_12_23": {
         "dimensions": "Env. 24 × 18,3 cm",
         "dimensions_source": "https://www.artheonmuseum.org/artwork/hara-from-the-series-fifty-three-stations-of-the-aic-2914",
@@ -205,7 +244,8 @@
         "medium": "Estampe sur bois en couleurs, chūban",
         "consulted": "2026-12-23",
         "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
-      }
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2906",
@@ -224,7 +264,7 @@
       "geography": "Japon — Odawara, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/4034fcc3-bb21-0a88-17c8-ff42d5f99a5d/full/843,/0/default.jpg",
@@ -237,7 +277,7 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2906",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "secondary_metadata_review_2026_12_23": {
         "dimensions": "Env. 24 × 18,3 cm",
         "dimensions_source": "https://www.artheonmuseum.org/artwork/odawara-from-the-series-fifty-three-stations-of-aic-2906",
@@ -249,7 +289,8 @@
         "reported_image_license": "CC0 selon le site tiers",
         "consulted": "2026-12-23",
         "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
-      }
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3035",
@@ -268,7 +309,7 @@
       "geography": "Japon — Sakanoshita, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8123af5d-17ec-dcef-5db8-7ed61fc45bb7/full/843,/0/default.jpg",
@@ -281,13 +322,14 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/3035",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "secondary_metadata_review_2026_12_23": {
         "identity_source": "https://linkedculture.org/object/artic/3035",
         "medium": "Estampe sur bois en couleurs, chūban",
         "consulted": "2026-12-23",
         "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
-      }
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-47398",
@@ -306,7 +348,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": "25.6 × 18.1 cm (10 1/8 × 7 3/16 in.)",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/792d6c6e-1782-dc76-f75a-35e8d1a60357/full/843,/0/default.jpg",
@@ -317,7 +359,7 @@
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "dimensions_verified": true,
       "dimensions_source": "https://api.artic.edu/api/v1/artworks/47398",
       "institutional_public_domain_verified": true,
@@ -337,7 +379,20 @@
         "height": 8045,
         "source": "https://api.artic.edu/api/v1/artworks/47398"
       },
-      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement."
+      "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement.",
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m47398.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m47398.jpg",
+        "git_blob_sha1": "a2be49ca88bf5d54b175b3a23fa7bcdb585ed5a2",
+        "bytes": 95488,
+        "width": 575,
+        "height": 800,
+        "visual_render_reviewed": true,
+        "visual_subject": "Squelette soulevant une moustiquaire",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2887",
@@ -356,7 +411,7 @@
       "geography": "Japon — Shinagawa, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2e753770-2d08-d5dc-58d7-3692b7a67a72/full/843,/0/default.jpg",
@@ -369,13 +424,14 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2887",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "secondary_metadata_review_2026_12_23": {
         "identity_source": "https://linkedculture.org/object/artic/2887",
         "medium": "Estampe sur bois en couleurs, chūban",
         "consulted": "2026-12-23",
         "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
-      }
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-25110",
@@ -394,7 +450,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": "26,5 × 38,8 cm",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e81e632c-2e27-d79c-527d-365519796f9f/full/843,/0/default.jpg",
@@ -405,7 +461,7 @@
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "dimensions_verified": true,
       "dimensions_source": "https://publications.artic.edu/renoir/api/epub/135446/135643/print_view",
       "dimensions_crosscheck": {
@@ -413,7 +469,20 @@
         "institutional_publication": "Renoir Paintings and Drawings at the Art Institute of Chicago, Cat. 15, fig. 2.10",
         "institutional_title_variant": "Chrysanthemums and Bee",
         "note": "Numéro d’inventaire 1925.3373, auteur Katsushika Hokusai et série concordants. Dimensions du tirage 26,5 × 38,8 cm. Variante de titre dans la publication conservée sans remplacer le titre source du catalogue. Ni licence de l’image ni téléchargement vérifiés."
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m25110.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m25110.jpg",
+        "git_blob_sha1": "60e715b28b4f6925ac077b51574d3c6f2ce7fd52",
+        "bytes": 89229,
+        "width": 800,
+        "height": 549,
+        "visual_render_reviewed": true,
+        "visual_subject": "Chrysanthèmes et insecte volant",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2927",
@@ -432,7 +501,7 @@
       "geography": "Japon — Fuchū, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/ab78f8fe-4b2f-5d02-cc13-45cd1dfef372/full/843,/0/default.jpg",
@@ -445,7 +514,8 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2927",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3652",
@@ -464,7 +534,7 @@
       "geography": "Japon — Arashiyama, pont Togetsu",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e5dfa01d-b460-73e4-9c40-112385fce56b/full/843,/0/default.jpg",
@@ -476,8 +546,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Togetsu Bridge at Arashiyama in Yamashiro Province (Yamashiro Arashiyama no Togetsukyo), from the series \"Unusual Views of Famous Bridges in Various Provinces (Shokoku meikyo kiran)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/3652",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100626",
@@ -496,7 +567,7 @@
       "geography": "Japon — îles Gotō",
       "geography_verified": true,
       "original_dimensions": "25,8 × 19 cm (ordre de la notice)",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/ecf15def-563f-2fc1-f793-7ebdae5cd68a/full/843,/0/default.jpg",
@@ -508,7 +579,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Whaling off the Coast of the Goto Islands (Goto kujira tsuki), from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/100626",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "additional_secondary_dimensions_evidence": {
         "consulted": "2026-12-23",
@@ -526,7 +597,20 @@
         "consulted": "2026-12-23",
         "method": "Légende textuelle indexée de la publication institutionnelle, titre et inventaire concordants. Capture PDF demandée mais indisponible. Ordre des mesures conservé, orientation non inférée.",
         "scope": "Dimensions historiques de l’exemplaire ; ne valide ni droits de reproduction ni JPEG."
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m100626.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m100626.jpg",
+        "git_blob_sha1": "190fff88dfd44650581bacf35f490bb7e2f8ee19",
+        "bytes": 137263,
+        "width": 800,
+        "height": 591,
+        "visual_render_reviewed": true,
+        "visual_subject": "Baleine et nombreuses embarcations",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100627",
@@ -545,7 +629,7 @@
       "geography": "Japon — Chōshi",
       "geography_verified": true,
       "original_dimensions": "25,8 × 18,9 cm (ordre de la notice)",
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/36b4069d-1129-ae14-d4b3-ae9af261cf0c/full/843,/0/default.jpg",
@@ -557,7 +641,7 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fishing Boats at Choshi in Shimosa (Soshu Choshi) from the series \"One Thousand Pictures of the Ocean (Chie no umi)\"",
       "geography_evidence_url": "https://www.artic.edu/artworks/100627",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "rights_source": "https://www.artic.edu/image-licensing",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
       "additional_secondary_dimensions_evidence": {
         "consulted": "2026-12-23",
@@ -575,7 +659,20 @@
         "consulted": "2026-12-23",
         "method": "Légende textuelle indexée de la publication institutionnelle, titre et inventaire concordants. Capture PDF demandée mais indisponible. Ordre des mesures conservé, orientation non inférée.",
         "scope": "Dimensions historiques de l’exemplaire ; ne valide ni droits de reproduction ni JPEG."
-      }
+      },
+      "archived_preview_review": {
+        "checked_at": "2026-12-23",
+        "path": "thumbs/m100627.jpg",
+        "source_url": "https://github.com/philippecolonnadistria-ship-it/Phototheque-site/blob/main/thumbs/m100627.jpg",
+        "git_blob_sha1": "64280418007635a78ae447ac6042fe6e6fcf6529",
+        "bytes": 146408,
+        "width": 800,
+        "height": 591,
+        "visual_render_reviewed": true,
+        "visual_subject": "Barques de pêche dans les vagues",
+        "scope": "JPEG historique récupéré intégralement depuis GitHub et affiché pour contrôle visuel du sujet. Dimensions lues dans l’en-tête JPEG. Ne prouve ni l’identité exacte de l’exemplaire numérisé par l’institution ni le téléchargement de l’URL IIIF ni les droits de la reproduction. Ne pas promouvoir dans le catalogue validé."
+      },
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-81212",
@@ -594,7 +691,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/95e11a7e-2f5e-a711-f56b-8da1c9a1ca2f/full/843,/0/default.jpg",
@@ -604,8 +701,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23650",
@@ -624,7 +722,7 @@
       "geography": "Japon — Fujieda, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/f9641f2c-6f57-80e4-e228-1848ae45d372/full/843,/0/default.jpg",
@@ -636,8 +734,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Fujieda station on the Tokaido",
       "geography_evidence_url": "https://www.artic.edu/artworks/23650",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2885",
@@ -656,7 +755,7 @@
       "geography": "Japon — Nihonbashi, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/92c19482-deea-c24e-47c6-b20bd16b1855/full/843,/0/default.jpg",
@@ -669,7 +768,8 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2885",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-81248",
@@ -688,7 +788,7 @@
       "geography": "Japon — mont Fuji",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/0b20c446-9a86-f638-6ad8-9fbd57352146/full/843,/0/default.jpg",
@@ -700,8 +800,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Mount Fuji with Cherry Trees in Bloom",
       "geography_evidence_url": "https://www.artic.edu/artworks/81248",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-57271",
@@ -720,7 +821,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/a0a3469e-c44e-0498-0fe6-5f8dfb16e54e/full/843,/0/default.jpg",
@@ -730,8 +831,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-25183",
@@ -750,7 +852,7 @@
       "geography": "Japon — chutes d’Ono, route du Kisokaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/6610ddf3-b8d5-a8fa-5a03-a803e7e76042/full/843,/0/default.jpg",
@@ -762,8 +864,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Ono Falls on the Kisokaidō Road (Kisokaidō Ono no bakufu), from the series Tour of the Waterfalls in Various Provinces (Shokoku taki meguri)",
       "geography_evidence_url": "https://www.artic.edu/artworks/25183",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3028",
@@ -782,7 +885,7 @@
       "geography": "Japon — Kameyama, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/5aa37ed8-220d-2c25-c8fe-3436d421d6bf/full/843,/0/default.jpg",
@@ -795,7 +898,8 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/3028",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-15817",
@@ -814,7 +918,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/f6c62014-cc92-2d00-617d-e504172d1c74/full/843,/0/default.jpg",
@@ -824,8 +928,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-3046",
@@ -844,7 +949,7 @@
       "geography": "Japon — Ishibe, route du Tōkaidō",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/31a664b4-9ede-ad07-da35-20a2011fb0ac/full/843,/0/default.jpg",
@@ -857,7 +962,8 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/3046",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-89524",
@@ -876,7 +982,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/c1c10e48-68dc-9326-0ae8-494ced8eba4e/full/843,/0/default.jpg",
@@ -887,7 +993,8 @@
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-38927",
@@ -906,7 +1013,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/13e8b1a0-4184-6add-ec70-efd1a9667619/full/843,/0/default.jpg",
@@ -916,8 +1023,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-150828",
@@ -936,7 +1044,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/a153e6ac-16fa-88f3-4984-f96ee6e7353b/full/843,/0/default.jpg",
@@ -946,8 +1054,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39146",
@@ -966,7 +1075,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/ccbdf402-408d-5e53-ab9c-653ebab3edaf/full/843,/0/default.jpg",
@@ -976,8 +1085,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-102142",
@@ -996,7 +1106,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/c8561311-d4d7-143e-645c-acf29b142b80/full/843,/0/default.jpg",
@@ -1006,8 +1116,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39157",
@@ -1026,7 +1137,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2a87a9c0-970a-d5e4-45e0-40c572652386/full/843,/0/default.jpg",
@@ -1036,8 +1147,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-52412",
@@ -1056,7 +1168,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/08e75846-134f-f4e7-509f-9a470a7b470c/full/843,/0/default.jpg",
@@ -1066,8 +1178,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-105102",
@@ -1086,7 +1199,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/7d19b358-59d1-f92a-eab1-bda28d2beb69/full/843,/0/default.jpg",
@@ -1096,8 +1209,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39149",
@@ -1116,7 +1230,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/fdd14e4c-7a78-0534-9b08-8668cf6b4758/full/843,/0/default.jpg",
@@ -1126,8 +1240,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-45884",
@@ -1146,7 +1261,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/ae791ca2-a37a-cfbf-ade0-3f22c00675e3/full/843,/0/default.jpg",
@@ -1156,8 +1271,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39143",
@@ -1176,7 +1292,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/3345af11-f33b-d9ac-43ba-2d92db8d2c77/full/843,/0/default.jpg",
@@ -1186,8 +1302,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-103911",
@@ -1206,7 +1323,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/6547b50c-2180-74d2-d549-bb7d0e0467cb/full/843,/0/default.jpg",
@@ -1216,8 +1333,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-74713",
@@ -1236,7 +1354,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/fe3b016c-69b8-a164-07c0-440d9243b389/full/843,/0/default.jpg",
@@ -1246,8 +1364,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-145349",
@@ -1266,7 +1385,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2526b0fd-3bc1-de04-6899-c0d44b47ee68/full/843,/0/default.jpg",
@@ -1276,8 +1395,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-240421",
@@ -1296,7 +1416,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b12d4c6a-099b-49a2-8dcd-647c871975f2/full/843,/0/default.jpg",
@@ -1306,8 +1426,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-14620",
@@ -1326,7 +1447,7 @@
       "geography": "France — Pourville",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/843,/0/default.jpg",
@@ -1343,8 +1464,9 @@
         "source": "https://artwalkchicago.app/artwork/14620",
         "rights": "CC0 selon https://meaninglayer.com/artwork/aic-14620/ ; cette notice rapporte un contrôle API du 27 août 2026"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-91",
@@ -1363,7 +1485,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/f3afcea8-97c6-fa73-50d9-bdb29687b57b/full/843,/0/default.jpg",
@@ -1373,8 +1495,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-90048",
@@ -1393,7 +1516,7 @@
       "geography": "Amérique du Nord — chutes du Niagara",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/18092196-50ae-3ff1-9205-1b3110e966c3/full/843,/0/default.jpg",
@@ -1405,8 +1528,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Distant View of Niagara Falls",
       "geography_evidence_url": "https://www.artic.edu/artworks/90048",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-114835",
@@ -1425,7 +1549,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/7e599502-7d36-0073-9edb-d90f71c492eb/full/843,/0/default.jpg",
@@ -1435,8 +1559,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-105764",
@@ -1455,7 +1580,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2967e752-192b-ed64-4956-28c961094dab/full/843,/0/default.jpg",
@@ -1465,8 +1590,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16241",
@@ -1485,7 +1611,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/158bdd65-2dd1-7def-98a7-d5671decdf62/full/843,/0/default.jpg",
@@ -1495,8 +1621,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-100476",
@@ -1515,7 +1642,7 @@
       "geography": "France — Cabasson",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/16e53257-ade2-4f5d-3521-2bc9666bc4cf/full/843,/0/default.jpg",
@@ -1527,8 +1654,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Beach at Cabasson (Baigne-Cul)",
       "geography_evidence_url": "https://www.artic.edu/artworks/100476",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-126485",
@@ -1547,7 +1675,7 @@
       "geography": "Mer Méditerranée",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/03911f46-250d-79f7-5cbb-37cfabc37c09/full/843,/0/default.jpg",
@@ -1559,8 +1687,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cloudy Sky, Mediterranean Sea",
       "geography_evidence_url": "https://www.artic.edu/artworks/126485",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-146701",
@@ -1579,7 +1708,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/d55b0cfc-0716-d6cd-3b38-5742903ce046/full/843,/0/default.jpg",
@@ -1589,8 +1718,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-2158",
@@ -1609,7 +1739,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/59bf5216-383d-c2d4-912a-f8cfcbdaa55a/full/843,/0/default.jpg",
@@ -1619,8 +1749,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-15132",
@@ -1639,7 +1770,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/bb513b07-82c7-cdd3-cca3-1fe729bc82e5/full/843,/0/default.jpg",
@@ -1649,8 +1780,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196347",
@@ -1669,7 +1801,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8da8a9e1-48f7-9bc1-982a-2206dae4f522/full/843,/0/default.jpg",
@@ -1681,8 +1813,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Diagram Showing City Growth",
       "geography_evidence_url": "https://www.artic.edu/artworks/196347",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-14859",
@@ -1701,7 +1834,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/4ed40b57-8c92-9f36-2cd6-08573d25ab35/full/843,/0/default.jpg",
@@ -1711,8 +1844,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-77855",
@@ -1731,7 +1865,7 @@
       "geography": "Amérique du Nord",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/64bbfef9-22b3-b339-77de-ec0de0b1b672/full/843,/0/default.jpg",
@@ -1743,8 +1877,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of North America (Handkerchief)",
       "geography_evidence_url": "https://www.artic.edu/artworks/77855",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-185220",
@@ -1763,7 +1898,7 @@
       "geography": "Italie — Rome antique",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/3a30e920-6603-5906-2156-da570a1bf896/full/843,/0/default.jpg",
@@ -1775,8 +1910,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : The Campus Martius of Ancient Rome, the Work of G.B. Piranesi, Fellow of the Royal Society of Antiquaries, London",
       "geography_evidence_url": "https://www.artic.edu/artworks/185220",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16398",
@@ -1795,7 +1931,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/843,/0/default.jpg",
@@ -1805,8 +1941,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23430",
@@ -1825,7 +1962,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/4039e7c8-ad12-1a73-e32e-56d75e612e35/full/843,/0/default.jpg",
@@ -1835,8 +1972,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-23436",
@@ -1855,7 +1993,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/2dbcd989-298b-e731-cfeb-69745336e044/full/843,/0/default.jpg",
@@ -1865,8 +2003,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-106549",
@@ -1885,7 +2024,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/981a34ff-c78a-95b1-e4b0-aea7d42b0140/full/843,/0/default.jpg",
@@ -1895,8 +2034,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-106550",
@@ -1915,7 +2055,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8d78cb88-9377-3e24-c62c-9bcc16ac3920/full/843,/0/default.jpg",
@@ -1925,8 +2065,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196336",
@@ -1945,7 +2086,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/a0479061-7814-1834-8a19-8ac6279f56a2/full/843,/0/default.jpg",
@@ -1957,8 +2098,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 75 from The Plan of Chicago, 1909: Chicago. Diagram of the City, Showing Complete System of Inner Circuits",
       "geography_evidence_url": "https://www.artic.edu/artworks/196336",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-152509",
@@ -1977,7 +2119,7 @@
       "geography": "Monde",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/ae325ad1-8efd-7228-ff83-2b151e98a6fc/full/843,/0/default.jpg",
@@ -1989,8 +2131,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World",
       "geography_evidence_url": "https://www.artic.edu/artworks/152509",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196332",
@@ -2009,7 +2152,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/be9ed8a8-62d9-8fde-7ffb-29d9361d5cee/full/843,/0/default.jpg",
@@ -2021,8 +2164,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plan of Chicago, Chicago, Illinois, Railroad Circuits Diagram",
       "geography_evidence_url": "https://www.artic.edu/artworks/196332",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31874",
@@ -2041,7 +2185,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/bae29760-c89d-e100-10b3-6592829139b7/full/843,/0/default.jpg",
@@ -2051,8 +2195,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-39492",
@@ -2071,7 +2216,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/862608e5-8953-b1a3-53fd-ec009662516f/full/843,/0/default.jpg",
@@ -2081,8 +2226,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196346",
@@ -2101,7 +2247,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/44fb60db-abc6-50fb-4b56-f865ddb9665c/full/843,/0/default.jpg",
@@ -2113,8 +2259,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 80 from The Plan of Chicago, 1909: Chicago. Diagram of City Center, Showing the Proposed Arrangement of Railroad Passenger Stations, the Complete Traction System, Including Rapid Transit, Subway, and Elevated Roads, and the Circuit Subway Line.",
       "geography_evidence_url": "https://www.artic.edu/artworks/196346",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196335",
@@ -2133,7 +2280,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e45b05ed-2d62-3917-f46b-ce8013bbbe9f/full/843,/0/default.jpg",
@@ -2145,8 +2292,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 74 from The Plan of Chicago,1909: Chicago. Diagram of the City Center, Showing the General Location of Existing Freight Yards and Railroad Lines, the Present Tunnel System and Proposed Circuit, and Connections for all these Services, Running to the Central Clearing Yards.",
       "geography_evidence_url": "https://www.artic.edu/artworks/196335",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31870",
@@ -2165,7 +2313,7 @@
       "geography": "Afrique du Nord et Moyen-Orient",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/09a59416-0ddb-6a4b-2a71-41cf42e90d4c/full/843,/0/default.jpg",
@@ -2177,8 +2325,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Libya, the Middle East and North Africa",
       "geography_evidence_url": "https://www.artic.edu/artworks/31870",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31867",
@@ -2197,7 +2346,7 @@
       "geography": "Monde",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/08167716-6ac1-df8c-b9df-b5572f7b30af/full/843,/0/default.jpg",
@@ -2209,8 +2358,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of the World: Tradewinds",
       "geography_evidence_url": "https://www.artic.edu/artworks/31867",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-196348",
@@ -2229,7 +2379,7 @@
       "geography": "États-Unis — Chicago",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b402b84a-ba81-5d06-7824-906ce802e7f3/full/843,/0/default.jpg",
@@ -2241,8 +2391,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Plate 91 from The Plan of Chicago, Chicago, Proposed Diagonal Arteries",
       "geography_evidence_url": "https://www.artic.edu/artworks/196348",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-152512",
@@ -2261,7 +2412,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/1127aafa-aded-ae56-d0ff-f7ac0f41ee29/full/843,/0/default.jpg",
@@ -2271,8 +2422,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31876",
@@ -2291,7 +2443,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/506aacd7-b2e1-085a-b0d1-bc3c2b04523b/full/843,/0/default.jpg",
@@ -2301,8 +2453,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-31869",
@@ -2321,7 +2474,7 @@
       "geography": "Italie — Rome",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8167bd18-28b1-d634-09ad-6c529f0cee40/full/843,/0/default.jpg",
@@ -2333,8 +2486,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Map of Rome",
       "geography_evidence_url": "https://www.artic.edu/artworks/31869",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-111986",
@@ -2353,7 +2507,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/119dba14-acf2-cdcd-e9e6-b9cd38bc3aad/full/843,/0/default.jpg",
@@ -2363,8 +2517,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-82287",
@@ -2383,7 +2538,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/1d82da66-d99e-f4f6-d5fc-56b22b6678ba/full/843,/0/default.jpg",
@@ -2398,8 +2553,9 @@
         "source": "https://www.artheonmuseum.org/artwork/moulin-rouge-la-goulue-aic-82287",
         "rights": "Domaine public selon cette notice secondaire"
       },
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13598",
@@ -2418,7 +2574,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/31d7fb60-ddd1-c78d-1cc1-eca25cb603c1/full/843,/0/default.jpg",
@@ -2428,8 +2584,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13606",
@@ -2448,7 +2605,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/46cb742b-aeea-56bd-d319-fc0cca59f676/full/843,/0/default.jpg",
@@ -2458,8 +2615,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-88629",
@@ -2478,7 +2636,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/6f049e2f-b98b-6dd1-62bc-738483c23a9d/full/843,/0/default.jpg",
@@ -2488,8 +2646,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13602",
@@ -2508,7 +2667,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/d78ac119-9ded-9ce4-93fb-baf3f5607d79/full/843,/0/default.jpg",
@@ -2518,8 +2677,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63620",
@@ -2538,7 +2698,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/73c2c773-f730-efb8-2af6-886298b7ff8b/full/843,/0/default.jpg",
@@ -2548,8 +2708,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-7945",
@@ -2568,7 +2729,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/4cc0909c-0f6c-43d2-4acf-1a6c55db2e9b/full/843,/0/default.jpg",
@@ -2579,7 +2740,8 @@
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-16907",
@@ -2598,7 +2760,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/1e5bac6e-a121-8c30-f237-aa46c4fe404f/full/843,/0/default.jpg",
@@ -2608,8 +2770,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-13591",
@@ -2628,7 +2791,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/764cef59-2527-b174-6ade-9b1447380322/full/843,/0/default.jpg",
@@ -2638,8 +2801,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67181",
@@ -2658,7 +2822,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/d82bf487-b606-b957-0eaf-b84c8ca8760b/full/843,/0/default.jpg",
@@ -2668,8 +2832,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67166",
@@ -2688,7 +2853,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/56008e6a-8647-b265-8a42-cff562c560f8/full/843,/0/default.jpg",
@@ -2698,8 +2863,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-110647",
@@ -2718,7 +2884,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/6f47e395-e4b4-90ce-54cd-00b6ed104481/full/843,/0/default.jpg",
@@ -2728,8 +2894,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67194",
@@ -2748,7 +2915,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/45da9221-948b-bdda-64b4-5b6c2675df11/full/843,/0/default.jpg",
@@ -2758,8 +2925,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63622",
@@ -2778,7 +2946,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/d684a35a-f312-baa0-d86e-a5844e38fbac/full/843,/0/default.jpg",
@@ -2788,8 +2956,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67172",
@@ -2808,7 +2977,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e8eb880c-7b7a-f3b3-58e4-f49715523a95/full/843,/0/default.jpg",
@@ -2818,8 +2987,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-77145",
@@ -2838,7 +3008,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e7eb4b2b-07af-4f99-0418-786d4a5201f0/full/843,/0/default.jpg",
@@ -2848,8 +3018,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-60649",
@@ -2868,7 +3039,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b2e1df97-de26-481b-5668-1867df806e92/full/843,/0/default.jpg",
@@ -2878,8 +3049,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-29979",
@@ -2898,7 +3070,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/9bf21a68-9419-5128-8513-2e07712d5e25/full/843,/0/default.jpg",
@@ -2908,8 +3080,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-183283",
@@ -2928,7 +3101,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/e0a26a9a-80a8-dcd5-bba5-0fa007375721/full/843,/0/default.jpg",
@@ -2938,8 +3111,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-67370",
@@ -2958,7 +3132,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/d9333760-9e2d-9779-2557-0e11d80bde8b/full/843,/0/default.jpg",
@@ -2968,8 +3142,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-63598",
@@ -2988,7 +3163,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/a549d0a7-852e-43d5-2829-0dcf0b02cf29/full/843,/0/default.jpg",
@@ -2998,8 +3173,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-45334",
@@ -3018,7 +3194,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/1987066c-1f78-e721-de8d-6f8b728cac3d/full/843,/0/default.jpg",
@@ -3028,8 +3204,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-55394",
@@ -3048,7 +3225,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b0bbd380-e176-e2ee-41c8-5f5a6957e365/full/843,/0/default.jpg",
@@ -3058,8 +3235,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-70742",
@@ -3078,7 +3256,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/f218d011-5c7d-91e7-f7a3-dabb0b5ccfff/full/843,/0/default.jpg",
@@ -3088,8 +3266,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-18967",
@@ -3108,7 +3287,7 @@
       "geography": "France — Versailles",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/b3c58950-d321-b2e6-32ad-fd5b2fb74487/full/843,/0/default.jpg",
@@ -3120,8 +3299,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Coin de Parc",
       "geography_evidence_url": "https://www.artic.edu/artworks/18967",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-223184",
@@ -3140,7 +3320,7 @@
       "geography": "France — Paris, rue des Blancs-Manteaux",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8312ee04-06f2-47a1-9898-34e88ebac134/full/843,/0/default.jpg",
@@ -3152,8 +3332,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cabaret de l'Homme Armé, Rue des Blancs-Manteaux",
       "geography_evidence_url": "https://www.artic.edu/artworks/223184",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-124050",
@@ -3172,7 +3353,7 @@
       "geography": "France — Versailles, Grand Trianon",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/996ec22d-9a86-dc32-b495-8fece030368e/full/843,/0/default.jpg",
@@ -3184,8 +3365,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Versailles, Grand Trianon",
       "geography_evidence_url": "https://www.artic.edu/artworks/124050",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-60482",
@@ -3204,7 +3386,7 @@
       "geography": "France — Nice",
       "geography_verified": true,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/8c24d3c9-c89a-7aa9-deed-1ee95811d24b/full/843,/0/default.jpg",
@@ -3216,8 +3398,9 @@
       "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Olivier, Nice (Olive Tree, Nice)",
       "geography_evidence_url": "https://www.artic.edu/artworks/60482",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     },
     {
       "id": "aic-55402",
@@ -3236,7 +3419,7 @@
       "geography": null,
       "geography_verified": false,
       "original_dimensions": null,
-      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
       "image_url": "https://www.artic.edu/iiif/2/4837cc09-6944-3872-87c9-881adaa0c04c/full/843,/0/default.jpg",
@@ -3246,8 +3429,9 @@
       "editorial_status": "à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image."
+      "rights_source": "https://www.artic.edu/image-licensing",
+      "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
     }
   ],
   "editorial_review": {
@@ -3372,5 +3556,16 @@
     "public_browser": "Non effectué",
     "publication": "Aucune",
     "note": "Aucun droit ni image promu. IA suspendue."
+  },
+  "archived_preview_review_2026_12_23": {
+    "count": 7,
+    "method": "Récupération des JPEG historiques en lecture seule par GitHub et affichage visuel ; vérification SOI/EOI, taille et dimensions SOF. SHA-1 Git de chaque blob enregistré ; pas de SHA-256 du fichier institutionnel. Aucun actif historique ni pipeline copié.",
+    "rights_policy_link_corrected_from": "https://api.artic.edu/docs/#copyright",
+    "rights_policy_url": "https://www.artic.edu/image-licensing",
+    "rights_policy_access": "Ouverture directe indisponible ; aucune validation supplémentaire des droits.",
+    "cma_api": "v5 depuis 2026-12-17, documentation https://openaccess-api.clevelandart.org/api/docs ; API directe indisponible, DNS local en échec.",
+    "browser_local": "Chromium installé mais deux essais sur page data: minimale ont expiré (10 et 12 secondes). Aucun test V2 navigateur ni test public.",
+    "unit_tests": "Aucun nouveau test unitaire de la boutique. Contrôles de structure et affichage visuel des sept JPEG historiques.",
+    "promotion": "Aucune ; droits_verified/image_verified inchangés."
   }
 }
