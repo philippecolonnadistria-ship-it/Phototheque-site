@@ -21,9 +21,9 @@ function localCartStorage(){try{return window.localStorage}catch{return null}}
 // Dimensions originales : ne jamais appliquer un format cinéma générique à une notice.
 function formatOptions(r){
   const formats=[['30 × 40 cm',1900],['50 × 70 cm',3900],['60 × 90 cm',5900]];
-  if(r.dimensions_verified!==true||normalize(r.category).trim()!=='affiches de cinema'||typeof r.original_dimensions!=='string')return formats;
-  // Seulement deux mesures métriques explicites, sans dimensions alternatives ni montages.
-  const match=r.original_dimensions.trim().match(/^(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:cm\s*)?[×x]\s*(\d{1,3}(?:[.,]\d{1,2})?)\s*cm$/i);
+  if(r.dimensions_verified!==true||!['affiches cinema','affiches de cinema'].includes(normalize(r.category).trim())||typeof r.original_dimensions!=='string')return formats;
+  // Deux mesures métriques seulement, avec une éventuelle mention explicite de l’ordre source.
+  const match=r.original_dimensions.trim().match(/^(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:cm\s*)?[×x]\s*(\d{1,3}(?:[.,]\d{1,2})?)\s*cm(?:\s*\(ordre de la notice\))?$/i);
   if(!match)return formats;
   const [a,b]=match.slice(1).map(s=>Number(s.replace(',','.')));
   if(!Number.isFinite(a)||!Number.isFinite(b)||a<5||b<5||a>250||b>250)return formats;
@@ -55,3 +55,4 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 </script>
 <!-- Journal 2026-12-22 : format cinéma original, uniquement sur catégorie explicite et dimensions métriques vérifiées, sans orientation inventée. Prix de simulation proportionnel à la surface, non contractuel. Restauration du panier recalculée par œuvre. 14 assertions JS sur données synthétiques dans moteur JS (fonctions recopiées à l'identique) ; pas de test navigateur V2 ni public. Accès DNS local API et IIIF en échec; ouverture web des URL directes également en échec. Documentation institutionnelle consultée : https://api.artic.edu/docs/. Aucun catalogue promu, aucune publication. -->
 </html>
+<!-- 2026-12-23 : compatibilité des libellés Affiches cinéma / Affiches de cinéma et dimensions à ordre source. 11 assertions Node locales sur la fonction isolée, sans navigateur. DNS CMA toujours indisponible ; aucun candidat promu, aucun déploiement. -->
