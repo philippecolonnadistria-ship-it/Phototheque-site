@@ -1,0 +1,144 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-23",
+  "scope": "Audit en lecture seule de 12 vignettes historiques, aucune réutilisation dans V2",
+  "candidate_blob": "b9c0263bc80389bbb0a9caadf7d7428400a0c9d7",
+  "method": "Lecture GitHub base64 de main sans modification, contrôle des marqueurs JPEG SOI/EOI, taille et dimensions SOF. Ne démontre ni décodage intégral, ni correspondance visuelle, ni droit, ni disponibilité institutionnelle.",
+  "results": [
+    {
+      "id": "aic-24645",
+      "path": "thumbs/m24645.jpg",
+      "blob_sha": "8c286e9cbd9a8c354dc7c3f01a2b5df2ddf0a410",
+      "height": 549,
+      "width": 800,
+      "bytes": 118958,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-21720",
+      "path": "thumbs/m21720.jpg",
+      "blob_sha": "f13017f9d2d4f9f7ebea876b85cde76af368883d",
+      "height": 800,
+      "width": 368,
+      "bytes": 84949,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-87008",
+      "path": "thumbs/m87008.jpg",
+      "blob_sha": "b02a49012acfd20077824c3fbc545dbac2496920",
+      "height": 553,
+      "width": 800,
+      "bytes": 73719,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-2914",
+      "path": "thumbs/m2914.jpg",
+      "blob_sha": "b92f3598c18ca9908eb4b9dff109d5575ec7a5dd",
+      "height": 800,
+      "width": 570,
+      "bytes": 119323,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-2906",
+      "path": "thumbs/m2906.jpg",
+      "blob_sha": "a059e4faeae6b09e8e0fac7298a85f3f0b5491a9",
+      "height": 800,
+      "width": 558,
+      "bytes": 122492,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-3035",
+      "path": "thumbs/m3035.jpg",
+      "blob_sha": "c58c13b9d264433f1f39841a65d0bbe030eb632d",
+      "height": 800,
+      "width": 568,
+      "bytes": 120426,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-47398",
+      "path": "thumbs/m47398.jpg",
+      "blob_sha": "a2be49ca88bf5d54b175b3a23fa7bcdb585ed5a2",
+      "height": 800,
+      "width": 575,
+      "bytes": 95488,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-2887",
+      "path": "thumbs/m2887.jpg",
+      "blob_sha": "6b2ecbf2fb4f741579bceafad3ced7bdcf8aed6e",
+      "height": 800,
+      "width": 574,
+      "bytes": 111089,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-25110",
+      "path": "thumbs/m25110.jpg",
+      "blob_sha": "60e715b28b4f6925ac077b51574d3c6f2ce7fd52",
+      "height": 549,
+      "width": 800,
+      "bytes": 89229,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-2927",
+      "path": "thumbs/m2927.jpg",
+      "blob_sha": "d5e3c880c866da24a3ef84d01462ef6bc6e8f38c",
+      "height": 800,
+      "width": 561,
+      "bytes": 114062,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-3652",
+      "path": "thumbs/m3652.jpg",
+      "blob_sha": "d711b90206b61c82b4478f9b31bf0e7b0841bc47",
+      "height": 542,
+      "width": 800,
+      "bytes": 114824,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    },
+    {
+      "id": "aic-100626",
+      "path": "thumbs/m100626.jpg",
+      "blob_sha": "190fff88dfd44650581bacf35f490bb7e2f8ee19",
+      "height": 591,
+      "width": 800,
+      "bytes": 137263,
+      "status": "jpeg_header_and_end_marker_checked",
+      "image_verified": false,
+      "rights_verified": false
+    }
+  ],
+  "source_policy": "https://api.artic.edu/docs/",
+  "network": "Accès direct API et IIIF non disponible via web ; curl local échoue DNS. Chromium local sur une page minimale : expiration du délai ; aucun test navigateur V2 réussi.",
+  "publication": "Aucune promotion de fiche, aucun déploiement, aucune transaction, IA suspendue."
+}
