@@ -495,7 +495,7 @@
       "category": "Art japonais",
       "geography": "Japon — îles Gotō",
       "geography_verified": true,
-      "original_dimensions": null,
+      "original_dimensions": "25,8 × 19 cm (ordre de la notice)",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -515,6 +515,17 @@
         "source": "https://ukiyo-e.org/image/aic/102326_534098",
         "dimensions_reported": "19,0 × 25,7 cm",
         "note": "Index secondaire attribuant les données au musée et identifiant le même inventaire. Indice uniquement : dimensions et ordre de la notice actuelle à confirmer ; aucun changement du statut validé."
+      },
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.artic.edu/files/bb0bc493-e27a-407e-9d8e-4f65291ba551/AIC_MuseumStudies_19-2_UPDF.pdf",
+      "dimensions_publication_evidence": {
+        "publication": "Art Institute of Chicago Museum Studies, vol. 19, no. 2 (1993)",
+        "printed_page": 157,
+        "plate": 5,
+        "accession": "1983.582",
+        "consulted": "2026-12-23",
+        "method": "Légende textuelle indexée de la publication institutionnelle, titre et inventaire concordants. Capture PDF demandée mais indisponible. Ordre des mesures conservé, orientation non inférée.",
+        "scope": "Dimensions historiques de l’exemplaire ; ne valide ni droits de reproduction ni JPEG."
       }
     },
     {
@@ -533,7 +544,7 @@
       "category": "Art japonais",
       "geography": "Japon — Chōshi",
       "geography_verified": true,
-      "original_dimensions": null,
+      "original_dimensions": "25,8 × 18,9 cm (ordre de la notice)",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -553,6 +564,17 @@
         "source": "https://ukiyo-e.org/image/aic/102327_534104",
         "dimensions_reported": "25,8 × 18,9 cm",
         "note": "Index secondaire attribuant les données au musée et identifiant le même inventaire. Indice uniquement : dimensions et ordre de la notice actuelle à confirmer ; aucun changement du statut validé."
+      },
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.artic.edu/files/bb0bc493-e27a-407e-9d8e-4f65291ba551/AIC_MuseumStudies_19-2_UPDF.pdf",
+      "dimensions_publication_evidence": {
+        "publication": "Art Institute of Chicago Museum Studies, vol. 19, no. 2 (1993)",
+        "printed_page": 156,
+        "plate": 4,
+        "accession": "1983.583",
+        "consulted": "2026-12-23",
+        "method": "Légende textuelle indexée de la publication institutionnelle, titre et inventaire concordants. Capture PDF demandée mais indisponible. Ordre des mesures conservé, orientation non inférée.",
+        "scope": "Dimensions historiques de l’exemplaire ; ne valide ni droits de reproduction ni JPEG."
       }
     },
     {
@@ -3331,5 +3353,24 @@
     ],
     "network": "Nouvelle tentative locale CMA : échec DNS. Ouvertures web directes CMA et AIC : indisponibles. Documentation CMA consultable ; version 5 signalée par la documentation de référence V4. Aucun téléchargement ni décodage d’image.",
     "tests": "Contrôles structurels sur 100 identifiants uniques, variation exacte des dimensions validées et absence de modification des compteurs droits/images. Aucun test navigateur V2 ou public, aucun déploiement."
+  },
+  "dimension_review_2026_12_23_hokusai": {
+    "source": "https://www.artic.edu/files/bb0bc493-e27a-407e-9d8e-4f65291ba551/AIC_MuseumStudies_19-2_UPDF.pdf",
+    "added": [
+      "aic-100626",
+      "aic-100627"
+    ],
+    "counts": {
+      "records": 100,
+      "dimensions": 7,
+      "rights": 0,
+      "images": 0
+    },
+    "local_api": "DNS en échec",
+    "web_api": "Les deux notices API et la politique image directe inaccessibles via la recherche web ; documentation API accessible.",
+    "local_browser": "Chromium lancé avec Playwright ; navigation data: minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Aucun test fonctionnel de la V2.",
+    "public_browser": "Non effectué",
+    "publication": "Aucune",
+    "note": "Aucun droit ni image promu. IA suspendue."
   }
 }
