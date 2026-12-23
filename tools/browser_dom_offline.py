@@ -7,9 +7,13 @@ ROOT = Path(os.environ.get('FIF_ROOT', Path(__file__).resolve().parents[1] / 'v2
 SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="50"><rect width="40" height="50" fill="gray"/></svg>'
 
 def run():
-    rows = [dict(id=str(i), title_fr=f'Épreuve {i:02d}', title_original=f'Fixture {i:02d}', artist='Test local', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True, image_url=f'https://fixture.invalid/{i}.svg', category='Paysages' if i < 12 else 'Portraits', geography='Corse' if i == 0 else '', geography_verified=i == 0, geography_evidence='Fixture only' if i == 0 else '', original_dimensions='30 × 40 cm', source_url='https://fixture.invalid/notice', rights_url='https://fixture.invalid/rights') for i in range(25)]
+    rows = [dict(id=str(i), title_fr=f'Épreuve {i:02d}', title_original=f'Fixture {i:02d}', artist='Test local', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True, image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50, image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'), category='Paysages' if i < 12 else 'Portraits', geography='Corse' if i == 0 else '', geography_verified=i == 0, geography_evidence='Fixture only' if i == 0 else '', original_dimensions='30 × 40 cm', source_url=f'https://fixture.invalid/notice/{i}', rights_url='https://fixture.invalid/rights') for i in range(25)]
     rows.extend([dict(rows[0], id='unverified', title_fr='Interdite', rights_verified=False, image_url='https://fixture.invalid/unverified.svg'), dict(rows[1], id='broken', title_fr='Image cassée', image_url='https://fixture.invalid/broken.svg')])
     rows.extend([None, dict(rows[0], id='unreviewed', image_url='https://fixture.invalid/unreviewed.svg', title_fr='Non relu', title_fr_reviewed=False), dict(rows[0], id='undimensioned', image_url='https://fixture.invalid/undimensioned.svg', title_fr='Sans dimensions', dimensions_verified=False), dict(rows[0], id='dup', image_url='https://fixture.invalid/dup1.svg'), dict(rows[0], id='dup', image_url='https://fixture.invalid/dup2.svg')])
+    for j, row in enumerate(rows):
+        if row is not None:
+            row['source_url'] = f'https://fixture.invalid/notice/{j}'
+            row['image_audit'] = dict(bytes=100, sha256=f'{j:064x}', checked_at='2026-12-23T09:00:00Z')
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_BIN', '/usr/bin/chromium'), args=['--no-sandbox'])
         print('Chromium', browser.version)

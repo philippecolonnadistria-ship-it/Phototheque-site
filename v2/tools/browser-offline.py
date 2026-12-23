@@ -32,7 +32,8 @@ def fixture(i):
                 original_dimensions='20 × 30 cm', dimensions_verified=True,
                 rights_verified=True, image_verified=True,
                 source_url=f'{ORIGIN}/notice/{i}', rights_url=f'{ORIGIN}/rights',
-                image_url=f'{ORIGIN}/image/{i}.png')
+                image_url=f'{ORIGIN}/image/{i}.png', preview_width=1, preview_height=1,
+                image_audit=dict(bytes=68, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'))
 
 ROWS = [fixture(i) for i in range(100)]
 ROWS.append(dict(fixture(100), rights_verified=False))
