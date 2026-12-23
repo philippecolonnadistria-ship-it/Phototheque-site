@@ -393,7 +393,7 @@
       "category": "Botanique et fleurs",
       "geography": null,
       "geography_verified": false,
-      "original_dimensions": null,
+      "original_dimensions": "26,5 × 38,8 cm",
       "rights_url": "https://www.artic.edu/open-access/open-access-images",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -401,11 +401,19 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m25110.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "dimensions confirmées par publication du musée ; droits et accès de l’image à vérifier",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
       "geography_evidence": "Pas de lieu représenté établi avec certitude à partir du seul titre source ; ne pas déduire du lieu de création, de l’artiste ou d’un nom de motif.",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "dimensions_verified": true,
+      "dimensions_source": "https://publications.artic.edu/renoir/api/epub/135446/135643/print_view",
+      "dimensions_crosscheck": {
+        "consulted": "2026-12-23",
+        "institutional_publication": "Renoir Paintings and Drawings at the Art Institute of Chicago, Cat. 15, fig. 2.10",
+        "institutional_title_variant": "Chrysanthemums and Bee",
+        "note": "Numéro d’inventaire 1925.3373, auteur Katsushika Hokusai et série concordants. Dimensions du tirage 26,5 × 38,8 cm. Variante de titre dans la publication conservée sans remplacer le titre source du catalogue. Ni licence de l’image ni téléchargement vérifiés."
+      }
     },
     {
       "id": "aic-2927",
@@ -501,7 +509,13 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/100626",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "additional_secondary_dimensions_evidence": {
+        "consulted": "2026-12-23",
+        "source": "https://ukiyo-e.org/image/aic/102326_534098",
+        "dimensions_reported": "19,0 × 25,7 cm",
+        "note": "Index secondaire attribuant les données au musée et identifiant le même inventaire. Indice uniquement : dimensions et ordre de la notice actuelle à confirmer ; aucun changement du statut validé."
+      }
     },
     {
       "id": "aic-100627",
@@ -533,7 +547,13 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/100627",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "rights_source": "https://www.artic.edu/open-access/open-access-images",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "additional_secondary_dimensions_evidence": {
+        "consulted": "2026-12-23",
+        "source": "https://ukiyo-e.org/image/aic/102327_534104",
+        "dimensions_reported": "25,8 × 18,9 cm",
+        "note": "Index secondaire attribuant les données au musée et identifiant le même inventaire. Indice uniquement : dimensions et ordre de la notice actuelle à confirmer ; aucun changement du statut validé."
+      }
     },
     {
       "id": "aic-81212",
@@ -3292,5 +3312,24 @@
     "api_access": "DNS local et ouverture des quatre notices API AIC échoués ; GitHub api-data ne fournit que des échantillons, le jeu intégral est sur Hugging Face / S3.",
     "source_dataset_readme": "https://github.com/art-institute-of-chicago/api-data",
     "tests": "Contrôle programmatique du nombre de fiches, de la présence des quatre identifiants et de l’artiste. Aucun nouveau test navigateur ou unitaire."
+  },
+  "institutional_publication_review_2026_12_23": {
+    "date": "2026-12-23",
+    "dimensions_newly_verified": 1,
+    "secondary_leads": 2,
+    "counts": {
+      "candidates": 100,
+      "dimensions_verified": 5,
+      "rights_verified": 0,
+      "image_verified": 0
+    },
+    "sources": [
+      "https://publications.artic.edu/renoir/api/epub/135446/135643/print_view",
+      "https://ukiyo-e.org/image/aic/102326_534098",
+      "https://ukiyo-e.org/image/aic/102327_534104",
+      "https://www.clevelandart.org/open-access-api"
+    ],
+    "network": "Nouvelle tentative locale CMA : échec DNS. Ouvertures web directes CMA et AIC : indisponibles. Documentation CMA consultable ; version 5 signalée par la documentation de référence V4. Aucun téléchargement ni décodage d’image.",
+    "tests": "Contrôles structurels sur 100 identifiants uniques, variation exacte des dimensions validées et absence de modification des compteurs droits/images. Aucun test navigateur V2 ou public, aucun déploiement."
   }
 }
