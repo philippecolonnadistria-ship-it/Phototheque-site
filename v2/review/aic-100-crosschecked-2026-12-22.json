@@ -169,7 +169,15 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2914",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "secondary_metadata_review_2026_12_23": {
+        "dimensions": "Env. 24 × 18,3 cm",
+        "dimensions_source": "https://www.artheonmuseum.org/artwork/hara-from-the-series-fifty-three-stations-of-the-aic-2914",
+        "identity_source": "https://linkedculture.org/object/artic/2914",
+        "medium": "Estampe sur bois en couleurs, chūban",
+        "consulted": "2026-12-23",
+        "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
+      }
     },
     {
       "id": "aic-2906",
@@ -201,7 +209,19 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2906",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "secondary_metadata_review_2026_12_23": {
+        "dimensions": "Env. 24 × 18,3 cm",
+        "dimensions_source": "https://www.artheonmuseum.org/artwork/odawara-from-the-series-fifty-three-stations-of-aic-2906",
+        "secondary_image_source": "https://handy.moe/japanese-art/aic-2906/",
+        "reported_preview_pixels": [
+          843,
+          1208
+        ],
+        "reported_image_license": "CC0 selon le site tiers",
+        "consulted": "2026-12-23",
+        "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
+      }
     },
     {
       "id": "aic-3035",
@@ -233,7 +253,13 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/3035",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "secondary_metadata_review_2026_12_23": {
+        "identity_source": "https://linkedculture.org/object/artic/3035",
+        "medium": "Estampe sur bois en couleurs, chūban",
+        "consulted": "2026-12-23",
+        "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
+      }
     },
     {
       "id": "aic-47398",
@@ -315,7 +341,13 @@
       "geography_evidence_url": "https://www.artic.edu/artworks/2887",
       "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
       "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
-      "rights_source": "https://www.artic.edu/open-access/open-access-images"
+      "rights_source": "https://www.artic.edu/open-access/open-access-images",
+      "secondary_metadata_review_2026_12_23": {
+        "identity_source": "https://linkedculture.org/object/artic/2887",
+        "medium": "Estampe sur bois en couleurs, chūban",
+        "consulted": "2026-12-23",
+        "scope": "Sources secondaires concordant avec l’identifiant AIC et le titre. Ne prouve ni la licence de la reproduction institutionnelle, ni son décodage, ni les dimensions exactes de la notice originale."
+      }
     },
     {
       "id": "aic-25110",
@@ -3223,5 +3255,14 @@
     ],
     "network": "API et image IIIF non téléchargées : DNS local en échec et ouverture directe web inaccessible. Recherche indexée disponible.",
     "tests": "Contrôles structurels : exactement 100 fiches, identifiants distincts ; seuls les champs de dimensions et de preuve des deux fiches ont été modifiés ; aucune nouvelle validation image ou droits. Pas de test navigateur dans cette intervention."
+  },
+  "secondary_review_2026_12_23": {
+    "count": 4,
+    "dimensions_provisional": 2,
+    "rights_newly_verified": 0,
+    "images_newly_verified": 0,
+    "api_access": "DNS local et ouverture des quatre notices API AIC échoués ; GitHub api-data ne fournit que des échantillons, le jeu intégral est sur Hugging Face / S3.",
+    "source_dataset_readme": "https://github.com/art-institute-of-chicago/api-data",
+    "tests": "Contrôle programmatique du nombre de fiches, de la présence des quatre identifiants et de l’artiste. Aucun nouveau test navigateur ou unitaire."
   }
 }
