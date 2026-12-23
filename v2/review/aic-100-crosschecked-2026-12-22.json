@@ -61,7 +61,35 @@
         "source": "https://api.artic.edu/api/v1/artworks/24645"
       },
       "image_check_note": "2026-12-22 : URL IIIF directe non accessible via les outils disponibles ; dimensions pixel issues des métadonnées uniquement.",
-      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image."
+      "title_fr_review_note": "2026-12-22 : traduction éditoriale française relue contre le titre source institutionnel conservé ; ne constitue pas un titre français officiel du musée ni une validation des droits, de l’attribution ou de l’image.",
+      "iiif_manifest_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/24645/manifest.json",
+        "consulted": "2026-12-23",
+        "accession": "1925.3245",
+        "image_url": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
+        "reported_width": 843,
+        "reported_height": 578,
+        "attribution": "Digital image courtesy of the Art Institute of Chicago.",
+        "physical_dimensions": "25.4 × 37.6 cm (10 × 14 3/4 in.)",
+        "api_public_domain_source": "https://api.artic.edu/api/v1/artworks/24645",
+        "api_public_domain": true,
+        "manifest_has_explicit_license": false,
+        "scope": "Correspondance exacte de la notice, du numéro d’inventaire et de l’URL image avec le manifeste IIIF institutionnel. Les pixels sont déclarés dans le manifeste, non mesurés après décodage. La licence spécifique de la reproduction et l’accès effectif au JPEG restent non validés.",
+        "other_attempts": {
+          "manifest_ids_unavailable": [
+            21720,
+            87008,
+            2914,
+            2906
+          ],
+          "image_policy_unavailable": "https://www.artic.edu/image-licensing",
+          "preview_unavailable": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
+          "local_dns": "Échec résolution api.artic.edu",
+          "local_browser": "Chromium lancé ; navigation HTTP localhost sur page minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de test navigateur V2.",
+          "public_browser": "Non effectué"
+        },
+        "documentation": "https://api.artic.edu/docs/"
+      }
     },
     {
       "id": "aic-21720",
