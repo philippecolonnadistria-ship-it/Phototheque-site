@@ -1,0 +1,7 @@
+# La Fifoutheque — restauration du panier fictif
+
+23 décembre 2026 : scénario de régression ajouté à v2/tools/browser-offline.py, commit 2a070ea8520ef28dfe5d03338c0c198a0a852485, blob relu 3e47f3089eace1729e742af7f2fb8fcfac0a6f3c. Le scénario de recette complet vérifie la suppression des articles au prix altéré, titre obsolète, fiche exclue et image illisible, ainsi que l'enregistrement de la suppression dans un stockage simulé.
+
+Résultat effectivement exécuté : Chromium local 144.0.7559.96, document injecté avec page.set_content, cinq assertions réussies sur les fonctions de restauration et de sauvegarde recopiées du code, avec calcul de prix substitué par une constante et données/stockage synthétiques. Le nouveau scénario complet de la boutique n'a pas été exécuté ; aucun test HTTP, navigateur public ni test du stockage persistant sur une vraie origine. La navigation data: est bloquée par l'administrateur.
+
+Catalogue : nouvelles tentatives DNS locales CMA et AIC en échec ; notices directes AIC 2914, 2906, 3035, 2887, 2927 et page de politique d'images non accessibles via le web. Politique CC0 CMA consultée le 23 décembre : https://www.clevelandart.org/open-access et https://www.clevelandart.org/open-access-api. Documentation AIC : https://api.artic.edu/docs/. Aucun statut de validation modifié, aucun catalogue promu. Aucun déploiement, modification de main ou Render, workflow ajouté, ni dépense. IA suspendue.
