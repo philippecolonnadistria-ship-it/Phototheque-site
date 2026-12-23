@@ -38,14 +38,14 @@ def fixture(i):
 ROWS = [fixture(i) for i in range(100)]
 ROWS.append(dict(fixture(100), rights_verified=False))
 
-def run(browser, viewport, missing_catalogue=False):
+def run(browser, viewport, missing_catalogue=False, below_minimum=False):
     page = browser.new_page(viewport=viewport)
     page.set_default_timeout(5000)
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
     # Inject a fixture transport in an isolated about:blank document; no network navigation.
     # The application HTML/JS is otherwise unchanged. Image decode uses actual data PNGs.
-    payload = json.dumps(ROWS, ensure_ascii=True)
+    payload = json.dumps(ROWS[:99] if below_minimum else ROWS, ensure_ascii=True)
     pixel = base64.b64encode(PIXEL).decode('ascii')
     shim = f"""<script>
     window.fetch = async (url) => {{
@@ -63,6 +63,10 @@ def run(browser, viewport, missing_catalogue=False):
     expect(page).to_have_title('La Fifoutheque')
     if missing_catalogue:
         expect(page.locator('#status')).to_contain_text('aucune œuvre publiée')
+        expect(page.locator('#grid article')).to_have_count(0)
+        expect(page.locator('#order')).to_be_disabled()
+    elif below_minimum:
+        expect(page.locator('#status')).to_contain_text('minimum de 100 œuvres validées non atteint')
         expect(page.locator('#grid article')).to_have_count(0)
         expect(page.locator('#order')).to_be_disabled()
     else:
@@ -84,9 +88,9 @@ def run(browser, viewport, missing_catalogue=False):
         expect(card).to_have_count(1)
         expect(card.locator('a')).to_have_count(2)
         selects = card.locator('select')
-        selects.nth(0).select_option('3900')
-        selects.nth(1).select_option('2500')
-        selects.nth(2).select_option('1000')
+        selects.nth(0).select_option(label='50 × 70 cm')
+        selects.nth(1).select_option(label='Toile')
+        selects.nth(2).select_option(label='Protection mate')
         expect(card.locator('form p')).to_contain_text('74,00')
         card.locator('button').scroll_into_view_if_needed()
         expect(card.locator('button')).to_be_enabled()
@@ -115,4 +119,6 @@ with sync_playwright() as p:
     print('PASS mobile: same scenarios')
     run(browser, {'width': 390, 'height': 844}, missing_catalogue=True)
     print('PASS unavailable catalogue: no products, no order')
+    run(browser, {'width': 390, 'height': 844}, below_minimum=True)
+    print('PASS 99 valid rows: catalogue and order blocked')
     browser.close()
