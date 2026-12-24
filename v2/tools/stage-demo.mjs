@@ -10,13 +10,14 @@ function prepareCatalogue(rows,minimum=100){
   const str=x=>typeof x==='string'&&x.trim().length>0;
   const url=x=>typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s#]*)?(?:#[^\s]*)?$/i.test(x)&&!x.includes('\\');
   const canon=x=>x.split(/[?#]/)[0].replace(/\/+$/,'');
+  const imageKey=x=>url(x)?x.split('#')[0]:'';
   const ids=new Set(),sources=new Set(),images=new Set(),hashes=new Set();
   return rows.map(r=>{
     if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
     const a=r.image_audit;
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
     if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)))throw Error('Lieu non documenté');
-    for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,canon(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
+    for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
     const fields=['id','title_fr','title_original','artist','institution','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence'];
     const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
     out.image_audit={bytes:a.bytes,sha256:a.sha256,checked_at:a.checked_at};
@@ -35,7 +36,9 @@ function selfTest(){
  ()=>reject([{...r,image_audit:null}]),
  ()=>reject([{...r,geography:'Corse'}]),
  ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'}],2),
- ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'?x=1',image_audit:{...r.image_audit,sha256:'b'.repeat(64)}}],2),
+ ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'#detail',image_audit:{...r.image_audit,sha256:'b'.repeat(64)}}],2),
+ ()=>prepareCatalogue([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'?x=1',image_audit:{...r.image_audit,sha256:'b'.repeat(64)}}],2).length===2,
+ ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'?x=1'}],2),
  ()=>prepareCatalogue(Array.from({length:100},(_,i)=>({...r,id:String(i),source_url:'https://museum.example/'+i,image_url:'https://museum.example/'+i+'.jpg',image_audit:{...r.image_audit,sha256:i.toString(16).padStart(64,'0')}}))).length===100
  ];
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;

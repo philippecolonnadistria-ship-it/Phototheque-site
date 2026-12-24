@@ -1,0 +1,5 @@
+# La Fifoutheque — cohérence du filtre des URL images, 24 décembre 2026
+
+Le module promote-reviewed acceptait déjà des aperçus dont les paramètres identifient l'œuvre, tandis que le filtre navigateur et la préparation de la démo supprimaient ces paramètres. Ces deux derniers filtres sont alignés : URL image HTTPS complète hors fragment et SHA-256 obligatoire ; la déduplication des notices reste inchangée. Les URL identiques et les empreintes identiques restent exclues. Aucune fiche n'est promue par ce changement.
+
+Tests de fonctions exactes dans un moteur JS : 12 préparation de démo, 19 filtre catalogue, données synthétiques. Pas de test CLI Node ni de navigation Chromium V2 dans cette exécution. Aucun test public. Tentative réseau CMA locale : DNS en échec (curl 6). Requêtes web individuelles et groupées API inaccessibles. Politique ouverte vérifiée : https://www.clevelandart.org/open-access ; documentation API v5 : https://openaccess-api.clevelandart.org/api/docs . Catalogue validé absent. Aucune publication, aucun changement de Render, IA suspendue.
