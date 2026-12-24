@@ -1,0 +1,111 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-24",
+  "status": "review-only",
+  "method": "Deux notices API officielles ouvertes. L’Autoportrait existe déjà dans le lot institutionnel du 21 décembre : ce fichier complète ses preuves sans ajouter un doublon au décompte. Le Jardin du poète n’est pas dans ce lot ni dans les 100 candidats AIC du 22 décembre. Aucune promotion.",
+  "checks": {
+    "documentation": "https://api.artic.edu/docs/",
+    "direct_jpeg": "Deux tentatives web sans accès aux JPEG, aucune preuve binaire.",
+    "local_dns": "curl vers api.artic.edu : Could not resolve host",
+    "browser_local": "Chromium headless, test minimal data: expiré au bout de 10 secondes ; V2 non testée.",
+    "browser_public": "non effectué",
+    "unit_tests": "aucun nouveau test du code de la boutique ; contrôle structurel des deux fiches seulement",
+    "deployment": "aucun",
+    "rights_policy": "https://www.artic.edu/open-access/open-access-images non accessible ; sources secondaires non utilisées comme preuve individuelle."
+  },
+  "records": [
+    {
+      "id": "aic-80607",
+      "institution": "Art Institute of Chicago",
+      "accession": "1954.326",
+      "artist": "Vincent van Gogh",
+      "title_original": "Self-Portrait",
+      "title_fr": "Autoportrait",
+      "title_fr_reviewed": true,
+      "title_fr_review_note": "Traduction éditoriale du titre de la notice anglaise, non présentée comme titre historique.",
+      "date": "1887",
+      "category": "Portraits",
+      "source_url": "https://www.artic.edu/artworks/80607",
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/80607",
+      "original_dimensions": "41 × 32,5 cm (hors cadre)",
+      "dimensions_verified": true,
+      "geography": null,
+      "geography_verified": false,
+      "geography_evidence": "Lieu représenté non établi par les données retenues ; ne pas assimiler lieu de création ou de conservation au sujet.",
+      "rights_url": "https://www.artic.edu/image-licensing",
+      "rights_verified": false,
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/80607",
+        "consulted": "2026-12-24",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "47c5bcb8-62ef-e5d7-55e7-f5121f409a30",
+        "source_updated_at": "2026-12-09T14:30:33-06:00",
+        "api_timestamp": "2026-12-24T07:12:13-06:00",
+        "note": "Statut domaine public de l’œuvre dans l’API ; politique de réutilisation de la reproduction non consultable directement. Ne pas assimiler CC0 des métadonnées à une licence d’image."
+      },
+      "image_url": "https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/843,/0/default.jpg",
+      "image_master_pixels_reported": {
+        "width": 6116,
+        "height": 7794,
+        "source": "https://api.artic.edu/api/v1/artworks/80607",
+        "note": "Dimensions déclarées dans thumbnail, pas mesurées après téléchargement."
+      },
+      "image_verified": false,
+      "iiif_manifest_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/80607/manifest.json",
+        "consulted": "2026-12-24",
+        "accession": "1954.326",
+        "reported_width": 843,
+        "reported_height": 1074,
+        "image_url": "https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/843,/0/default.jpg",
+        "attribution": "Digital image courtesy of the Art Institute of Chicago.",
+        "note": "Identité, dimensions et URL concordantes ; pas de licence explicite ni de décodage JPEG."
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": "aic-14586",
+      "institution": "Art Institute of Chicago",
+      "accession": "1933.433",
+      "artist": "Vincent van Gogh",
+      "title_original": "The Poet's Garden",
+      "title_fr": "Le Jardin du poète",
+      "title_fr_reviewed": true,
+      "title_fr_review_note": "Traduction éditoriale du titre de la notice anglaise, non présentée comme titre historique.",
+      "date": "1888",
+      "category": "Paysages",
+      "source_url": "https://www.artic.edu/artworks/14586",
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/14586",
+      "original_dimensions": "73 × 92,1 cm (hors cadre)",
+      "dimensions_verified": true,
+      "geography": null,
+      "geography_verified": false,
+      "geography_evidence": "Lieu représenté non établi par les données retenues ; ne pas assimiler lieu de création ou de conservation au sujet.",
+      "rights_url": "https://www.artic.edu/image-licensing",
+      "rights_verified": false,
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/14586",
+        "consulted": "2026-12-24",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "fa5aaa98-8095-07d6-3b7d-3dfccc518191",
+        "source_updated_at": "2026-12-09T14:30:33-06:00",
+        "api_timestamp": "2026-12-24T07:12:13-06:00",
+        "note": "Statut domaine public de l’œuvre dans l’API ; politique de réutilisation de la reproduction non consultable directement. Ne pas assimiler CC0 des métadonnées à une licence d’image."
+      },
+      "image_url": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/843,/0/default.jpg",
+      "image_master_pixels_reported": {
+        "width": 12641,
+        "height": 9968,
+        "source": "https://api.artic.edu/api/v1/artworks/14586",
+        "note": "Dimensions déclarées dans thumbnail, pas mesurées après téléchargement."
+      },
+      "image_verified": false,
+      "iiif_manifest_evidence": null,
+      "review_status": "pending"
+    }
+  ]
+}
