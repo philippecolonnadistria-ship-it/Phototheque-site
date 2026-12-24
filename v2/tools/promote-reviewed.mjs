@@ -20,6 +20,10 @@ function https(x){return typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}
 
 function canonical(x){return https(x)?x.split(/[?#]/)[0].replace(/\/+$/,''):'';}
 
+// Les paramètres des URL de proxy institutionnel peuvent identifier l'œuvre elle-même.
+// Ne jamais les supprimer pour la déduplication d'image ; les SHA-256 restent obligatoires.
+function imageKey(x){return https(x)?x.split('#')[0]:'';}
+
 function stamp(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|\+00:00)$/.test(x)&&Number.isFinite(Date.parse(x));}
 
 function promote(input,auditInput,minimum=100){
@@ -33,7 +37,7 @@ function promote(input,auditInput,minimum=100){
     evidence.set(k,a);
     if(a.ok===true&&typeof a.sha256==='string')inc(hashes,a.sha256.toLowerCase());
   }
-  for(const r of rows){inc(ids,nonempty(r.id)?r.id.trim():'');inc(sources,canonical(r.source_url));inc(images,canonical(r.image_url));}
+  for(const r of rows){inc(ids,nonempty(r.id)?r.id.trim():'');inc(sources,canonical(r.source_url));inc(images,imageKey(r.image_url));}
   const accepted=[],rejected=[];
   for(const r of rows){
     const why=[];
@@ -43,7 +47,7 @@ function promote(input,auditInput,minimum=100){
     if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
     if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
     if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)))why.push('géographie');
-    if(!https(r.image_url)||images.get(canonical(r.image_url))!==1)why.push('URL image');
+    if(!https(r.image_url)||images.get(imageKey(r.image_url))!==1)why.push('URL image');
     const a=evidence.get(JSON.stringify([r.id,r.image_url]));
     if(!a||a.ok!==true||![a.width,a.height,a.bytes].every(n=>Number.isSafeInteger(n)&&n>0)||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||hashes.get(a.sha256.toLowerCase())!==1||!stamp(a.checked_at))why.push('décodage image');
     if(why.length){rejected.push({id:r.id,why});continue;}
@@ -71,6 +75,9 @@ function selfTest(){
     ['distinct images and notices accepted',()=>promote([r,b],[a,ba],2).ready],
     ['100 distinct synthetic entries',()=>{const rows=Array.from({length:100},(_,i)=>({...r,id:String(i),source_url:'https://museum.example/'+i,image_url:'https://museum.example/'+i+'.jpg'}));const checks=rows.map((x,i)=>({...a,id:x.id,image_url:x.image_url,sha256:i.toString(16).padStart(64,'0')}));return promote(rows,checks).ready;}],
     ['duplicates of audit records rejected',()=>{try{promote([r],[a,a],1);return false;}catch{return true;}}],
+    ['distinct query-based museum previews accepted',()=>{const p='https://museum.example/_next/image?q=75&url=';const x={...r,image_url:p+'first.jpg'},y={...b,image_url:p+'second.jpg'};return promote([x,y],[{...a,image_url:x.image_url},{...ba,image_url:y.image_url}],2).ready;}],
+    ['same preview with fragment rejected',()=>{const y={...b,image_url:r.image_url+'#detail'};return promote([r,y],[a,{...ba,image_url:y.image_url}],1).accepted.length===0;}],
+    ['query aliases with identical bytes rejected',()=>{const y={...b,image_url:r.image_url+'?q=75'};return promote([r,y],[a,{...ba,image_url:y.image_url,sha256:a.sha256}],1).accepted.length===0;}],
     ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0]
   ];
   for(const [name,fn] of cases)if(!fn())throw Error('FAIL '+name);
@@ -90,3 +97,6 @@ else if(process.argv.length===5){
 // Aucun audit réel fourni : DNS local en échec sur IIIF, requêtes web directes indisponibles.
 // Documentation : https://api.artic.edu/docs/ ; https://github.com/art-institute-of-chicago/api-data
 // Pas de test CLI Node, ni test navigateur lors de cette modification. Aucun déploiement.
+
+// 2026-12-24 : 17 tests de fonctions synthétiques réussis dans un moteur JS ;
+// correction du faux doublon des URL CMA à paramètres. Aucun audit binaire ni recette navigateur.
