@@ -47,11 +47,44 @@ function mockPrice(r,options){
   return undefined;
 }
 function checkCartImage(url){return new Promise(resolve=>{const img=new Image();let done=false;const finish=v=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;resolve(v)};const timer=setTimeout(()=>finish(false),4000);img.onload=()=>finish(img.naturalWidth>0);img.onerror=()=>finish(false);img.src=url})}
-async function restoreCart(records){const byId=new Map(records.map(r=>[r.id,r]));const items=loadCart(localCartStorage(),records).filter(x=>mockPrice(byId.get(x.id),x.options)===x.price);const unique=[...new Set(items.map(x=>x.id))];const checks=new Map(await Promise.all(unique.map(async id=>[id,await checkCartImage(byId.get(id).image_url)])));return items.filter(x=>checks.get(x.id)===true)}
+async function availableCart(items,records,check,limit=4){
+  const byId=new Map(records.map(r=>[r.id,r]));
+  const ids=[...new Set(items.map(x=>x.id))];
+  const available=new Set();
+  let next=0;
+  async function worker(){
+    while(next<ids.length){
+      const id=ids[next++],record=byId.get(id);
+      if(!record||!record.image_url)continue;
+      try{if(await check(record.image_url)===true)available.add(id)}catch{}
+    }
+  }
+  await Promise.all(Array.from({length:Math.min(ids.length,Math.max(1,Math.min(4,Number.isInteger(limit)?limit:4)))},worker));
+  return items.filter(x=>available.has(x.id));
+}
+async function restoreCart(records){const byId=new Map(records.map(r=>[r.id,r]));const items=loadCart(localCartStorage(),records).filter(x=>mockPrice(byId.get(x.id),x.options)===x.price);return availableCart(items,records,checkCartImage)}
 
-const cart=[];const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(n/100);
-function updateCart(persist=true){if(persist)saveCart(localCartStorage(),cart); $('cart').replaceChildren();cart.forEach((item,i)=>{const line=document.createElement('p'),remove=document.createElement('button');line.textContent=item.title+' — '+item.options+' — '+euro(item.price)+' ';remove.textContent='Retirer';remove.onclick=()=>{cart.splice(i,1);updateCart()};line.append(remove);$('cart').append(line)});$('total').textContent='Total indicatif : '+euro(cart.reduce((a,b)=>a+b.price,0));$('order').disabled=!cart.length;$('confirmation').textContent=''}
-$('order').onclick=()=>{$('confirmation').textContent='Simulation terminée. Aucun paiement, aucune commande transmise.'};
+let orderChecking=false;const cart=[];const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(n/100);
+function updateCart(persist=true){if(persist)saveCart(localCartStorage(),cart); $('cart').replaceChildren();cart.forEach((item,i)=>{const line=document.createElement('p'),remove=document.createElement('button');line.textContent=item.title+' — '+item.options+' — '+euro(item.price)+' ';remove.textContent='Retirer';remove.onclick=()=>{cart.splice(i,1);updateCart()};line.append(remove);$('cart').append(line)});$('total').textContent='Total indicatif : '+euro(cart.reduce((a,b)=>a+b.price,0));$('order').disabled=orderChecking||!cart.length;$('confirmation').textContent=''}
+$('order').onclick=async()=>{
+  if(orderChecking||!cart.length)return;
+  orderChecking=true;$('order').disabled=true;
+  const snapshot=cart.slice();
+  $('confirmation').textContent='Contrôle des aperçus du panier…';
+  try{
+    const available=await availableCart(snapshot,records,checkCartImage);
+    if(snapshot.length!==cart.length||snapshot.some((x,i)=>x!==cart[i])){
+      $('confirmation').textContent='Le panier a changé. Relancez la simulation.';return;
+    }
+    if(available.length!==snapshot.length){
+      cart.splice(0,cart.length,...available);updateCart();
+      $('confirmation').textContent='Certains aperçus sont indisponibles. Articles concernés retirés ; vérifiez le panier avant de relancer la simulation.';return;
+    }
+    $('confirmation').textContent='Simulation terminée. Aucun paiement, aucune commande transmise.';
+  }catch{
+    $('confirmation').textContent='Contrôle impossible. Aucune commande simulée.';
+  }finally{orderChecking=false;$('order').disabled=!cart.length;}
+};
 function configure(r,a,img){const form=document.createElement('form');const select=(label,values)=>{const l=document.createElement('label'),s=document.createElement('select');l.textContent=label+' ';for(const [name,price] of values){const o=new Option(name,name);o.dataset.price=String(price);s.add(o)}l.append(s);form.append(l,document.createElement('br'));return s};const f=select('Format',formatOptions(r)),m=select('Support',supports),t=select('Finition',finishes);const price=document.createElement('p'),b=document.createElement('button');b.type='submit';b.textContent='Ajouter au panier fictif';b.disabled=true;const amount=()=>[f,m,t].reduce((sum,s)=>sum+Number(s.selectedOptions[0].dataset.price),0);const fit=document.createElement('p');fit.className='provenance';fit.setAttribute('aria-live','polite');const cm=n=>n.toLocaleString('fr-FR',{maximumFractionDigits:1});const refresh=()=>{price.textContent=euro(amount())+' — tarif fictif';const layout=fitPreview(f.value,r.preview_width,r.preview_height);fit.textContent=layout?'Simulation sans recadrage : image '+cm(layout.width)+' × '+cm(layout.height)+' cm, marges latérales '+cm(layout.marginX)+' cm et haut/bas '+cm(layout.marginY)+' cm chacune. Estimation d’après les proportions de l’aperçu, non contractuelle.':'Placement non estimé : dimensions ou ordre du format non établis.'};form.onchange=refresh;refresh();img.addEventListener('load',()=>b.disabled=false);img.addEventListener('error',()=>b.disabled=true);if(img.complete&&img.naturalWidth)b.disabled=false;form.onsubmit=e=>{e.preventDefault();if(b.disabled)return;if(cart.length>=100){$('confirmation').textContent='Panier fictif limité à 100 articles.';return}cart.push({id:r.id,title:r.title_fr,options:[f,m,t].map(s=>s.selectedOptions[0].text).join(' / '),price:amount()});updateCart()};const hint=document.createElement('p');hint.className='provenance';hint.textContent='Tarif de simulation. Choisissez un format portrait ou paysage ; la reproduction devra conserver les proportions de l’œuvre. Aucun recadrage ni fichier de production généré. Le format original, lorsqu’il est proposé, reprend l’ordre des dimensions indiqué par la notice.';form.append(price,fit,b,hint);a.append(form)}
 updateCart(false);
 function validatedRecords(data){
@@ -98,3 +131,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-23 : fiche de provenance enrichie (institution, inventaire, date, dimensions de l’aperçu et justificatif géographique) ; valeurs de configuration distinctes même à prix identique, tarif conservé dans dataset.price. 4 contrôles statiques du texte modifié ; aucun test navigateur V2 réussi. Nouvelle tentative Chromium minimale expirée ; accès CMA local en échec DNS et accès direct CMA/AIC via web indisponible. Lot réel : 100 candidats, 100 titres français relus, 4 dimensions vérifiées, 2 statuts domaine public institutionnels, 0 droits de reproduction et 0 images validés. Aucune promotion ni publication. Sources : https://www.clevelandart.org/open-access-api ; https://openaccess-api.clevelandart.org/api/docs ; https://api.artic.edu/docs/. IA suspendue. -->
 
 <!-- 2026-12-24 : simulation de placement centré sans recadrage (image et marges en cm) dans le configurateur, selon largeur × hauteur des formats standard et proportions de l’aperçu. Format original d’ordre incertain exclu du calcul. 9 assertions unitaires JS sur données synthétiques dans le moteur JS, pas de test navigateur V2 : Chromium minimal bloqué ERR_BLOCKED_BY_ADMINISTRATOR. Accès DNS API AIC en échec; API directe et politique image non ouvertes via web, documentation https://api.artic.edu/docs/ accessible. Aucun candidat promu, aucun déploiement. -->
+
+<!-- 2026-12-25 : contrôle des aperçus à la simulation de commande, pas seulement à la restauration ; disponibilité réévaluée par ID unique avec au plus 4 contrôles simultanés. Articles indisponibles retirés, aucune simulation validée si le panier a changé pendant le contrôle. 10 assertions JS sur fonction exacte et ancres de code, données synthétiques ; pas de test navigateur V2 (Chromium minimal, code 124). API AIC 27992 accessible via web, requêtes groupées et quatre notices Hokusai non accessibles ; DNS local AIC échec curl 6. Sources : https://api.artic.edu/docs/ et https://www.clevelandart.org/open-access-api. Aucun catalogue promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
