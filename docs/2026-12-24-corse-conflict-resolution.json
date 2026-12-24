@@ -1,0 +1,119 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-24",
+  "status": "documentary-conflict-resolution-only",
+  "source_queue": "docs/2026-12-24-catalogue-review-queue.json",
+  "source_queue_commit": "a372eead207e6e5bd3d188871ac4be45b67fe00c",
+  "convention": {
+    "dimensions": "largeur × hauteur en cm, œuvre seule ; conserver les mesures de montage séparément",
+    "geography": "Corse comme filtre de région ; localité représentée distincte ; lieu d'exécution séparé",
+    "identity": "Numéro d'inventaire institutionnel prioritaire, ne pas compter les variantes linguistiques plusieurs fois",
+    "rights": "Reproduction physique commerciale des images marquées CC0 ; respecter le droit moral, créditer titre, artiste, Paris Musées et musée ; pas de vente du fichier numérique."
+  },
+  "rights_policy_url": "https://apicollections.parismusees.paris.fr/cgu",
+  "rights_details_url": "https://parismuseescollections.paris.fr/fr/les-images-sous-droits",
+  "resolutions": [
+    {
+      "id": "pm-PPD3577",
+      "aliases": [
+        "pm-231618"
+      ],
+      "title": "Ajaccio",
+      "artist": "Henry Brokman",
+      "accession": "PPD3577",
+      "source_urls": [
+        "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+        "https://parismuseescollections.paris.fr/en/node/231618"
+      ],
+      "original_width_cm": 13.3,
+      "original_height_cm": 9,
+      "original_dimensions": "13,3 × 9 cm (largeur × hauteur, œuvre seule)",
+      "mount_width_cm": 24.8,
+      "mount_height_cm": 19.9,
+      "mat_width_cm": 53,
+      "mat_height_cm": 40,
+      "geography": "Corse",
+      "represented_locality": "Ajaccio",
+      "creation_place": "Ajaccio",
+      "geography_evidence": "Indexation explicite du lieu représenté, indépendamment du lieu d'exécution ; paysage côtier et bateau.",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+      "notice_cc0": true,
+      "dimensions_conflict_resolved": true,
+      "geography_conflict_resolved": true,
+      "image_conflict_resolved": false,
+      "image_candidates": [
+        "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+        "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/47572-2.jpg?itok=duM_8Nbm"
+      ],
+      "image_note": "Deux variantes d'une même référence de fichier probable ; conserver séparément jusqu'à contrôle du canevas et téléchargement. Manifeste inaccessible à cette exécution.",
+      "image_verified": false,
+      "promote": false
+    },
+    {
+      "id": "pm-PPD3576",
+      "aliases": [
+        "pm-231617"
+      ],
+      "title": "Maison à travers les arbres, dit aussi Maison à Piana (Corse)",
+      "artist": "Henry Brokman",
+      "accession": "PPD3576",
+      "source_urls": [
+        "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/maison-a-travers-les-arbres-dit-aussi-maison-a-piana-corse",
+        "https://www.parismuseescollections.paris.fr/de/node/231617"
+      ],
+      "original_width_cm": 9,
+      "original_height_cm": 7.6,
+      "original_dimensions": "9 × 7,6 cm (largeur × hauteur, œuvre seule)",
+      "mount_width_cm": 19.7,
+      "mount_height_cm": 24.9,
+      "mat_width_cm": 53,
+      "mat_height_cm": 40,
+      "geography": "Corse",
+      "represented_locality": "Piana",
+      "creation_place": null,
+      "geography_evidence": "Le titre alternatif institutionnel situe le sujet à Piana ; ne pas déduire le lieu d'exécution.",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160021210/manifest",
+      "notice_cc0": true,
+      "dimensions_conflict_resolved": true,
+      "geography_conflict_resolved": true,
+      "image_conflict_resolved": false,
+      "image_candidates": [
+        "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-1.jpg?itok=FfqR6Rd4"
+      ],
+      "image_note": "Droits exacts du fichier et association au canevas à confirmer lors de la récupération.",
+      "image_verified": false,
+      "promote": false
+    },
+    {
+      "id": "pm-816485",
+      "aliases": [],
+      "title": "Croquis pour les calanques de Piana",
+      "artist": "Alexandre Nozal",
+      "source_urls": [
+        "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/croquis-pour-les-calanques-de-piana",
+        "https://parismuseescollections.paris.fr/es/node/816485"
+      ],
+      "original_width_cm": 19.2,
+      "original_height_cm": 12,
+      "original_dimensions": "19,2 × 12 cm (largeur × hauteur, œuvre seule)",
+      "geography": "Corse",
+      "represented_locality": "Piana",
+      "creation_place": "Corse",
+      "geography_evidence": "Titre institutionnel explicitement lié aux calanques, sujet paysage ; lieu d'exécution Corse indiqué séparément.",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160051372/manifest",
+      "notice_cc0": true,
+      "image_verified": false,
+      "promote": false,
+      "image_note": "Carnet 17, dessin n°9 ; contrôler que le fichier représente bien le dessin et non une double page entière."
+    }
+  ],
+  "checks": {
+    "documentary": "Notices institutionnelles indexées consultées le 24 décembre ; champs de dimensions explicitement étiquetés. Ouverture directe de certaines notices et du manifeste Ajaccio non disponible.",
+    "structural": "Contrôles des identités, alias, dimensions positives, géographie et absence de promotion exécutés en JS.",
+    "network_local": "DNS API CMA en échec.",
+    "browser_local": "Chromium lancé ; page minimale set_content réussie ; navigation HTTP localhost bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Aucun test de la V2 réelle.",
+    "browser_public": "Non effectué",
+    "publication": "Aucune",
+    "ai": "Suspendue"
+  }
+}
