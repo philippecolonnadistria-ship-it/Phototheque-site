@@ -18,7 +18,7 @@ function prepareCatalogue(rows,minimum=100){
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
     if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)))throw Error('Lieu non documenté');
     for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
-    const fields=['id','title_fr','title_original','artist','institution','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence'];
+    const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url'];
     const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
     out.image_audit={bytes:a.bytes,sha256:a.sha256,checked_at:a.checked_at};
     return out;
@@ -28,6 +28,7 @@ function selfTest(){
  const r={id:'a',title_fr:'Titre',title_original:'Title',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
  const reject=(rows,n=1)=>{try{prepareCatalogue(rows,n);return false}catch{return true}};
  const cases=[
+ ()=>{const fields={accession:'1930.2',date:'1900',geography:'Corse',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/evidence'};const out=prepareCatalogue([{...r,...fields}],1)[0];return Object.entries(fields).every(([k,v])=>out[k]===v)},
  ()=>prepareCatalogue([r],1).length===1,
  ()=>!Object.hasOwn(prepareCatalogue([r],1)[0],'internal_note'),
  ()=>reject([r],100),
@@ -66,3 +67,5 @@ else if(process.argv.length===3){
 // Politique CMA consultée : https://www.clevelandart.org/open-access
 // Documentation API CMA v4 désormais archivée, v5 à vérifier : https://openaccess-api.clevelandart.org/
 // Ce paquet exclut review/, tools/, anciens pipelines et données internes. Il ne rend pas les images distantes accessibles et ne constitue pas une autorisation de publier.
+
+// 2026-12-24 : préserve inventaire, date et URL de preuve géographique lors de la préparation. 13/13 tests synthétiques du code exact dans moteur JS, hors CLI et navigateur. Politique CC0 CMA confirmée sur https://www.clevelandart.org/open-access ; tentative locale API CMA : échec DNS. Aucun catalogue réel promu ni déploiement. Render vérifié : service historique sur main, prévisualisations désactivées.
