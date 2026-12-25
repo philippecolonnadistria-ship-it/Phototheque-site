@@ -1,0 +1,113 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-25",
+  "status": "Préparation uniquement, pas de promotion",
+  "records": [
+    {
+      "id": "pm-PPD3577",
+      "institution": "Paris Musées / Petit Palais",
+      "accession": "PPD3577",
+      "title_fr": "Ajaccio",
+      "title_original": "Ajaccio",
+      "title_fr_reviewed": true,
+      "artist": "Henry Brokman (1868–1933)",
+      "date": "1920",
+      "category": "Corse",
+      "geography": "France — Corse-du-Sud — Ajaccio",
+      "geography_verified": true,
+      "geography_evidence": "La notice indexe explicitement Ajaccio comme lieu représenté, indépendamment du lieu d'exécution également indiqué. Paysage côtier et bateau.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "place_of_creation": "Ajaccio",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "original_dimensions": "13,3 × 9 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "rights_verified": true,
+      "rights_url": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_policy": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
+      "rights_evidence": "Notice portant CC0 et manifeste IIIF de l'objet PPD3577 : canvas LPDP_47572-2, droits et licence CC0 explicitement attribués à l'image. Conditions Paris Musées autorisent la réutilisation commerciale.",
+      "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+      "image_master_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/47572-2.jpg?itok=duM_8Nbm",
+      "image_master_dimensions_reported": {
+        "width": 2910,
+        "height": 2160
+      },
+      "image_verified": false,
+      "visual_review": {
+        "date": "2026-12-25",
+        "result": "Aperçu institutionnel ouvert et affiché par la recherche web : paysage littoral en dessin monochrome, correspond à la notice. Pas de récupération binaire ni de SHA-256 ; ne pas promouvoir."
+      }
+    },
+    {
+      "id": "loc-2003689462",
+      "institution": "Library of Congress",
+      "title_fr": "La grande merveille d’Edison — le Vitascope",
+      "title_original": "Edison's greatest marvel--The Vitascope",
+      "title_fr_reviewed": true,
+      "artist": "Metropolitan Print Company (imprimeur)",
+      "date": "1896",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/pictures/item/2003689462/",
+      "original_dimensions": "73 × 97 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.loc.gov/pictures/item/2003689462/",
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/pictures/item/2003689462/",
+      "rights_evidence": "La notice indique « No known restrictions on publication ». Ce n'est pas une licence CC0 ni une confirmation de droits pour la France ; vérifier le statut juridique avant promotion.",
+      "digital_reproduction_id": "LC-DIG-ppmsc-03761",
+      "image_url": null,
+      "image_verified": false,
+      "editorial_status": "Affiche de projection cinématographique des débuts du cinéma, non affiche d'un film précis. L'URL du JPEG doit être extraite du lien institutionnel réel."
+    },
+    {
+      "id": "loc-2007676114",
+      "institution": "Library of Congress",
+      "title_fr": "Samedi soir",
+      "title_original": "Saturday night",
+      "title_fr_reviewed": true,
+      "artist": "Morgan Litho. Company (imprimeur)",
+      "date": "1922",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.loc.gov/pictures/item/2007676114/",
+      "original_dimensions": "105 × 72 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.loc.gov/pictures/item/2007676114/",
+      "rights_verified": false,
+      "rights_url": "https://www.loc.gov/pictures/item/2007676114/",
+      "rights_evidence": "La notice indique « No known restrictions on publication ». Vérification territoriale et droits de la reproduction encore nécessaires.",
+      "digital_reproduction_id": "LC-DIG-ppmsc-03748",
+      "image_url": null,
+      "image_verified": false,
+      "editorial_status": "Affiche du film de Cecil B. DeMille. Traduction éditoriale ; titre français de distribution non vérifié. JPEG non récupéré."
+    }
+  ],
+  "excluded": [
+    {
+      "source_url": "https://www.clevelandart.org/art/1992.107",
+      "title": "Corsican Landscape",
+      "artist": "John Heins",
+      "reason": "La notice du musée indique expressément une œuvre sous copyright ; exclue."
+    },
+    {
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/generaal-buonaparte-gebooren-te-ajaccio-in-corsica-den-15-aug-1769",
+      "reason": "Le lieu de naissance inscrit dans le titre d'un portrait ne constitue pas un lieu représenté. Ne pas classer dans Corse sur cette base."
+    }
+  ],
+  "checks": {
+    "metadata": "3 notices distinctes, 3 dimensions documentées, 1 licence image CC0 explicite, 1 aperçu institutionnel affiché dans la recherche web.",
+    "local_network": "Requête CMA API échouée par DNS ; requête groupée via web non accessible. Pas de téléchargement binaire.",
+    "browser_local": "Non effectué sur cette révision.",
+    "browser_public": "Non effectué.",
+    "unit": "Contrôle structurel des trois fiches avant commit uniquement.",
+    "catalogue": "Aucune promotion ; le palier de 100 reste non atteint.",
+    "deployment": "Aucun.",
+    "cma_api": "Nouvelle version 5 depuis le 17 décembre 2026 ; documentation https://openaccess-api.clevelandart.org/api/docs ; seules les images explicitement CC0 sont éligibles."
+  }
+}
