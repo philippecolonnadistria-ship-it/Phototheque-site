@@ -16,7 +16,8 @@ def optimize(rows, originals, output):
     seen, report = set(), []
     for row in rows:
         ident = row['id']
-        if not isinstance(ident, str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,100}', ident) or ident in seen:
+        # Preserve dotted CMA accession numbers without allowing traversal or edge dots.
+        if not isinstance(ident, str) or not re.fullmatch(r'[A-Za-z0-9_-](?:[A-Za-z0-9_.-]{0,98}[A-Za-z0-9_-])?', ident) or '..' in ident or ident in seen:
             raise ValueError('Identifiant invalide ou dupliqué')
         seen.add(ident)
         src = (originals / row['file']).resolve()
@@ -70,3 +71,10 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# 2026-12-25: correction des identifiants CMA à points (ex. 1925.1204.1).
+# 2 tests unitaires locaux du prédicat regex isolé (14 cas) réussis.
+# Pas de test de bout en bout de ce module ni de recette navigateur.
+# Nouvelle tentative CDN CMA locale : curl code 6 DNS. Documentation AIC
+# https://api.artic.edu/docs/ et notices CMA consultables par recherche web.
+# Aucun catalogue promu, aucun déploiement, IA suspendue.
