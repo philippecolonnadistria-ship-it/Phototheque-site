@@ -23,20 +23,24 @@ function localCartStorage(){try{return window.localStorage}catch{return null}}
 function formatOptions(r){
   const formats=[['30 × 40 cm',1900],['40 × 30 cm',1900],['50 × 70 cm',3900],['70 × 50 cm',3900],['60 × 90 cm',5900],['90 × 60 cm',5900]];
   if(r.dimensions_verified!==true||!['affiches cinema','affiches de cinema'].includes(normalize(r.category).trim())||typeof r.original_dimensions!=='string')return formats;
-  // Deux mesures métriques seulement, avec une éventuelle mention explicite de l’ordre source.
-  const match=r.original_dimensions.trim().match(/^(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:cm\s*)?[×x]\s*(\d{1,3}(?:[.,]\d{1,2})?)\s*cm(?:\s*\(ordre de la notice\))?$/i);
+  // Respecter l'ordre de la notice ; convertir seulement si l'ordre physique est explicitement documenté.
+  const match=normalize(r.original_dimensions.trim()).match(/^(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:cm\s*)?[×x]\s*(\d{1,3}(?:[.,]\d{1,2})?)\s*cm(?:\s*\((ordre de la notice|largeur\s*[×x]\s*hauteur|hauteur\s*[×x]\s*largeur)\))?$/i);
   if(!match)return formats;
-  const [a,b]=match.slice(1).map(s=>Number(s.replace(',','.')));
+  const [a,b]=match.slice(1,3).map(s=>Number(s.replace(',','.')));
   if(!Number.isFinite(a)||!Number.isFinite(b)||a<5||b<5||a>250||b>250)return formats;
   const fmt=n=>n.toLocaleString('fr-FR',{maximumFractionDigits:2});
   const price=Math.max(1900,Math.round(a*b/5400*5900/100)*100);
-  return [...formats,['Format original : '+fmt(a)+' × '+fmt(b)+' cm (ordre source)',price]];
+  const order=match[3]||'';
+  const explicit=/^(largeur|hauteur)/.test(order);
+  const [w,h]=order.startsWith('hauteur')?[b,a]:[a,b];
+  return [...formats,['Format original : '+fmt(w)+' × '+fmt(h)+' cm ('+(explicit?'largeur × hauteur':'ordre source')+')',price]];
 }
 function fitPreview(format,width,height){
-  // Formats standard uniquement : largeur × hauteur ; le format d'origine peut avoir un ordre différent.
-  const m=String(format).match(/^(\d+(?:[.,]\d+)?) × (\d+(?:[.,]\d+)?) cm$/);
+  // L'orientation d'un format source ambigu n'est jamais déduite des pixels.
+  const m=String(format).match(/^(?:Format original : )?(\d+(?:[.,]\d+)?) × (\d+(?:[.,]\d+)?) cm( \(largeur × hauteur\))?$/);
   if(!m||![width,height].every(x=>Number.isSafeInteger(x)&&x>0))return null;
-  const [w,h]=m.slice(1).map(s=>Number(s.replace(',','.')));
+  if(String(format).startsWith('Format original : ')&&!m[3])return null;
+  const [w,h]=m.slice(1,3).map(s=>Number(s.replace(',','.')));
   if(![w,h].every(x=>Number.isFinite(x)&&x>0&&x<=250))return null;
   const scale=Math.min(w/width,h/height), iw=width*scale,ih=height*scale;
   return {width:iw,height:ih,marginX:Math.max(0,(w-iw)/2),marginY:Math.max(0,(h-ih)/2)};
