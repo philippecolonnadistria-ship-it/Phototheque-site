@@ -1,0 +1,358 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-25",
+  "status": "internal-review-only",
+  "scope": "Inventaire transversal ciblé sur huit lots Corse et cinéma, sans fusion de preuves ni promotion. Identités rapprochées par ID, URL normalisée ou accession institutionnelle ; les conflits et le dédoublonnage visuel restent à vérifier. Les fichiers d'audit sans notice complète ne constituent pas des œuvres supplémentaires. Ne pas additionner ces résultats aux inventaires antérieurs.",
+  "inventory_code_blob": "c0c9678c0d045a344c56299555057ce3efad8af6",
+  "inputs": [
+    {
+      "path": "v2/review/met-corse-2026-12-22.json",
+      "sha": "9fe6251a20218d6bb33195220c43373ee62216e7",
+      "rows": 2
+    },
+    {
+      "path": "v2/review/met-corse-2026-12-23.json",
+      "sha": "fdf25dc910207fe91a45a92e40587795b9976de1",
+      "rows": 3
+    },
+    {
+      "path": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+      "sha": "3b80b29ac57af15cfd5c56008c1e6c77bf923031",
+      "rows": 5
+    },
+    {
+      "path": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+      "sha": "42741570e6ddf743ce8d28286b733839bc530a30",
+      "rows": 8
+    },
+    {
+      "path": "v2/review/paris-musees-corse-et-cinema-2026-12-24.json",
+      "sha": "734de762ba6bc5e36f769ac0e87a98404463d324",
+      "rows": 4
+    },
+    {
+      "path": "v2/review/paris-musees-loc-candidates-2026-12-25.json",
+      "sha": "0e8450b1cb90df8c3ab91e15eb048e1017c2e817",
+      "rows": 4
+    },
+    {
+      "path": "v2/review/nozal-corse-2026-12-25.json",
+      "sha": "48bdf43be2b17f87f4a14e990a9d350232493b7b",
+      "rows": 2
+    },
+    {
+      "path": "v2/review/corse-cinema-2026-12-25.json",
+      "sha": "42d1fad392dc12b50a962fe89c1baaa9b6c5a1f3",
+      "rows": 3
+    }
+  ],
+  "excluded": [],
+  "counts": {
+    "inputFiles": 8,
+    "occurrences": 31,
+    "distinctIdentityGroups": 19,
+    "duplicateOccurrences": 12,
+    "groupsWithDocumentaryReview": 9,
+    "groupsWithAllFlagsOnSameRecord": 0,
+    "groups_with_conflicts": 6,
+    "promoted": 0
+  },
+  "checks": {
+    "unit_tests": "6/6 assertions synthétiques du code exact d'inventaire dans moteur JavaScript ; CLI Node non exécutée.",
+    "structural": "Inventaire calculé sur fichiers réels et SHA de blobs GitHub ; les indicateurs existants ne sont pas une nouvelle validation des œuvres.",
+    "network_local": "Nouvel appel API CMA par Python : échec temporaire DNS. Tentative de téléchargement du JPEG CMA 1937.696 via outil de téléchargement : échec.",
+    "web": "Politique CC0 CMA et documentation v5 accessibles (https://www.clevelandart.org/open-access, https://openaccess-api.clevelandart.org/). Requête API CMA groupée et notices AIC 3035, 2887, 2906, 2914 non accessibles. Documentation AIC https://api.artic.edu/docs/ accessible ; aucune preuve individuelle nouvelle.",
+    "browser_local": "Non exécuté pour cette intervention.",
+    "browser_public": "Non effectué.",
+    "deployment": "Aucun. Arborescence de branche sans workflow vérifiée.",
+    "ai": "Suspendue."
+  },
+  "duplicate_groups": [
+    {
+      "ids": [
+        "met-16082"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/met-corse-2026-12-22.json",
+          "index": 1,
+          "id": "met-16082",
+          "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+          "rights_verified": true,
+          "dimensions_verified": false,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/met-corse-2026-12-23.json",
+          "index": 1,
+          "id": "met-16082",
+          "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+          "image_url": "https://images.metmuseum.org/CRDImages/ad/original/264999.jpg",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+          "index": 0,
+          "id": "met-16082",
+          "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+          "image_url": "https://images.metmuseum.org/CRDImages/ad/original/264999.jpg",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "title_fr",
+        "original_dimensions",
+        "image_url"
+      ]
+    },
+    {
+      "ids": [
+        "loc-2004671446"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+          "index": 1,
+          "id": "loc-2004671446",
+          "source_url": "https://www.loc.gov/pictures/item/2004671446/",
+          "image_url": "",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+          "index": 4,
+          "id": "loc-2004671446",
+          "source_url": "https://www.loc.gov/item/2004671446/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "title_fr"
+      ]
+    },
+    {
+      "ids": [
+        "loc-2007676115"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+          "index": 2,
+          "id": "loc-2007676115",
+          "source_url": "https://www.loc.gov/pictures/item/2007676115/",
+          "image_url": "",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+          "index": 6,
+          "id": "loc-2007676115",
+          "source_url": "https://www.loc.gov/item/2007676115/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-loc-candidates-2026-12-25.json",
+          "index": 2,
+          "id": "loc-2007676115",
+          "source_url": "https://www.loc.gov/pictures/item/2007676115/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": false,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "title_fr"
+      ]
+    },
+    {
+      "ids": [
+        "loc-2007676114"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+          "index": 3,
+          "id": "loc-2007676114",
+          "source_url": "https://www.loc.gov/pictures/item/2007676114/",
+          "image_url": "",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/corse-cinema-2026-12-25.json",
+          "index": 2,
+          "id": "loc-2007676114",
+          "source_url": "https://www.loc.gov/pictures/item/2007676114/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "ids": [
+        "loc-2003689462"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/met-loc-corse-cinema-2026-12-25.json",
+          "index": 4,
+          "id": "loc-2003689462",
+          "source_url": "https://www.loc.gov/pictures/item/2003689462/",
+          "image_url": "",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+          "index": 7,
+          "id": "loc-2003689462",
+          "source_url": "https://www.loc.gov/item/2003689462/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/corse-cinema-2026-12-25.json",
+          "index": 1,
+          "id": "loc-2003689462",
+          "source_url": "https://www.loc.gov/pictures/item/2003689462/",
+          "image_url": null,
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "title_fr"
+      ]
+    },
+    {
+      "ids": [
+        "parismusees-160021211",
+        "pm-231618",
+        "parismusees-PPD3577",
+        "pm-PPD3577"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+          "index": 0,
+          "id": "parismusees-160021211",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+          "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/47572-2.jpg?itok=laRnaP-K",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-corse-et-cinema-2026-12-24.json",
+          "index": 0,
+          "id": "pm-231618",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+          "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/paris-musees-loc-candidates-2026-12-25.json",
+          "index": 0,
+          "id": "parismusees-PPD3577",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ajaccio%2C_PPD3577.jpg/960px-Ajaccio%2C_PPD3577.jpg",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/corse-cinema-2026-12-25.json",
+          "index": 0,
+          "id": "pm-PPD3577",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+          "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "original_dimensions",
+        "geography",
+        "image_url"
+      ]
+    },
+    {
+      "ids": [
+        "parismusees-160051383",
+        "parismusees-816995"
+      ],
+      "occurrences": [
+        {
+          "file": "v2/review/paris-musees-corse-loc-cinema-2026-12-22.json",
+          "index": 1,
+          "id": "parismusees-160051383",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+          "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=OR811bmt",
+          "rights_verified": true,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        },
+        {
+          "file": "v2/review/nozal-corse-2026-12-25.json",
+          "index": 0,
+          "id": "parismusees-816995",
+          "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+          "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_008.jpg?itok=d0kJwNOf",
+          "rights_verified": false,
+          "dimensions_verified": true,
+          "title_fr_reviewed": true,
+          "image_verified": false
+        }
+      ],
+      "conflicts": [
+        "original_dimensions",
+        "image_url"
+      ]
+    }
+  ]
+}
