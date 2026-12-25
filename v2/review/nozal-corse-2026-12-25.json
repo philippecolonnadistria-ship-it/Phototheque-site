@@ -1,0 +1,94 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-25",
+  "status": "candidats uniquement ; ne pas publier",
+  "notes": [
+    "Deux dessins distincts du carnet PPD5650, ne pas compter le carnet entier comme une troisième œuvre.",
+    "Ne pas classer un portrait de Napoléon dans les paysages corses à partir de la seule mention de son lieu de naissance. Le terme Corsica dans une notice n’est pas à lui seul un lieu représenté."
+  ],
+  "tests": {
+    "unitaires": "Aucun nouveau test unitaire du site ; contrôles structurels JSON uniquement.",
+    "browser_local": "Chromium minimal data: code 124 (expiration), aucun test de la V2.",
+    "browser_public": "Non effectué",
+    "network": "CMA API locale : curl code 6 DNS ; API groupée CMA et téléchargements ZIP Paris Musées indisponibles via web. Les deux aperçus directs institutionnels ont cependant été affichés.",
+    "structure": "5/5 contrôles structurels du lot réussis (JSON, identifiants, aperçus distincts, preuves géographiques et dimensions, absence de promotion prématurée)."
+  },
+  "records": [
+    {
+      "institution": "Petit Palais — Paris Musées",
+      "artist": "Alexandre Nozal (1852–1929)",
+      "category": "Corse",
+      "title_fr_reviewed": true,
+      "place_of_creation": "Corse",
+      "dimensions_verified": true,
+      "original_dimensions": "27,6 × 21,9 cm (largeur × hauteur, notice de l’œuvre)",
+      "geography_verified": true,
+      "rights_verified": false,
+      "image_verified": false,
+      "rights_url": "https://www.parismuseescollections.paris.fr/fr/les-images-sous-droits",
+      "rights_license_declared": "CC0 1.0",
+      "image_check": {
+        "checked_at": "2026-12-25",
+        "preview_web_rendered": true,
+        "local_binary_decoded": false,
+        "master_verified": false,
+        "note": "Aperçu institutionnel affiché dans le navigateur de consultation web ; il représente une double page du carnet, dont le rapport largeur/hauteur diffère des dimensions unitaires de la notice. Vérifier le format physique et le fichier HD avant toute mise en vente. Téléchargement ZIP inaccessible via consultation web ; aucun SHA-256 mesuré."
+      },
+      "id": "parismusees-816995",
+      "title_fr": "Corte, matinée",
+      "title_original": "Corte, matinée",
+      "date": "1903-04-24",
+      "accession": "PPD5650 (carnet parent), dessin n°6",
+      "geography": "Corse — Corte",
+      "geography_evidence": "La notice décrit un paysage corse, identifié par son titre et l’inscription datée et localisée à Corte ; l’aperçu montre une ville et un pont.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "institutional_manifest": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_008.jpg?itok=d0kJwNOf",
+      "dimensions_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "rights_evidence": {
+        "notice": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+        "policy": "https://www.parismuseescollections.paris.fr/fr/les-images-sous-droits",
+        "scope": "La notice individuelle marque la reproduction principale CC0. La licence commerciale est documentée pour l’image institutionnelle désignée ; conserver rights_verified=false tant que le fichier final HD et son périmètre exact n’ont pas été contrôlés."
+      }
+    },
+    {
+      "institution": "Petit Palais — Paris Musées",
+      "artist": "Alexandre Nozal (1852–1929)",
+      "category": "Corse",
+      "title_fr_reviewed": true,
+      "place_of_creation": "Corse",
+      "dimensions_verified": true,
+      "original_dimensions": "27,6 × 21,9 cm (largeur × hauteur, notice de l’œuvre)",
+      "geography_verified": true,
+      "rights_verified": false,
+      "image_verified": false,
+      "rights_url": "https://www.parismuseescollections.paris.fr/fr/les-images-sous-droits",
+      "rights_license_declared": "CC0 1.0",
+      "image_check": {
+        "checked_at": "2026-12-25",
+        "preview_web_rendered": true,
+        "local_binary_decoded": false,
+        "master_verified": false,
+        "note": "Aperçu institutionnel affiché dans le navigateur de consultation web ; il représente une double page du carnet, dont le rapport largeur/hauteur diffère des dimensions unitaires de la notice. Vérifier le format physique et le fichier HD avant toute mise en vente. Téléchargement ZIP inaccessible via consultation web ; aucun SHA-256 mesuré."
+      },
+      "id": "parismusees-816488",
+      "title_fr": "Les calanques de Piana",
+      "title_original": "Les calanques de Piana",
+      "date": "1903-04-27",
+      "accession": "PPD5650 (carnet parent), dessin n°10",
+      "geography": "Corse — Piana",
+      "geography_evidence": "La notice identifie le paysage corse, le titre situe les calanques à Piana et l’inscription mentionne les calanques ; l’aperçu montre les roches et le golfe.",
+      "source_url": "https://www.parismuseescollections.paris.fr/en/node/816488",
+      "institutional_manifest": "https://apicollections.parismusees.paris.fr/iiif/160051373/manifest",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_012.jpg?itok=Azm-mWgp",
+      "dimensions_source": "https://www.parismuseescollections.paris.fr/en/node/816488",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/en/node/816488",
+      "rights_evidence": {
+        "notice": "https://www.parismuseescollections.paris.fr/en/node/816488",
+        "policy": "https://www.parismuseescollections.paris.fr/fr/les-images-sous-droits",
+        "scope": "La notice individuelle marque la reproduction principale CC0. La licence commerciale est documentée pour l’image institutionnelle désignée ; conserver rights_verified=false tant que le fichier final HD et son périmètre exact n’ont pas été contrôlés."
+      }
+    }
+  ]
+}
