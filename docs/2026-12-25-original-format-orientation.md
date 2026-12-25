@@ -1,0 +1,9 @@
+# La Fifoutheque — formats originaux cinéma, 25 décembre 2026
+
+Code : [4de85a0](https://github.com/philippecolonnadistria-ship-it/Phototheque-site/commit/4de85a024a2493387dc39e8435f440b6504dbd38), uniquement `v2/index.html`. Les dimensions sources explicites hauteur × largeur sont converties en largeur × hauteur pour le configurateur ; celles déjà exprimées en largeur × hauteur sont conservées. Sans indication d'ordre, la mention « ordre source » demeure et la simulation de placement reste indisponible. Aucun format 120 × 160 systématique ni orientation déduite des pixels. Tarification fictive existante conservée.
+
+11/11 contrôles unitaires synthétiques sur les deux fonctions JS exactes dans un moteur V8 : inversion H×L, conservation L×H, libellé ordre inconnu, largeur et hauteur de placement, refus de simulation d'un ordre inconnu, format standard, décimales françaises, dimensions non vérifiées, dimensions triples, refus d'un original sans ordre explicite. Aucun nouveau test navigateur local ou public ; aucun format réel nouvellement approuvé.
+
+Documentation officielle consultée : https://api.artic.edu/docs/ et https://www.loc.gov/research-centers/prints-and-photographs/researcher-resources/copyright-and-rights-and-restrictions-information/ . Une mention LOC d'absence de restriction connue n'est pas assimilée à une licence commerciale certaine. La résolution DNS locale de api.artic.edu échoue encore lors de la tentative sur /api/v1/artworks/28560. Aucun JPEG institutionnel téléchargé et aucun catalogue validé promu. Seuil des 100 œuvres validées non atteint.
+
+Le commit code a été relu via GitHub : seul v2/index.html modifié ; aucune exécution Actions push retournée pour ce SHA. Branche indépendante uniquement, aucune opération sur main ni Render, aucune dépense, aucune publication, IA suspendue. La boutique n'est pas déclarée prête ; aucun motif de notification de disponibilité.
