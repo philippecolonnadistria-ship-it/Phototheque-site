@@ -1,0 +1,2816 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-25",
+  "status": "review-only",
+  "scope": "Inventaire partiel de quinze fichiers de revue sélectionnés, dont le lot AIC de 100. Regroupement par URL canonique de notice seulement (pas de dédoublonnage visuel ni par inventaire transversal). Aucun justificatif transféré entre fiches. Le choix de la fiche la plus proche des critères sert uniquement à ordonner le travail, non à valider ou promouvoir.",
+  "inputs": [
+    {
+      "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+      "sha": "fcc97c0333db0c7e6c626bcf1a10eef6e9d75fab",
+      "rows": 100,
+      "eligible": 100
+    },
+    {
+      "path": "v2/review/aic-evidence-2026-12-24-0410.json",
+      "sha": "53f9636b60dea38864453e7b8bd8df76953774e5",
+      "rows": 3,
+      "eligible": 3
+    },
+    {
+      "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "sha": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "rows": 7,
+      "eligible": 7
+    },
+    {
+      "path": "v2/review/cma-redon-klee-2026-12-25.json",
+      "sha": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "sha": "717244eb5549797bfe565e581f0073b13917c795",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/cma-william-morris-2026-12-25.json",
+      "sha": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "rows": 5,
+      "eligible": 5
+    },
+    {
+      "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+      "sha": "9e5da21775435296a824fde96f3e40f44273067f",
+      "rows": 5,
+      "eligible": 5
+    },
+    {
+      "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+      "sha": "eb8a193c720edf6421b5f1464319de2013a3c25b",
+      "rows": 11,
+      "eligible": 11
+    },
+    {
+      "path": "v2/review/cma-corot-2026-12-24.json",
+      "sha": "b39b3cd7a93eb59da679b9085e07fe037664b446",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/cma-monet-2026-12-24-1510.json",
+      "sha": "22ff02b8a2fd26e6ed1cf47591ffba263d9e5d06",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/cma-landscapes-2026-12-24-batch02.json",
+      "sha": "26ea7cca2434447599c43f2aa6ef7d8194f02c36",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/cma-notices-2026-12-24.json",
+      "sha": "3483da9642dcff63fe501418c3aa408b6fa08543",
+      "rows": 3,
+      "eligible": 3
+    },
+    {
+      "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "sha": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "rows": 4,
+      "eligible": 4
+    },
+    {
+      "path": "v2/review/corse-cinema-2026-12-25.json",
+      "sha": "42d1fad392dc12b50a962fe89c1baaa9b6c5a1f3",
+      "rows": 3,
+      "eligible": 3
+    },
+    {
+      "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "sha": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "rows": 4,
+      "eligible": 4
+    }
+  ],
+  "counts": {
+    "candidate_occurrences": 165,
+    "distinct_notice_keys": 163,
+    "duplicate_notice_occurrences": 2,
+    "missing_on_selected_record": {
+      "droits_image": 112,
+      "audit_binaire": 163,
+      "dimensions": 100,
+      "titre_fr": 7,
+      "url_image": 7
+    },
+    "only_binary_audit_missing": 44,
+    "all_screening_fields_present": 0,
+    "promoted": 0
+  },
+  "checks": {
+    "structural": "Contrôle des 15 entrées d'inventaire, des clés de notice uniques et du tri; calcul sur fichiers GitHub réels, pas un test unitaire du code V2.",
+    "network_local": "Nouvel essai Python urllib CMA, DNS temporairement indisponible.",
+    "web": "Politique CC0 CMA https://www.clevelandart.org/open-access et documentation https://openaccess-api.clevelandart.org/ consultées; trois endpoints individuels de roses (1943.141, 1955.469, 1965.291) non accessibles; dimensions non inventées. AIC https://api.artic.edu/docs/ confirme la distinction métadonnées / droits de reproduction.",
+    "browser_local": "Non exécuté pendant cette intervention.",
+    "browser_public": "Non effectué.",
+    "deployment": "Aucun.",
+    "ai": "Suspendue."
+  },
+  "queue": [
+    {
+      "notice": "https://clevelandart.org/art/125234",
+      "selected_for_review": {
+        "id": "cma-accession-1947.196",
+        "path": "v2/review/cma-monet-2026-12-24-1510.json",
+        "index": 3,
+        "title_fr": "Marée basse à Pourville, près de Dieppe, 1882",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1916.1044",
+      "selected_for_review": {
+        "id": "cma-accession-1916.1044",
+        "path": "v2/review/cma-monet-2026-12-24-1510.json",
+        "index": 0,
+        "title_fr": "La Maison du jardinier à Antibes",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1921.318",
+      "selected_for_review": {
+        "id": "cma-accession-1921.318",
+        "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+        "index": 1,
+        "title_fr": "Averse soudaine sur le pont Shin-Ōhashi et Atake",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1925.1202",
+      "selected_for_review": {
+        "id": "cma-accession-1925.1202",
+        "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Mademoiselle Loïe Fuller",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1925.1204.1",
+      "selected_for_review": {
+        "id": "cma-accession-1925.1204.1",
+        "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Elles : frontispice",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1926.25",
+      "selected_for_review": {
+        "id": "cma-accession-1926.25",
+        "path": "v2/review/cma-redon-klee-2026-12-25.json",
+        "index": 2,
+        "title_fr": "Orphée",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1930.189",
+      "selected_for_review": {
+        "id": "cma-accession-1930.189",
+        "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+        "index": 0,
+        "title_fr": "Vent du sud, ciel clair (Fuji rouge)",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1935.233",
+      "selected_for_review": {
+        "id": "cma-accession-1935.233",
+        "path": "v2/review/cma-redon-klee-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Vase de fleurs",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1937.696",
+      "selected_for_review": {
+        "id": "cma-accession-1937.696",
+        "path": "v2/review/cma-william-morris-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Le voleur de fraises",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1937.697",
+      "selected_for_review": {
+        "id": "cma-accession-1937.697",
+        "path": "v2/review/cma-william-morris-2026-12-25.json",
+        "index": 2,
+        "title_fr": "Chèvrefeuille",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1940.1002",
+      "selected_for_review": {
+        "id": "cma-accession-1940.1002",
+        "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+        "index": 2,
+        "title_fr": "Pluie au pied de la montagne",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1941.14",
+      "selected_for_review": {
+        "id": "cma-accession-1941.14",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 8,
+        "title_fr": "Roses dans un vase",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1944.80",
+      "selected_for_review": {
+        "id": "cma-accession-1944.80",
+        "path": "v2/review/cma-corot-2026-12-24.json",
+        "index": 1,
+        "title_fr": "L’Étang de Ville-d’Avray",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1946.83",
+      "selected_for_review": {
+        "id": "cma-accession-1946.83",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 4,
+        "title_fr": "Frise de danseuses",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1947.209",
+      "selected_for_review": {
+        "id": "cma-accession-1947.209",
+        "path": "v2/review/cma-notices-2026-12-24.json",
+        "index": 1,
+        "title_fr": "Les grands platanes (Les cantonniers à Saint-Rémy)",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1947.459",
+      "selected_for_review": {
+        "id": "cma-accession-1947.459",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 5,
+        "title_fr": "Mary Cassatt au Louvre : la galerie de peintures",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1950.602",
+      "selected_for_review": {
+        "id": "cma-accession-1950.602",
+        "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+        "index": 2,
+        "title_fr": "La Châtelaine ou le Tocsin",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1951.330",
+      "selected_for_review": {
+        "id": "cma-accession-1951.330",
+        "path": "v2/review/cma-corot-2026-12-24.json",
+        "index": 2,
+        "title_fr": "L’Étang à l’entrée du bois",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1952.10",
+      "selected_for_review": {
+        "id": "cma-accession-1952.10",
+        "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+        "index": 0,
+        "title_fr": "May Milton",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1953.155",
+      "selected_for_review": {
+        "id": "cma-accession-1953.155",
+        "path": "v2/review/cma-monet-2026-12-24-1510.json",
+        "index": 1,
+        "title_fr": "Fleurs de printemps",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1958.39",
+      "selected_for_review": {
+        "id": "cma-accession-1958.39",
+        "path": "v2/review/cma-monet-2026-12-24-1510.json",
+        "index": 2,
+        "title_fr": "Femme à la capeline rouge",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1960.81",
+      "selected_for_review": {
+        "id": "cma-accession-1960.81",
+        "path": "v2/review/cma-landscapes-2026-12-24-batch02.json",
+        "index": 0,
+        "title_fr": "Les Nymphéas (Agapanthes)",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": [
+        {
+          "path": "v2/review/cma-notices-2026-12-24.json",
+          "index": 2,
+          "id": "cma-accession-1960.81",
+          "missing": [
+            "audit_binaire"
+          ]
+        }
+      ]
+    },
+    {
+      "notice": "https://clevelandart.org/art/1963.91",
+      "selected_for_review": {
+        "id": "cma-accession-1963.91",
+        "path": "v2/review/cma-corot-2026-12-24.json",
+        "index": 0,
+        "title_fr": "La Cervara, la campagne romaine",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1969.46",
+      "selected_for_review": {
+        "id": "cma-accession-1969.46",
+        "path": "v2/review/cma-redon-klee-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Carnaval dans la neige",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1988.91",
+      "selected_for_review": {
+        "id": "cma-accession-1988.91",
+        "path": "v2/review/cma-redon-klee-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Tête symbolique",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1990.7",
+      "selected_for_review": {
+        "id": "cma-accession-1990.7",
+        "path": "v2/review/cma-landscapes-2026-12-24-batch02.json",
+        "index": 3,
+        "title_fr": "L’Écluse à Pontoise",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2008.386",
+      "selected_for_review": {
+        "id": "cma-accession-2008.386",
+        "path": "v2/review/cma-corot-2026-12-24.json",
+        "index": 3,
+        "title_fr": "Paysage (Le Grand Arbre)",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2009.157",
+      "selected_for_review": {
+        "id": "cma-accession-2009.157",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 2,
+        "title_fr": "Portrait d’un homme",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2011.73",
+      "selected_for_review": {
+        "id": "cma-accession-2011.73",
+        "path": "v2/review/cma-notices-2026-12-24.json",
+        "index": 0,
+        "title_fr": "Canal en automne (Gisors)",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2020.105",
+      "selected_for_review": {
+        "id": "cma-accession-2020.105",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 1,
+        "title_fr": "Villas à Trouville",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2020.113",
+      "selected_for_review": {
+        "id": "cma-accession-2020.113",
+        "path": "v2/review/cma-landscapes-2026-12-24-batch02.json",
+        "index": 1,
+        "title_fr": "Le marché aux poissons",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2021.134",
+      "selected_for_review": {
+        "id": "cma-accession-2021.134",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 0,
+        "title_fr": "Portrait de Renoir",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1924.329",
+      "selected_for_review": {
+        "id": "cma-accession-1924.329",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 10,
+        "title_fr": "Danseuse au repos",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1937.579",
+      "selected_for_review": {
+        "id": "cma-accession-1937.579",
+        "path": "v2/review/cma-william-morris-2026-12-25.json",
+        "index": 4,
+        "title_fr": "Tulipe",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1937.699",
+      "selected_for_review": {
+        "id": "cma-accession-1937.699",
+        "path": "v2/review/cma-william-morris-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Souci",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1939.269",
+      "selected_for_review": {
+        "id": "cma-accession-1939.269",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 6,
+        "title_fr": "Baigneuses jouant avec un crabe",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1940.997",
+      "selected_for_review": {
+        "id": "cma-accession-1940.997",
+        "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+        "index": 3,
+        "title_fr": "Nakahara dans la province de Sagami",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1951.324",
+      "selected_for_review": {
+        "id": "cma-accession-1951.324",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 7,
+        "title_fr": "Jeune femme ajustant sa boucle d’oreille",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1951.356",
+      "selected_for_review": {
+        "id": "cma-accession-1951.356",
+        "path": "v2/review/cma-landscapes-2026-12-24-batch02.json",
+        "index": 2,
+        "title_fr": "Lisière du bois près de l’Hermitage, Pontoise",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1953.330",
+      "selected_for_review": {
+        "id": "cma-accession-1953.330",
+        "path": "v2/review/cma-william-morris-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Paon et dragon",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1958.25",
+      "selected_for_review": {
+        "id": "cma-accession-1958.25",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 3,
+        "title_fr": "Paul Lafond et Alphonse Cherfils examinant un tableau",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1985.325",
+      "selected_for_review": {
+        "id": "cma-accession-1985.325",
+        "path": "v2/review/cma-estampes-japonaises-2026-12-24-1910.json",
+        "index": 4,
+        "title_fr": "La surface du lac Misaka dans la province de Kai",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/2020.260",
+      "selected_for_review": {
+        "id": "cma-accession-2020.260",
+        "path": "v2/review/cma-impressionnisme-2026-12-24-1810.json",
+        "index": 9,
+        "title_fr": "Étude d’un homme les mains dans les poches",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "selected_for_review": {
+        "id": "pm-PPD3577",
+        "path": "v2/review/corse-cinema-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Ajaccio",
+        "missing": [
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1943.139",
+      "selected_for_review": {
+        "id": "cma-accession-1943.139",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 6,
+        "title_fr": "Rose de Provence ou rose de France",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1943.141",
+      "selected_for_review": {
+        "id": "cma-accession-1943.141",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Rose mousseuse",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1955.469",
+      "selected_for_review": {
+        "id": "cma-accession-1955.469",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Les Roses : Rosa alpina pendulina",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1955.471",
+      "selected_for_review": {
+        "id": "cma-accession-1955.471",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Les Roses : Rosa gallica",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1965.291",
+      "selected_for_review": {
+        "id": "cma-accession-1965.291",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 2,
+        "title_fr": "Les Roses : Rosa damascena subalba",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1965.292",
+      "selected_for_review": {
+        "id": "cma-accession-1965.292",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 4,
+        "title_fr": "Les Roses : Rosa hudsoniana salicifolia",
+        "missing": [
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/100626",
+      "selected_for_review": {
+        "id": "aic-100626",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 11,
+        "title_fr": "Chasse à la baleine au large des îles Gotō, de la série « Mille images de l’océan »",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/100627",
+      "selected_for_review": {
+        "id": "aic-100627",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 12,
+        "title_fr": "Bateaux de pêche à Chōshi, dans la province de Shimōsa, de la série « Mille images de l’océan »",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/21720",
+      "selected_for_review": {
+        "id": "aic-21720",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 1,
+        "title_fr": "Grues sur un pin enneigé",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/24645",
+      "selected_for_review": {
+        "id": "aic-24645",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 0,
+        "title_fr": "La Grande Vague au large de Kanagawa, de la série « Trente-six vues du mont Fuji »",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/25110",
+      "selected_for_review": {
+        "id": "aic-25110",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 8,
+        "title_fr": "Chrysanthème et taon, de la série sans titre des Grandes Fleurs",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/47398",
+      "selected_for_review": {
+        "id": "aic-47398",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 6,
+        "title_fr": "Kohada Koheiji, de la série « Cent histoires de fantômes »",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/87008",
+      "selected_for_review": {
+        "id": "aic-87008",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 2,
+        "title_fr": "Averse sous le sommet, de la série « Trente-six vues du mont Fuji »",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": true
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://parismuseescollections.paris.fr/en/node/823331",
+      "selected_for_review": {
+        "id": "parismusees-823331",
+        "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+        "index": 2,
+        "title_fr": "Tour génoise de Porto à Orta (Corse)",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/croquis-pour-les-calanques-de-piana",
+      "selected_for_review": {
+        "id": "parismusees-816485",
+        "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Croquis pour les calanques de Piana",
+        "missing": [
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://clevelandart.org/art/1955.473",
+      "selected_for_review": {
+        "id": "cma-accession-1955.473",
+        "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+        "index": 5,
+        "title_fr": "Les Roses : Rosa indica",
+        "missing": [
+          "titre_fr",
+          "dimensions",
+          "audit_binaire"
+        ],
+        "preview_observed": true,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/100476",
+      "selected_for_review": {
+        "id": "aic-100476",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 43,
+        "title_fr": "Plage à Cabasson (Baigne-Cul)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/102142",
+      "selected_for_review": {
+        "id": "aic-102142",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 26,
+        "title_fr": "Tulipe et rose",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/103911",
+      "selected_for_review": {
+        "id": "aic-103911",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 33,
+        "title_fr": "Oiseau",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/105102",
+      "selected_for_review": {
+        "id": "aic-105102",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 29,
+        "title_fr": "Chêne",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/105764",
+      "selected_for_review": {
+        "id": "aic-105764",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 41,
+        "title_fr": "Les deux Marie découvrent le tombeau vide, dans une initiale historiée M",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/106549",
+      "selected_for_review": {
+        "id": "aic-106549",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 55,
+        "title_fr": "Carte céleste du ciel austral",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/106550",
+      "selected_for_review": {
+        "id": "aic-106550",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 56,
+        "title_fr": "Carte céleste du ciel boréal et les douze signes du zodiaque",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/110647",
+      "selected_for_review": {
+        "id": "aic-110647",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 82,
+        "title_fr": "La troupe de Mademoiselle Églantine",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/111986",
+      "selected_for_review": {
+        "id": "aic-111986",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 70,
+        "title_fr": "Zodiaque (La Plume)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/114835",
+      "selected_for_review": {
+        "id": "aic-114835",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 40,
+        "title_fr": "L'Adoration des mages",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/124050",
+      "selected_for_review": {
+        "id": "aic-124050",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 97,
+        "title_fr": "Versailles, Grand Trianon",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/126485",
+      "selected_for_review": {
+        "id": "aic-126485",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 44,
+        "title_fr": "Ciel nuageux, mer Méditerranée",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/13591",
+      "selected_for_review": {
+        "id": "aic-13591",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 79,
+        "title_fr": "La Vache enragée",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/13598",
+      "selected_for_review": {
+        "id": "aic-13598",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 72,
+        "title_fr": "Aristide Bruant",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/13602",
+      "selected_for_review": {
+        "id": "aic-13602",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 75,
+        "title_fr": "L'Artisan moderne",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/13606",
+      "selected_for_review": {
+        "id": "aic-13606",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 73,
+        "title_fr": "La Revue blanche",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/145349",
+      "selected_for_review": {
+        "id": "aic-145349",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 35,
+        "title_fr": "Florence",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/14620",
+      "selected_for_review": {
+        "id": "aic-14620",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 37,
+        "title_fr": "Promenade sur la falaise à Pourville",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/146701",
+      "selected_for_review": {
+        "id": "aic-146701",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 45,
+        "title_fr": "Ruisseau de montagne",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/14859",
+      "selected_for_review": {
+        "id": "aic-14859",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 49,
+        "title_fr": "La Carte",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/150828",
+      "selected_for_review": {
+        "id": "aic-150828",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 24,
+        "title_fr": "Roses dans un vase",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/15132",
+      "selected_for_review": {
+        "id": "aic-15132",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 47,
+        "title_fr": "Ouvrage de broderie (carte)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/152509",
+      "selected_for_review": {
+        "id": "aic-152509",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 58,
+        "title_fr": "Carte du monde",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/152512",
+      "selected_for_review": {
+        "id": "aic-152512",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 67,
+        "title_fr": "Carte en projection de Mercator",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/15817",
+      "selected_for_review": {
+        "id": "aic-15817",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 20,
+        "title_fr": "Ichikawa Danjūrō VI",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/16241",
+      "selected_for_review": {
+        "id": "aic-16241",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 42,
+        "title_fr": "Diptyque de la Vierge à l'Enfant en majesté et de la Crucifixion",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/16398",
+      "selected_for_review": {
+        "id": "aic-16398",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 52,
+        "title_fr": "La Leçon de musique",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/16568",
+      "selected_for_review": {
+        "id": "aic-16568",
+        "path": "v2/review/aic-evidence-2026-12-24-0410.json",
+        "index": 2,
+        "title_fr": "Les Nymphéas",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/16907",
+      "selected_for_review": {
+        "id": "aic-16907",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 78,
+        "title_fr": "La Samaritaine",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/183283",
+      "selected_for_review": {
+        "id": "aic-183283",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 89,
+        "title_fr": "Projet visuel d’affiche pour la cantate « Le Naufrage » de Wagenaar",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/185220",
+      "selected_for_review": {
+        "id": "aic-185220",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 51,
+        "title_fr": "Le Champ de Mars de la Rome antique, œuvre de G. B. Piranèse, membre de la Société royale des antiquaires de Londres",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/18967",
+      "selected_for_review": {
+        "id": "aic-18967",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 95,
+        "title_fr": "Versailles, coin de parc",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196332",
+      "selected_for_review": {
+        "id": "aic-196332",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 59,
+        "title_fr": "Plan de Chicago (Illinois) : diagramme des circuits ferroviaires",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196335",
+      "selected_for_review": {
+        "id": "aic-196335",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 63,
+        "title_fr": "Plan de Chicago (1909), planche 74 : diagramme du centre-ville indiquant l’emplacement général des gares de marchandises et des voies ferrées existantes, le réseau de tunnels actuel, le circuit projeté et les raccordements de ces services vers les gares de triage centrales",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196336",
+      "selected_for_review": {
+        "id": "aic-196336",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 57,
+        "title_fr": "Plan de Chicago (1909), planche 75 : diagramme de la ville présentant le système complet des circuits intérieurs",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196346",
+      "selected_for_review": {
+        "id": "aic-196346",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 62,
+        "title_fr": "Plan de Chicago (1909), planche 80 : diagramme du centre-ville présentant l’agencement projeté des gares de voyageurs, le réseau complet de transport, notamment le transport rapide, le métro et les voies surélevées, ainsi que la ligne de métro circulaire",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196347",
+      "selected_for_review": {
+        "id": "aic-196347",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 48,
+        "title_fr": "Plan de Chicago (Illinois) : diagramme de la croissance urbaine",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/196348",
+      "selected_for_review": {
+        "id": "aic-196348",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 66,
+        "title_fr": "Plan de Chicago, planche 91 : artères diagonales projetées",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2158",
+      "selected_for_review": {
+        "id": "aic-2158",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 46,
+        "title_fr": "Noah Smith",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/223184",
+      "selected_for_review": {
+        "id": "aic-223184",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 96,
+        "title_fr": "Cabaret de l'Homme Armé, rue des Blancs-Manteaux",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/23430",
+      "selected_for_review": {
+        "id": "aic-23430",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 53,
+        "title_fr": "Ouvrage de broderie cartographique",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/23436",
+      "selected_for_review": {
+        "id": "aic-23436",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 54,
+        "title_fr": "Panneau (carte)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/23650",
+      "selected_for_review": {
+        "id": "aic-23650",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 14,
+        "title_fr": "La station de Fujieda sur le Tōkaidō",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/240421",
+      "selected_for_review": {
+        "id": "aic-240421",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 36,
+        "title_fr": "Cray",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/25183",
+      "selected_for_review": {
+        "id": "aic-25183",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 18,
+        "title_fr": "Les chutes d’Ono sur la route du Kisokaidō, de la série « Voyage au fil des cascades des provinces »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/27992",
+      "selected_for_review": {
+        "id": "aic-27992",
+        "path": "v2/review/aic-evidence-2026-12-24-0410.json",
+        "index": 1,
+        "title_fr": "Un dimanche après-midi à l'île de la Grande Jatte",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/28560",
+      "selected_for_review": {
+        "id": "aic-28560",
+        "path": "v2/review/aic-evidence-2026-12-24-0410.json",
+        "index": 0,
+        "title_fr": "La Chambre à Arles",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2885",
+      "selected_for_review": {
+        "id": "aic-2885",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 15,
+        "title_fr": "Nihonbashi, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2887",
+      "selected_for_review": {
+        "id": "aic-2887",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 7,
+        "title_fr": "Shinagawa, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2906",
+      "selected_for_review": {
+        "id": "aic-2906",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 4,
+        "title_fr": "Odawara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2914",
+      "selected_for_review": {
+        "id": "aic-2914",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 3,
+        "title_fr": "Hara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/2927",
+      "selected_for_review": {
+        "id": "aic-2927",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 9,
+        "title_fr": "Fuchū, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/29979",
+      "selected_for_review": {
+        "id": "aic-29979",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 88,
+        "title_fr": "Affiche pour Die Brücke",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/3028",
+      "selected_for_review": {
+        "id": "aic-3028",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 19,
+        "title_fr": "Kameyama, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/3035",
+      "selected_for_review": {
+        "id": "aic-3035",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 5,
+        "title_fr": "Sakanoshita, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/3046",
+      "selected_for_review": {
+        "id": "aic-3046",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 21,
+        "title_fr": "Ishibe (Ishibei dans la notice), de la série « Les Cinquante-trois Stations du Tōkaidō »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/31867",
+      "selected_for_review": {
+        "id": "aic-31867",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 65,
+        "title_fr": "Carte du monde : alizés",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/31869",
+      "selected_for_review": {
+        "id": "aic-31869",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 69,
+        "title_fr": "Carte de Rome",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/31870",
+      "selected_for_review": {
+        "id": "aic-31870",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 64,
+        "title_fr": "Carte de la Libye, du Moyen-Orient et de l'Afrique du Nord",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/31874",
+      "selected_for_review": {
+        "id": "aic-31874",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 60,
+        "title_fr": "Cartes : projections",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/31876",
+      "selected_for_review": {
+        "id": "aic-31876",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 68,
+        "title_fr": "Oronce Fine (Orontius Finaeus)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/3652",
+      "selected_for_review": {
+        "id": "aic-3652",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 10,
+        "title_fr": "Le pont Togetsu à Arashiyama, dans la province de Yamashiro, de la série « Vues insolites de ponts célèbres dans diverses provinces »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/38927",
+      "selected_for_review": {
+        "id": "aic-38927",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 23,
+        "title_fr": "Spécimen botanique",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/39143",
+      "selected_for_review": {
+        "id": "aic-39143",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 32,
+        "title_fr": "Souci",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/39146",
+      "selected_for_review": {
+        "id": "aic-39146",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 25,
+        "title_fr": "Windrush",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/39149",
+      "selected_for_review": {
+        "id": "aic-39149",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 30,
+        "title_fr": "Tulipe",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/39157",
+      "selected_for_review": {
+        "id": "aic-39157",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 27,
+        "title_fr": "Nielle des blés",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/39492",
+      "selected_for_review": {
+        "id": "aic-39492",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 61,
+        "title_fr": "Nature morte",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/45334",
+      "selected_for_review": {
+        "id": "aic-45334",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 92,
+        "title_fr": "May Belfort",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/45884",
+      "selected_for_review": {
+        "id": "aic-45884",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 31,
+        "title_fr": "Tapis « Lys »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/52412",
+      "selected_for_review": {
+        "id": "aic-52412",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 28,
+        "title_fr": "Acanthe",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/55394",
+      "selected_for_review": {
+        "id": "aic-55394",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 93,
+        "title_fr": "Joueur d'orgue",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/55402",
+      "selected_for_review": {
+        "id": "aic-55402",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 99,
+        "title_fr": "Porteuse de pain, de la série « Petits Métiers »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/57271",
+      "selected_for_review": {
+        "id": "aic-57271",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 17,
+        "title_fr": "Un paysan traverse un pont, de la série « Miroir fidèle de poèmes chinois et japonais »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/60482",
+      "selected_for_review": {
+        "id": "aic-60482",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 98,
+        "title_fr": "Olivier, Nice",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/60649",
+      "selected_for_review": {
+        "id": "aic-60649",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 87,
+        "title_fr": "Au pied de l'échafaud",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/63598",
+      "selected_for_review": {
+        "id": "aic-63598",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 91,
+        "title_fr": "Affiche pour Elles",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/63620",
+      "selected_for_review": {
+        "id": "aic-63620",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 76,
+        "title_fr": "Ambassadeurs : Aristide Bruant",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/63622",
+      "selected_for_review": {
+        "id": "aic-63622",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 84,
+        "title_fr": "May Milton",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/67166",
+      "selected_for_review": {
+        "id": "aic-67166",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 81,
+        "title_fr": "Divan japonais",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/67172",
+      "selected_for_review": {
+        "id": "aic-67172",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 85,
+        "title_fr": "Aristide Bruant dans son cabaret",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/67181",
+      "selected_for_review": {
+        "id": "aic-67181",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 80,
+        "title_fr": "Jane Avril",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/67194",
+      "selected_for_review": {
+        "id": "aic-67194",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 83,
+        "title_fr": "Eldorado : Aristide Bruant",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/67370",
+      "selected_for_review": {
+        "id": "aic-67370",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 90,
+        "title_fr": "Le deuxième volume de Bruant",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/70742",
+      "selected_for_review": {
+        "id": "aic-70742",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 94,
+        "title_fr": "Marchand d'abat-jours",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/74713",
+      "selected_for_review": {
+        "id": "aic-74713",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 34,
+        "title_fr": "Wey",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/77145",
+      "selected_for_review": {
+        "id": "aic-77145",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 86,
+        "title_fr": "Croix-Rouge : « Our Day », 1917",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/77855",
+      "selected_for_review": {
+        "id": "aic-77855",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 50,
+        "title_fr": "Carte de l'Amérique du Nord (mouchoir)",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/7945",
+      "selected_for_review": {
+        "id": "aic-7945",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 77,
+        "title_fr": "Le Hun ou le foyer ?",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/81212",
+      "selected_for_review": {
+        "id": "aic-81212",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 13,
+        "title_fr": "Autoportrait en pêcheur",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/81248",
+      "selected_for_review": {
+        "id": "aic-81248",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 16,
+        "title_fr": "Le mont Fuji et les cerisiers en fleurs",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/82287",
+      "selected_for_review": {
+        "id": "aic-82287",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 71,
+        "title_fr": "Moulin Rouge, La Goulue",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/88629",
+      "selected_for_review": {
+        "id": "aic-88629",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 74,
+        "title_fr": "Reine de joie",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/89524",
+      "selected_for_review": {
+        "id": "aic-89524",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 22,
+        "title_fr": "Ariwara no Narihira, de la série « Cent poèmes expliqués par la nourrice »",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/90048",
+      "selected_for_review": {
+        "id": "aic-90048",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 39,
+        "title_fr": "Vue lointaine des chutes du Niagara",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://artic.edu/artworks/91",
+      "selected_for_review": {
+        "id": "aic-91",
+        "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+        "index": 38,
+        "title_fr": "Saint Guillaume de Maleval",
+        "missing": [
+          "dimensions",
+          "droits_image",
+          "audit_binaire"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://loc.gov/item/2003689462",
+      "selected_for_review": {
+        "id": "loc-2003689462",
+        "path": "v2/review/corse-cinema-2026-12-25.json",
+        "index": 1,
+        "title_fr": "La grande merveille d’Edison — le Vitascope",
+        "missing": [
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": [
+        {
+          "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+          "index": 2,
+          "id": "loc:2003689462",
+          "missing": [
+            "titre_fr",
+            "droits_image",
+            "audit_binaire",
+            "url_image"
+          ]
+        }
+      ]
+    },
+    {
+      "notice": "https://loc.gov/item/2007676114",
+      "selected_for_review": {
+        "id": "loc-2007676114",
+        "path": "v2/review/corse-cinema-2026-12-25.json",
+        "index": 2,
+        "title_fr": "Samedi soir",
+        "missing": [
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "selected_for_review": {
+        "id": "parismusees-816995",
+        "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Corte, matinée",
+        "missing": [
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/les-calanques-de-piana",
+      "selected_for_review": {
+        "id": "parismusees-816488",
+        "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Les calanques de Piana",
+        "missing": [
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://loc.gov/item/2004671446",
+      "selected_for_review": {
+        "id": "loc:2004671446",
+        "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+        "index": 1,
+        "title_fr": "Le stratagème amoureux",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://loc.gov/item/2007676113",
+      "selected_for_review": {
+        "id": "loc:2007676113",
+        "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+        "index": 0,
+        "title_fr": "Ivanhoé",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    },
+    {
+      "notice": "https://loc.gov/item/2007676115",
+      "selected_for_review": {
+        "id": "loc:2007676115",
+        "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+        "index": 3,
+        "title_fr": "Le spectacle de cinéma Pastime",
+        "missing": [
+          "titre_fr",
+          "droits_image",
+          "audit_binaire",
+          "url_image"
+        ],
+        "preview_observed": false,
+        "archived_preview": false
+      },
+      "other_occurrences": []
+    }
+  ]
+}
