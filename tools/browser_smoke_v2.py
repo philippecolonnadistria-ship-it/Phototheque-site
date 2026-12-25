@@ -14,6 +14,16 @@ HTTP-local mode: ERR_BLOCKED_BY_ADMINISTRATOR at 127.0.0.1 before assertions.
 AIC API local DNS failed again; https://api.artic.edu/docs/ accessible by
 web search. No real catalogue validation, no public browser test, no
 deployment, no new unit-test claim. IA suspended.
+
+2026-12-25: updated obsolete cinema format expectation. Explicit height/width
+fixture must convert to width/height; ambiguous source order remains visible
+as provenance only. Six assertions on the exact formatOptions implementation
+in V8 passed; three static checks on this test update passed. Minimal local
+Chromium 144.0.7559.96 set_content/title check succeeded, but this updated
+V2 smoke test has NOT been executed. CMA DNS lookup and direct web API
+request failed again; institutional CC0 policy and API docs accessible:
+https://www.clevelandart.org/open-access-api. No candidate promoted,
+no deployment, no public browser test. IA suspended.
 """
 import functools
 import json
@@ -34,8 +44,9 @@ def run():
                  image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50,
                  image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'),
                  category='Peinture') for i in range(100)]
-    rows[0].update(category='Affiches de cinéma', original_dimensions='120 × 160 cm (ordre de la notice)',
+    rows[0].update(category='Affiches de cinéma', original_dimensions='160 × 120 cm (hauteur × largeur)',
                    geography='Corse', geography_verified=True, geography_evidence='Fixture locale uniquement')
+    rows[2].update(category='Affiches de cinéma', original_dimensions='120 × 160 cm (ordre de la notice)')
     rows.append(dict(rows[1], id='unverified', title_fr='Interdite', rights_verified=False,
                      source_url='https://fixture.invalid/notice/100', image_url='https://fixture.invalid/unverified.svg',
                      image_audit=dict(bytes=100, sha256=f'{100:064x}', checked_at='2026-12-23T09:00:00Z')))
@@ -119,7 +130,13 @@ def run():
                 article = page.locator('article')
                 article.scroll_into_view_if_needed()
                 expect(article.locator('button')).to_be_enabled()
-                expect(article.locator('select').nth(0)).to_contain_text('120 × 160 cm (ordre source)')
+                expect(article.locator('select').nth(0)).to_contain_text('Format original : 120 × 160 cm (largeur × hauteur)')
+                page.locator('#q').fill('epreuve 002')
+                expect(article.locator('select').nth(0)).not_to_contain_text('Format original :')
+                expect(article).to_contain_text('120 × 160 cm (ordre de la notice)')
+                page.locator('#q').fill('epreuve 000')
+                article.scroll_into_view_if_needed()
+                expect(article.locator('button')).to_be_enabled()
                 article.locator('select').nth(0).select_option('70 × 50 cm')
                 article.locator('select').nth(1).select_option('Toile')
                 article.locator('select').nth(2).select_option('Protection mate')
