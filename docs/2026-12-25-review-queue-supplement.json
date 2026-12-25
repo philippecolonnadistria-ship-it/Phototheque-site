@@ -1,0 +1,440 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-25",
+  "status": "internal-review-only",
+  "method": "Complément de la file du 24 décembre sur six lots du 25 décembre. Déduplication indicative par notice URL au sein de ces six lots uniquement, sans fusion de preuves ni nouvelle validation. Vérifier les conflits d’identité et les doublons avec les autres lots avant promotion. Les drapeaux historiques sont repris sans nouvelle approbation. Chaque image reste à télécharger, décoder, comparer visuellement et contrôler individuellement.",
+  "inputs": [
+    {
+      "path": "v2/review/cma-redon-klee-2026-12-25.json",
+      "blob": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "rows": 4
+    },
+    {
+      "path": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "rows": 7
+    },
+    {
+      "path": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "blob": "717244eb5549797bfe565e581f0073b13917c795",
+      "rows": 4
+    },
+    {
+      "path": "v2/review/cma-william-morris-2026-12-25.json",
+      "blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "rows": 5
+    },
+    {
+      "path": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "blob": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "rows": 4
+    },
+    {
+      "path": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "blob": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "rows": 4
+    }
+  ],
+  "counts": {
+    "candidate_occurrences": 28,
+    "notice_groups": 28,
+    "documentary_queue": 13,
+    "documentary_hold": 15,
+    "promoted": 0
+  },
+  "queue": [
+    {
+      "id": "cma-accession-1925.1202",
+      "title_fr": "Mademoiselle Loïe Fuller",
+      "source_url": "https://www.clevelandart.org/art/1925.1202",
+      "source_file": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "source_blob": "717244eb5549797bfe565e581f0073b13917c795",
+      "record_index": 1,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D12C34C9A39719F9DA29E5222DA0B3826869898E62479DB9EE4CE735F5EEADBE6%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1925.1202_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1925.1204.1",
+      "title_fr": "Elles : frontispice",
+      "source_url": "https://www.clevelandart.org/art/1925.1204.1",
+      "source_file": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "source_blob": "717244eb5549797bfe565e581f0073b13917c795",
+      "record_index": 3,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D3C3469F28DAB10302663E2226AAEEBC3781494239DAD5274C34DE3991FBEACEC%26s%3D24247294%26se%3D116628280%26v%3D0%26f%3D1925.1204.1_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1926.25",
+      "title_fr": "Orphée",
+      "source_url": "https://www.clevelandart.org/art/1926.25",
+      "source_file": "v2/review/cma-redon-klee-2026-12-25.json",
+      "source_blob": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "record_index": 2,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1935.233",
+      "title_fr": "Vase de fleurs",
+      "source_url": "https://www.clevelandart.org/art/1935.233",
+      "source_file": "v2/review/cma-redon-klee-2026-12-25.json",
+      "source_blob": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "record_index": 1,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1935.233/1935.233_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1937.696",
+      "title_fr": "Le voleur de fraises",
+      "source_url": "https://www.clevelandart.org/art/1937.696",
+      "source_file": "v2/review/cma-william-morris-2026-12-25.json",
+      "source_blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "record_index": 1,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1937.696/1937.696_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1937.697",
+      "title_fr": "Chèvrefeuille",
+      "source_url": "https://www.clevelandart.org/art/1937.697",
+      "source_file": "v2/review/cma-william-morris-2026-12-25.json",
+      "source_blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "record_index": 2,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1937.697/1937.697_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1950.602",
+      "title_fr": "La Châtelaine ou le Tocsin",
+      "source_url": "https://www.clevelandart.org/art/1950.602",
+      "source_file": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "source_blob": "717244eb5549797bfe565e581f0073b13917c795",
+      "record_index": 2,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D4339E0F901B319EAF4DC81909D53B18B7226E7D4B0A9BC9674708A3E5DA58ED2%26s%3D24247294%26se%3D116628280%26v%3D0%26f%3D1950.602_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1952.10",
+      "title_fr": "May Milton",
+      "source_url": "https://www.clevelandart.org/art/1952.10",
+      "source_file": "v2/review/cma-toulouse-lautrec-2026-12-25.json",
+      "source_blob": "717244eb5549797bfe565e581f0073b13917c795",
+      "record_index": 0,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D154D87BC73FBAA925FA443F6B13891B936198F10D5AD04996610336082C9F931%26s%3D24247294%26se%3D116628280%26v%3D0%26f%3D1952.10_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1969.46",
+      "title_fr": "Carnaval dans la neige",
+      "source_url": "https://www.clevelandart.org/art/1969.46",
+      "source_file": "v2/review/cma-redon-klee-2026-12-25.json",
+      "source_blob": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "record_index": 3,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.46/1969.46_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1988.91",
+      "title_fr": "Tête symbolique",
+      "source_url": "https://www.clevelandart.org/art/1988.91",
+      "source_file": "v2/review/cma-redon-klee-2026-12-25.json",
+      "source_blob": "6ce931ae5c13ea42d20f3bee47cfc727dc20db0f",
+      "record_index": 0,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.91/1988.91_web.jpg",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1937.579",
+      "title_fr": "Tulipe",
+      "source_url": "https://www.clevelandart.org/art/1937.579",
+      "source_file": "v2/review/cma-william-morris-2026-12-25.json",
+      "source_blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "record_index": 4,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1937.579/1937.579_web.jpg",
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1937.699",
+      "title_fr": "Souci",
+      "source_url": "https://www.clevelandart.org/art/1937.699",
+      "source_file": "v2/review/cma-william-morris-2026-12-25.json",
+      "source_blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "record_index": 3,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1937.699/1937.699_web.jpg",
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": []
+    },
+    {
+      "id": "cma-accession-1953.330",
+      "title_fr": "Paon et dragon",
+      "source_url": "https://www.clevelandart.org/art/1953.330",
+      "source_file": "v2/review/cma-william-morris-2026-12-25.json",
+      "source_blob": "e88ac47e61bb55e1529d1b7468d153bd8e7b68d4",
+      "record_index": 0,
+      "image_url": "https://openaccess-cdn.clevelandart.org/1953.330/1953.330_web.jpg",
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": []
+    }
+  ],
+  "hold": [
+    {
+      "id": "cma-accession-1943.141",
+      "title_fr": "Rose mousseuse",
+      "source_url": "https://www.clevelandart.org/art/1943.141",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 0,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB4B88A6F443A9685C598C310638B2336FD20BA0307FA33D2D3%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1943.141_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1955.469",
+      "title_fr": "Les Roses : Rosa alpina pendulina",
+      "source_url": "https://www.clevelandart.org/art/1955.469",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 1,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB446A55F20650367DBAE9A6863B307AA189C803074E619BBA8%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1955.469_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1965.291",
+      "title_fr": "Les Roses : Rosa damascena subalba",
+      "source_url": "https://www.clevelandart.org/art/1965.291",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 2,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB4E60736B72E8C0C38D2FF15D13716C93876F6FFF8FCAE2061%26s%3D24247294%26se%3D116628280%26v%3D4%26f%3D1965.291_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1955.471",
+      "title_fr": "Les Roses : Rosa gallica",
+      "source_url": "https://www.clevelandart.org/art/1955.471",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 3,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB4CBB82385B5BE1AC5D1D3E8DB562C640355208EEEAF969095%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1955.471_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1965.292",
+      "title_fr": "Les Roses : Rosa hudsoniana salicifolia",
+      "source_url": "https://www.clevelandart.org/art/1965.292",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 4,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB42B7C73219EC4B62A66BB38E3F9E2F2638DF6DDD5BCD4F10C%26s%3D24247294%26se%3D116628280%26v%3D4%26f%3D1965.292_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1955.473",
+      "title_fr": "Les Roses : Rosa indica",
+      "source_url": "https://www.clevelandart.org/art/1955.473",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 5,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB4ED1E4E43D081FCE25172AF63E83F10DB37A9638DC638AF16%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1955.473_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "titre français",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "cma-accession-1943.139",
+      "title_fr": "Rose de Provence ou rose de France",
+      "source_url": "https://www.clevelandart.org/art/1943.139",
+      "source_file": "v2/review/cma-redoute-botanique-2026-12-25.json",
+      "source_blob": "0ad37c3d299c79f935e729dd8176fa543fec3163",
+      "record_index": 6,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DAD8F36EB09A4EDB4E13548A21F58800EB8E113C6F9D72FCEA66EA52298418A0F%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1943.139_o5.jpg&w=640",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "loc:2007676113",
+      "title_fr": "Ivanhoé",
+      "source_url": "https://www.loc.gov/pictures/item/2007676113/",
+      "source_file": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "source_blob": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "record_index": 0,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "titre français",
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "loc:2004671446",
+      "title_fr": "Le stratagème amoureux",
+      "source_url": "https://www.loc.gov/pictures/item/2004671446/",
+      "source_file": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "source_blob": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "record_index": 1,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "titre français",
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "loc:2003689462",
+      "title_fr": "La plus grande merveille d’Edison : le Vitascope",
+      "source_url": "https://www.loc.gov/pictures/item/2003689462/",
+      "source_file": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "source_blob": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "record_index": 2,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "titre français",
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "loc:2007676115",
+      "title_fr": "Le spectacle de cinéma Pastime",
+      "source_url": "https://www.loc.gov/pictures/item/2007676115/",
+      "source_file": "v2/review/loc-cinema-dimensions-2026-12-25.json",
+      "source_blob": "0df69b5bbdaf9d2eee8b8b0bc4e83ec1aa1a73ec",
+      "record_index": 3,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "titre français",
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "parismusees-816995",
+      "title_fr": "Corte, matinée",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "source_file": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "source_blob": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "record_index": 0,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "parismusees-816488",
+      "title_fr": "Les calanques de Piana",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/les-calanques-de-piana",
+      "source_file": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "source_blob": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "record_index": 1,
+      "image_url": null,
+      "preview_observed": false,
+      "image_verified": false,
+      "documentary_gaps": [
+        "droits",
+        "URL image"
+      ]
+    },
+    {
+      "id": "parismusees-823331",
+      "title_fr": "Tour génoise de Porto à Orta (Corse)",
+      "source_url": "https://www.parismuseescollections.paris.fr/en/node/823331",
+      "source_file": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "source_blob": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "record_index": 2,
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_010.jpg?itok=TBbjxr1b",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "droits"
+      ]
+    },
+    {
+      "id": "parismusees-816485",
+      "title_fr": "Croquis pour les calanques de Piana",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/croquis-pour-les-calanques-de-piana",
+      "source_file": "v2/review/paris-musees-nozal-iiif-evidence-2026-12-25.json",
+      "source_blob": "63cf53d278c97ea996a85de606753ca095be0b78",
+      "record_index": 3,
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05665_011.jpg?itok=PFTOd75A",
+      "preview_observed": true,
+      "image_verified": false,
+      "documentary_gaps": [
+        "droits"
+      ]
+    }
+  ],
+  "checks": {
+    "structural": "Concordance des six blobs source à la lecture, répartition des notices en deux files.",
+    "network_local": "curl AIC et CMA : code 6 DNS.",
+    "sources": [
+      "https://www.clevelandart.org/open-access",
+      "https://api.artic.edu/docs/",
+      "https://github.com/ClevelandMuseumArt/openaccess"
+    ],
+    "dataset_note": "Exports CMA en Git LFS, non récupérés. CC0 général non assimilé à preuve individuelle.",
+    "unit_tests": "Aucun nouveau test unitaire du site.",
+    "browser_local": "Non exécuté.",
+    "browser_public": "Non exécuté.",
+    "deployment": "Aucun ; ancien Render et main inchangés par cette intervention. IA suspendue."
+  }
+}
