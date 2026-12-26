@@ -90,6 +90,33 @@
       },
       "master_check": "URL exacte du manifeste ; ouverture directe refusée par le service de consultation, pas de décodage.",
       "editorial_status": "Candidat avec notice, droits et sujet vérifiés ; audit binaire et qualité impression à confirmer."
+    },
+    {
+      "id": "parismusees-g47008",
+      "institution": "Paris Musées — Musée Carnavalet",
+      "accession": "G.47008",
+      "title_fr": "Voyage de l'Impératrice en Corse - Bastia - L'Impératrice pose la première pierre de l'hôpital civil Sainte-Eugénie",
+      "title_original": "Voyage de l'Impératrice en Corse - Bastia - L'Impératrice pose la première pierre de l'hôpital civil Sainte-Eugénie",
+      "title_fr_reviewed": true,
+      "artist": "Charles Maurand (graveur) ; Gustave Janet (dessinateur) ; Alfred-Henri Darjou (auteur du modèle)",
+      "date": "1869",
+      "category": "Corse",
+      "geography": "Corse — Bastia",
+      "geography_verified": true,
+      "geography_evidence": "Titre institutionnel explicitement localisé à Bastia, cérémonie de pose de la première pierre.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/voyage-de-l-imperatrice-en-corse-bastia-l-imperatrice-pose-la-premiere",
+      "creation_place": null,
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/voyage-de-l-imperatrice-en-corse-bastia-l-imperatrice-pose-la-premiere",
+      "original_dimensions": "27,4 × 19 cm (largeur × hauteur, œuvre seule)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/voyage-de-l-imperatrice-en-corse-bastia-l-imperatrice-pose-la-premiere",
+      "rights_license": "CC0 signalé sur la notice indexée",
+      "rights_url": "https://www.parismuseescollections.paris.fr/fr/les-images-sous-droits",
+      "rights_verified": false,
+      "image_url": null,
+      "image_verified": false,
+      "editorial_status": "Notice institutionnelle indexée avec crédit CC0 et dimensions ; ouverture directe de la notice et de sa variante anglaise refusée. Attendre accès au manifeste et à la vignette pour confirmer le lien image/droits.",
+      "checked_at": "2026-12-26"
     }
   ],
   "checks": {
@@ -103,5 +130,31 @@
     "public_browser": "non exécuté",
     "local_network": "DNS indisponible sur les API institutionnelles ; consultation web des deux notices, vignettes et manifestes réussie",
     "deployment": "aucun"
+  },
+  "research_followup_2026_12_26": {
+    "new_candidates": 1,
+    "duplicate_prevention": "PPD3576 et PPD3577 déjà présents : notices, aperçus et manifestes de nouveau consultés, aucune duplication.",
+    "excluded": [
+      {
+        "url": "https://www.clevelandart.org/art/1992.107",
+        "reason": "Paysage corse déclaré sous copyright par le CMA."
+      },
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/825677",
+        "reason": "Ajaccio est le lieu de naissance de Napoléon, pas le sujet géographique de la scène."
+      },
+      {
+        "url": "https://www.loc.gov/pictures/item/2004666085/",
+        "reason": "Affiche Rain (1932) : 53 × 67 cm selon la notice mais droits non évalués ; ne pas promouvoir."
+      }
+    ],
+    "tests": {
+      "structural": "Identifiants et inventaires distincts ; aucune des trois fiches déclarée image_verified.",
+      "unit": "Non exécutés",
+      "local_browser": "Chromium page minimale data: expiration code 124 ; V2 non testée",
+      "public_browser": "Non effectué",
+      "network": "DNS local CMA échec ; endpoint groupé non accessible via web ; téléchargement binaire local de l'aperçu Ajaccio échoué."
+    },
+    "publication": "Aucune ; aucune modification main ou Render, aucune dépense, IA suspendue."
   }
 }
