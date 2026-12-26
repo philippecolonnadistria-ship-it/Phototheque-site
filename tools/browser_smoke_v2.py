@@ -24,6 +24,18 @@ V2 smoke test has NOT been executed. CMA DNS lookup and direct web API
 request failed again; institutional CC0 policy and API docs accessible:
 https://www.clevelandart.org/open-access-api. No candidate promoted,
 no deployment, no public browser test. IA suspended.
+
+2026-12-26: fixtures aligned with the latest special-collection gate.
+Seven isolated assertions in local Chromium 144.0.7559.96 on copied
+validation functions and equivalent synthetic rows passed (99/100/101
+counts, explicit and ambiguous cinema formats, missing cinema and Corsica
+evidence). Full updated browser smoke not executed; public test not run.
+CMA DNS and direct API web access failed again. Institutional policy
+https://www.clevelandart.org/open-access and API documentation
+https://openaccess-api.clevelandart.org/ accessible; API v5 dated
+2026-12-17, compatibility must be checked before live ingestion.
+No real image or rights validation, no catalogue promotion or deployment.
+IA suspended.
 """
 import functools
 import json
@@ -44,15 +56,29 @@ def run():
                  image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50,
                  image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'),
                  category='Peinture') for i in range(100)]
+    cinema_evidence = dict(cinema_poster_verified=True,
+                           cinema_poster_evidence_url='https://fixture.invalid/poster',
+                           dimensions_source='https://fixture.invalid/dimensions')
     rows[0].update(category='Affiches de cinéma', original_dimensions='160 × 120 cm (hauteur × largeur)',
-                   geography='Corse', geography_verified=True, geography_evidence='Fixture locale uniquement')
-    rows[2].update(category='Affiches de cinéma', original_dimensions='120 × 160 cm (ordre de la notice)')
+                   geography='Corse', geography_verified=True, geography_evidence='Fixture locale uniquement',
+                   geography_evidence_url='https://fixture.invalid/geography', **cinema_evidence)
+    rows[2].update(category='Affiches de cinéma', original_dimensions='120 × 160 cm (ordre de la notice)',
+                   **cinema_evidence)
     rows.append(dict(rows[1], id='unverified', title_fr='Interdite', rights_verified=False,
                      source_url='https://fixture.invalid/notice/100', image_url='https://fixture.invalid/unverified.svg',
                      image_audit=dict(bytes=100, sha256=f'{100:064x}', checked_at='2026-12-23T09:00:00Z')))
     rows.append(dict(rows[1], id='broken', title_fr='Image cassée', source_url='https://fixture.invalid/notice/101',
                      image_url='https://fixture.invalid/broken.svg',
                      image_audit=dict(bytes=100, sha256=f'{101:064x}', checked_at='2026-12-23T09:00:00Z')))
+    # These synthetic rows must be excluded by the current special-collection gate.
+    rows.append(dict(rows[1], id='unproven-cinema', title_fr='Cinéma sans preuve',
+                     category='Affiches de cinéma', source_url='https://fixture.invalid/notice/102',
+                     image_url='https://fixture.invalid/102.svg',
+                     image_audit=dict(bytes=100, sha256=f'{102:064x}', checked_at='2026-12-23T09:00:00Z')))
+    rows.append(dict(rows[1], id='unproven-corse', title_fr='Corse sans preuve',
+                     category='Corse', geography='Corse', geography_verified=True, geography_evidence='Fixture sans lien',
+                     source_url='https://fixture.invalid/notice/103', image_url='https://fixture.invalid/103.svg',
+                     image_audit=dict(bytes=100, sha256=f'{103:064x}', checked_at='2026-12-23T09:00:00Z')))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -114,8 +140,9 @@ def run():
                     page.locator('#next').click()
                 expect(page.locator('article')).to_have_count(5)
                 expect(page.locator('#next')).to_be_disabled()
-                page.locator('#q').fill('interdite')
-                expect(page.locator('article')).to_have_count(0)
+                for rejected in ('interdite', 'cinema sans preuve', 'corse sans preuve'):
+                    page.locator('#q').fill(rejected)
+                    expect(page.locator('article')).to_have_count(0)
                 page.locator('#q').fill('')
                 page.locator('#geography').select_option('Corse')
                 expect(page.locator('article')).to_have_count(1)
