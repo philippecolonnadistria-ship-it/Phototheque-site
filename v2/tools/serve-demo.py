@@ -3,6 +3,7 @@
 python3 v2/tools/serve-demo.py --root REPERTOIRE_PREPARE
 """
 import argparse
+import hashlib
 import json
 import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -13,12 +14,14 @@ ROUTES = {'/': ('index.html', 'text/html; charset=utf-8'),
           '/index.html': ('index.html', 'text/html; charset=utf-8'),
           '/catalogue-validated.json': ('catalogue-validated.json', 'application/json; charset=utf-8')}
 PREVIEW = re.compile(r'/previews/([A-Za-z0-9_-](?:[A-Za-z0-9_.-]{0,98}[A-Za-z0-9_-])?)-843\.webp\Z')
+HEX = re.compile(r'[a-f0-9]{64}\Z')
+MAX_PREVIEW = 5_000_000
 
 
 def route_for(root, request):
     path = urlsplit(request).path
     if path in ROUTES:
-        return ROUTES[path]
+        return (*ROUTES[path], None)
     match = PREVIEW.fullmatch(path)
     if not match or '..' in match[1]:
         return None
@@ -29,11 +32,18 @@ def route_for(root, request):
         rows = json.loads(catalogue.read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return None
-    if not isinstance(rows, list) or not any(isinstance(r, dict) and r.get('id') == match[1]
-        and r.get('local_preview') == '.' + path and all(r.get(k) is True for k in
-        ('title_fr_reviewed', 'rights_verified', 'dimensions_verified', 'image_verified')) for r in rows):
+    if not isinstance(rows, list):
         return None
-    return path[1:], 'image/webp'
+    matching = [r for r in rows if isinstance(r, dict) and r.get('id') == match[1]]
+    if len(matching) != 1:
+        return None
+    row = matching[0]
+    sha = row.get('local_preview_sha256')
+    if (row.get('local_preview') != '.' + path or not isinstance(sha, str) or not HEX.fullmatch(sha)
+        or not all(row.get(k) is True for k in
+        ('title_fr_reviewed', 'rights_verified', 'dimensions_verified', 'image_verified'))):
+        return None
+    return path[1:], 'image/webp', sha
 
 
 def handler_for(root):
@@ -50,13 +60,20 @@ def handler_for(root):
             if route is None:
                 self.send_error(404)
                 return
-            filename, mime = route
+            filename, mime, sha = route
             path = root / filename
             if path.is_symlink() or not path.is_file():
                 self.send_error(404)
                 return
             try:
-                data = path.read_bytes()
+                if sha is not None:
+                    with path.open('rb') as f:
+                        data = f.read(MAX_PREVIEW + 1)
+                    if len(data) > MAX_PREVIEW or hashlib.sha256(data).hexdigest() != sha:
+                        self.send_error(404)
+                        return
+                else:
+                    data = path.read_bytes()
             except OSError:
                 self.send_error(404)
                 return
