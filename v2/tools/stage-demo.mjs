@@ -7,7 +7,7 @@ import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 function specialCollectionOk(r){
   const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
-  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const secure=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
     return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
@@ -20,15 +20,15 @@ function specialCollectionOk(r){
 function prepareCatalogue(rows,minimum=100){
   if(!Array.isArray(rows)||!Number.isSafeInteger(minimum)||minimum<1||rows.length<minimum)throw Error('Palier non atteint');
   const str=x=>typeof x==='string'&&x.trim().length>0;
-  const url=x=>typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s#]*)?(?:#[^\s]*)?$/i.test(x)&&!x.includes('\\');
-  const canon=x=>x.split(/[?#]/)[0].replace(/\/+$/,'');
+  const url=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
+  const canon=x=>{const m=x.match(/^https:\/\/([a-z0-9.-]+\.[a-z]{2,})(\/[^?#]*)?/i);return m?'https://'+m[1].toLowerCase()+(m[2]||'').replace(/\/+$/,''):'';};
   const imageKey=x=>url(x)?x.split('#')[0]:'';
   const ids=new Set(),sources=new Set(),images=new Set(),hashes=new Set();
   return rows.map(r=>{
     if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
     const a=r.image_audit;
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
-    if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)))throw Error('Lieu non documenté');
+    if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)||!url(r.geography_evidence_url)))throw Error('Lieu non documenté');
     if(!specialCollectionOk(r))throw Error('Collection spéciale sans preuve documentaire');
     for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
     const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url','cinema_poster_verified','cinema_poster_evidence_url','dimensions_source'];
@@ -64,7 +64,13 @@ function selfTest(){
  ()=>reject([{...cinema,cinema_poster_evidence_url:'http://museum.example/poster'}]),
  ()=>prepareCatalogue([corse],1)[0].geography_evidence_url===corse.geography_evidence_url,
  ()=>reject([{...corse,geography:'France — Paris'}]),
- ()=>reject([{...corse,geography_evidence_url:null}])
+ ()=>reject([{...corse,geography_evidence_url:null}]),
+ ()=>reject([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:null}]),
+ ()=>reject([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'http://museum.example/notice'}]),
+ ()=>prepareCatalogue([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/notice'}],1).length===1,
+ ()=>reject([r,{...r,id:'b',source_url:'https://MUSEUM.example/1/?ref=x',image_url:'https://museum.example/2.jpg',image_audit:{...r.image_audit,sha256:'b'.repeat(64)}}],2),
+ ()=>reject([{...cinema,dimensions_source:'https://museum.example:443/dimensions'}]),
+ ()=>reject([{...r,source_url:'https://museum.example/with space'}])
  );
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
 }
@@ -100,3 +106,11 @@ else if(process.argv.length===3){
 // CLI Node non exécutée ; Chromium minimal local expiré (124), aucun test navigateur V2 ou public.
 // Politique CMA CC0 et API v5 reconsultées : https://www.clevelandart.org/open-access et https://openaccess-api.clevelandart.org/api/docs ; API groupée non accessible via web, DNS local en échec.
 // Aucun catalogue réel promu, aucun déploiement, aucune dépense, IA suspendue.
+
+// 2026-12-26 19h10 : alignement du contrôle de provenance du paquet avec le navigateur.
+// Lien HTTPS obligatoire pour tout lieu représenté, pas seulement la Corse ;
+// normalisation du nom d'hôte des notices pour détecter les doublons.
+// 26 assertions exécutées sur les fonctions exactes en moteur JavaScript isolé, données fictives.
+// Ni CLI Node complète, ni navigateur local/public testés sur cette modification.
+// API AIC : DNS local en échec, URL directe inaccessible via web ; documentation https://api.artic.edu/docs/ accessible.
+// Catalogue validé absent, aucun déploiement, aucune dépense, IA suspendue.
