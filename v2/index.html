@@ -94,7 +94,7 @@ function configure(r,a,img){const form=document.createElement('form');const sele
 updateCart(false);
 function specialCollectionOk(r){
   const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
-  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const secure=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
     return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
@@ -115,7 +115,7 @@ function validatedRecords(data){
   const keys=r=>[text(r.id)?r.id.trim():'',canonical(r.source_url),imageKey(r.image_url),typeof r.image_audit?.sha256==='string'?r.image_audit.sha256.toLowerCase():''];
   const counts=Array.from({length:4},()=>new Map());
   for(const r of data){if(!r||typeof r!=='object')continue;keys(r).forEach((k,i)=>{if(k)counts[i].set(k,(counts[i].get(k)||0)+1)})}
-  return data.filter(r=>r&&typeof r==='object'&&keys(r).every((k,i)=>k&&counts[i].get(k)===1)&&r.id===r.id.trim()&&text(r.title_fr)&&r.title_fr_reviewed===true&&text(r.title_original)&&r.rights_verified===true&&r.image_verified===true&&r.dimensions_verified===true&&text(r.original_dimensions)&&canonical(r.rights_url||r.rights_source)&&auditOk(r)&&specialCollectionOk(r)&&(!text(r.geography)||(r.geography_verified===true&&text(r.geography_evidence))));
+  return data.filter(r=>r&&typeof r==='object'&&keys(r).every((k,i)=>k&&counts[i].get(k)===1)&&r.id===r.id.trim()&&text(r.title_fr)&&r.title_fr_reviewed===true&&text(r.title_original)&&r.rights_verified===true&&r.image_verified===true&&r.dimensions_verified===true&&text(r.original_dimensions)&&canonical(r.rights_url||r.rights_source)&&auditOk(r)&&specialCollectionOk(r)&&(!text(r.geography)||(r.geography_verified===true&&text(r.geography_evidence)&&canonical(r.geography_evidence_url))));
 }
 function meetsInitialCatalogueMinimum(rows){return Array.isArray(rows)&&rows.length>=100;}
 function represented(r){return r.geography_verified===true&&typeof r.geography_evidence==='string'&&r.geography_evidence.trim()&&typeof r.geography==='string'?r.geography.trim():''}
