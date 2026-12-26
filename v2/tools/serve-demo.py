@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""La Fifoutheque: local preview, only allow the two runtime files.
-Never exposes review candidates, tools, or directory listings.
-Run from repository root: python3 v2/tools/serve-demo.py --root v2
+"""La Fifoutheque : recette HTTP locale, sans publication.
+python3 v2/tools/serve-demo.py --root REPERTOIRE_PREPARE
 """
 import argparse
+import json
+import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -11,6 +12,28 @@ from urllib.parse import urlsplit
 ROUTES = {'/': ('index.html', 'text/html; charset=utf-8'),
           '/index.html': ('index.html', 'text/html; charset=utf-8'),
           '/catalogue-validated.json': ('catalogue-validated.json', 'application/json; charset=utf-8')}
+PREVIEW = re.compile(r'/previews/([A-Za-z0-9_-](?:[A-Za-z0-9_.-]{0,98}[A-Za-z0-9_-])?)-843\.webp\Z')
+
+
+def route_for(root, request):
+    path = urlsplit(request).path
+    if path in ROUTES:
+        return ROUTES[path]
+    match = PREVIEW.fullmatch(path)
+    if not match or '..' in match[1]:
+        return None
+    folder, catalogue = root / 'previews', root / 'catalogue-validated.json'
+    if folder.is_symlink() or catalogue.is_symlink() or not catalogue.is_file():
+        return None
+    try:
+        rows = json.loads(catalogue.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(rows, list) or not any(isinstance(r, dict) and r.get('id') == match[1]
+        and r.get('local_preview') == '.' + path and all(r.get(k) is True for k in
+        ('title_fr_reviewed', 'rights_verified', 'dimensions_verified', 'image_verified')) for r in rows):
+        return None
+    return path[1:], 'image/webp'
 
 
 def handler_for(root):
@@ -23,7 +46,7 @@ def handler_for(root):
             self.serve(False)
 
         def serve(self, body):
-            route = ROUTES.get(urlsplit(self.path).path)
+            route = route_for(root, self.path)
             if route is None:
                 self.send_error(404)
                 return
@@ -32,7 +55,11 @@ def handler_for(root):
             if path.is_symlink() or not path.is_file():
                 self.send_error(404)
                 return
-            data = path.read_bytes()
+            try:
+                data = path.read_bytes()
+            except OSError:
+                self.send_error(404)
+                return
             self.send_response(200)
             self.send_header('Content-Type', mime)
             self.send_header('Content-Length', str(len(data)))
@@ -60,13 +87,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
-# Recette 2026-12-23 : 8 contrôles HTTP locaux sur fixture temporaire réussis :
-# accueil et index 200, catalogue absent 404, review/fichier et tools/fichier
-# 404, listing review et tentative de traversée 404, catalogue présent 200
-# avec en-tête X-Robots-Tag. Aucun fichier fictif dans le catalogue V2.
-# Chromium : lancement et set_content minimal réussis, navigation HTTP locale
-# bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de recette navigateur V2 ni publique.
-# API AIC locale : DNS indisponible ; ouverture web API directe indisponible.
-# Documentation institutionnelle : https://api.artic.edu/docs/
-# Aucun catalogue promu, aucun déploiement. IA suspendue.
