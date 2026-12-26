@@ -5,6 +5,18 @@
 import {readFileSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
 import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
+function specialCollectionOk(r){
+  const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const category=norm(r.category);
+  if(/\b(corse|corsica)\b/.test(category)){
+    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+  }
+  if(/\bcinema\b/.test(category)){
+    return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
+  }
+  return true;
+}
 function prepareCatalogue(rows,minimum=100){
   if(!Array.isArray(rows)||!Number.isSafeInteger(minimum)||minimum<1||rows.length<minimum)throw Error('Palier non atteint');
   const str=x=>typeof x==='string'&&x.trim().length>0;
@@ -17,8 +29,9 @@ function prepareCatalogue(rows,minimum=100){
     const a=r.image_audit;
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
     if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)))throw Error('Lieu non documenté');
+    if(!specialCollectionOk(r))throw Error('Collection spéciale sans preuve documentaire');
     for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
-    const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url'];
+    const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url','cinema_poster_verified','cinema_poster_evidence_url','dimensions_source'];
     const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
     out.image_audit={bytes:a.bytes,sha256:a.sha256,checked_at:a.checked_at};
     return out;
@@ -42,6 +55,17 @@ function selfTest(){
  ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:r.image_url+'?x=1'}],2),
  ()=>prepareCatalogue(Array.from({length:100},(_,i)=>({...r,id:String(i),source_url:'https://museum.example/'+i,image_url:'https://museum.example/'+i+'.jpg',image_audit:{...r.image_audit,sha256:i.toString(16).padStart(64,'0')}}))).length===100
  ];
+ const cinema={...r,category:'Affiches de cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/poster',dimensions_source:'https://museum.example/dimensions'};
+ const corse={...r,category:'Corse',geography:'Corse — Ajaccio',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/location'};
+ cases.push(
+ ()=>{const out=prepareCatalogue([cinema],1)[0];return out.cinema_poster_verified===true&&out.cinema_poster_evidence_url===cinema.cinema_poster_evidence_url&&out.dimensions_source===cinema.dimensions_source;},
+ ()=>reject([{...cinema,cinema_poster_verified:false}]),
+ ()=>reject([{...cinema,dimensions_source:null}]),
+ ()=>reject([{...cinema,cinema_poster_evidence_url:'http://museum.example/poster'}]),
+ ()=>prepareCatalogue([corse],1)[0].geography_evidence_url===corse.geography_evidence_url,
+ ()=>reject([{...corse,geography:'France — Paris'}]),
+ ()=>reject([{...corse,geography_evidence_url:null}])
+ );
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
 }
 export {prepareCatalogue};
@@ -69,3 +93,10 @@ else if(process.argv.length===3){
 // Ce paquet exclut review/, tools/, anciens pipelines et données internes. Il ne rend pas les images distantes accessibles et ne constitue pas une autorisation de publier.
 
 // 2026-12-24 : préserve inventaire, date et URL de preuve géographique lors de la préparation. 13/13 tests synthétiques du code exact dans moteur JS, hors CLI et navigateur. Politique CC0 CMA confirmée sur https://www.clevelandart.org/open-access ; tentative locale API CMA : échec DNS. Aucun catalogue réel promu ni déploiement. Render vérifié : service historique sur main, prévisualisations désactivées.
+
+// 2026-12-26 : corrige la perte des preuves cinéma lors de la préparation statique.
+// La préparation applique désormais les conditions Corse/cinéma de l'interface et conserve les trois champs nécessaires.
+// 20 tests synthétiques sur les fonctions exactes (moteur JS, URL simulée pour les fixtures), plus comparaison avec la porte navigateur sur 100 fiches synthétiques : 100/100 acceptées après préparation. Aucune fixture enregistrée au catalogue.
+// CLI Node non exécutée ; Chromium minimal local expiré (124), aucun test navigateur V2 ou public.
+// Politique CMA CC0 et API v5 reconsultées : https://www.clevelandart.org/open-access et https://openaccess-api.clevelandart.org/api/docs ; API groupée non accessible via web, DNS local en échec.
+// Aucun catalogue réel promu, aucun déploiement, aucune dépense, IA suspendue.
