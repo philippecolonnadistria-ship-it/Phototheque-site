@@ -92,6 +92,19 @@ $('order').onclick=async()=>{
 };
 function configure(r,a,img){const form=document.createElement('form');const select=(label,values)=>{const l=document.createElement('label'),s=document.createElement('select');l.textContent=label+' ';for(const [name,price] of values){const o=new Option(name,name);o.dataset.price=String(price);s.add(o)}l.append(s);form.append(l,document.createElement('br'));return s};const f=select('Format',formatOptions(r)),m=select('Support',supports),t=select('Finition',finishes);const price=document.createElement('p'),b=document.createElement('button');b.type='submit';b.textContent='Ajouter au panier fictif';b.disabled=true;const amount=()=>[f,m,t].reduce((sum,s)=>sum+Number(s.selectedOptions[0].dataset.price),0);const fit=document.createElement('p');fit.className='provenance';fit.setAttribute('aria-live','polite');const cm=n=>n.toLocaleString('fr-FR',{maximumFractionDigits:1});const refresh=()=>{price.textContent=euro(amount())+' — tarif fictif';const layout=fitPreview(f.value,r.preview_width,r.preview_height);fit.textContent=layout?'Simulation sans recadrage : image '+cm(layout.width)+' × '+cm(layout.height)+' cm, marges latérales '+cm(layout.marginX)+' cm et haut/bas '+cm(layout.marginY)+' cm chacune. Estimation d’après les proportions de l’aperçu, non contractuelle.':'Placement non estimé : dimensions ou ordre du format non établis.'};form.onchange=refresh;refresh();img.addEventListener('load',()=>b.disabled=false);img.addEventListener('error',()=>b.disabled=true);if(img.complete&&img.naturalWidth)b.disabled=false;form.onsubmit=e=>{e.preventDefault();if(b.disabled)return;if(cartRestoring){$('confirmation').textContent='Restauration du panier local en cours. Les œuvres restent consultables.';return}if(cart.length>=100){$('confirmation').textContent='Panier fictif limité à 100 articles.';return}cart.push({id:r.id,title:r.title_fr,options:[f,m,t].map(s=>s.selectedOptions[0].text).join(' / '),price:amount()});updateCart()};const hint=document.createElement('p');hint.className='provenance';hint.textContent='Tarif de simulation. Choisissez un format portrait ou paysage ; la reproduction devra conserver les proportions de l’œuvre. Aucun recadrage ni fichier de production généré. Le format original est proposé uniquement si la notice établit clairement l’ordre largeur/hauteur. Sinon, les dimensions restent visibles sur la fiche.';form.append(price,fit,b,hint);a.append(form)}
 updateCart(false);
+function specialCollectionOk(r){
+  const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const category=norm(r.category);
+  if(/\b(corse|corsica)\b/.test(category)){
+    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+  }
+  if(/\bcinema\b/.test(category)){
+    return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
+  }
+  return true;
+}
+
 function validatedRecords(data){
   if(!Array.isArray(data))return [];
   const text=v=>typeof v==='string'&&v.trim().length>0;
@@ -102,7 +115,7 @@ function validatedRecords(data){
   const keys=r=>[text(r.id)?r.id.trim():'',canonical(r.source_url),imageKey(r.image_url),typeof r.image_audit?.sha256==='string'?r.image_audit.sha256.toLowerCase():''];
   const counts=Array.from({length:4},()=>new Map());
   for(const r of data){if(!r||typeof r!=='object')continue;keys(r).forEach((k,i)=>{if(k)counts[i].set(k,(counts[i].get(k)||0)+1)})}
-  return data.filter(r=>r&&typeof r==='object'&&keys(r).every((k,i)=>k&&counts[i].get(k)===1)&&r.id===r.id.trim()&&text(r.title_fr)&&r.title_fr_reviewed===true&&text(r.title_original)&&r.rights_verified===true&&r.image_verified===true&&r.dimensions_verified===true&&text(r.original_dimensions)&&canonical(r.rights_url||r.rights_source)&&auditOk(r)&&(!text(r.geography)||(r.geography_verified===true&&text(r.geography_evidence))));
+  return data.filter(r=>r&&typeof r==='object'&&keys(r).every((k,i)=>k&&counts[i].get(k)===1)&&r.id===r.id.trim()&&text(r.title_fr)&&r.title_fr_reviewed===true&&text(r.title_original)&&r.rights_verified===true&&r.image_verified===true&&r.dimensions_verified===true&&text(r.original_dimensions)&&canonical(r.rights_url||r.rights_source)&&auditOk(r)&&specialCollectionOk(r)&&(!text(r.geography)||(r.geography_verified===true&&text(r.geography_evidence))));
 }
 function meetsInitialCatalogueMinimum(rows){return Array.isArray(rows)&&rows.length>=100;}
 function represented(r){return r.geography_verified===true&&typeof r.geography_evidence==='string'&&r.geography_evidence.trim()&&typeof r.geography==='string'?r.geography.trim():''}
