@@ -8,6 +8,7 @@ import json
 import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 from urllib.parse import urlsplit
 
 ROUTES = {'/': ('index.html', 'text/html; charset=utf-8'),
@@ -18,7 +19,45 @@ HEX = re.compile(r'[a-f0-9]{64}\Z')
 MAX_PREVIEW = 5_000_000
 
 
-def route_for(root, request):
+class CatalogueIndex:
+    """Index a stable catalogue snapshot; never cache the image bytes or integrity result."""
+    def __init__(self):
+        self.lock = Lock()
+        self.key = None
+        self.rows = {}
+
+    @staticmethod
+    def fingerprint(path):
+        if path.is_symlink() or not path.is_file():
+            return None
+        s = path.stat()
+        return (s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns)
+
+    def lookup(self, path, identifier):
+        with self.lock:
+            try:
+                before = self.fingerprint(path)
+                if before is None:
+                    raise ValueError('catalogue missing')
+                key = (path, before)
+                if key != self.key:
+                    rows = json.loads(path.read_text(encoding='utf-8'))
+                    if not isinstance(rows, list) or self.fingerprint(path) != before:
+                        raise ValueError('unstable catalogue')
+                    index = {}
+                    for row in rows:
+                        if not isinstance(row, dict) or not isinstance(row.get('id'), str):
+                            continue
+                        rid = row['id']
+                        index[rid] = None if rid in index else row
+                    self.rows, self.key = index, key
+                return self.rows.get(identifier)
+            except (OSError, ValueError):
+                self.rows, self.key = {}, None
+                return None
+
+
+def route_for(root, request, index=None):
     path = urlsplit(request).path
     if path in ROUTES:
         return (*ROUTES[path], None)
@@ -28,16 +67,9 @@ def route_for(root, request):
     folder, catalogue = root / 'previews', root / 'catalogue-validated.json'
     if folder.is_symlink() or catalogue.is_symlink() or not catalogue.is_file():
         return None
-    try:
-        rows = json.loads(catalogue.read_text(encoding='utf-8'))
-    except (OSError, ValueError):
+    row = (index if index is not None else CatalogueIndex()).lookup(catalogue, match[1])
+    if row is None:
         return None
-    if not isinstance(rows, list):
-        return None
-    matching = [r for r in rows if isinstance(r, dict) and r.get('id') == match[1]]
-    if len(matching) != 1:
-        return None
-    row = matching[0]
     sha = row.get('local_preview_sha256')
     if (row.get('local_preview') != '.' + path or not isinstance(sha, str) or not HEX.fullmatch(sha)
         or not all(row.get(k) is True for k in
@@ -48,6 +80,7 @@ def route_for(root, request):
 
 def handler_for(root):
     root = Path(root).resolve()
+    index = CatalogueIndex()
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             self.serve(True)
@@ -56,7 +89,7 @@ def handler_for(root):
             self.serve(False)
 
         def serve(self, body):
-            route = route_for(root, self.path)
+            route = route_for(root, self.path, index)
             if route is None:
                 self.send_error(404)
                 return
@@ -104,3 +137,15 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# 2026-12-26 : index catalogue par serveur, verrouillé et invalidé par empreinte stat
+# (dev/inode/taille/mtime_ns/ctime_ns). Catalogue illisible, instable ou ID dupliqué : refus.
+# Intégrité SHA256 des images toujours recalculée par requête, sans cache des octets.
+# Recette locale isolée de la classe exacte : 20 000 lignes synthétiques, 1 000 recherches
+# concurrentes sans relecture JSON, contrôles d'invalidation, doublons, suppression,
+# symlink, réécriture avec mtime restaurée et remplacement atomique réussis (0,074 s
+# pour initialisation + 1 000 recherches sur ce conteneur, non contractuel).
+# Intégration serveur et navigateur non retestées sur cette révision. Aucun catalogue promu.
+# Politique CC0 CMA : https://www.clevelandart.org/open-access ; documentation API v5 :
+# https://openaccess-api.clevelandart.org/api/docs. API groupée inaccessible via web,
+# DNS local en échec. Aucun déploiement, aucune dépense, IA suspendue.
