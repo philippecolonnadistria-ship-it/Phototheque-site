@@ -1,27 +1,47 @@
-// La Fifoutheque — local unit tests of the exact catalogue gate embedded in index.html.
-// node tools/test-catalogue-gate.mjs [path/index.html]
+// La Fifoutheque — tests du code exact incorporé à l'interface, sans navigateur.
+// node v2/tools/test-catalogue-gate.mjs [index.html]
 import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 const html=readFileSync(process.argv[2]||fileURLToPath(new URL('../index.html',import.meta.url)),'utf8');
-const start=html.indexOf('function validatedRecords('), end=html.indexOf('\nfunction represented(',start);
+const start=html.indexOf('function specialCollectionOk('),end=html.indexOf('function represented(',start);
 assert.ok(start>=0&&end>start,'Catalogue gate not found');
-const gate=new Function(html.slice(start,end)+';return validatedRecords;')();
-const sample={id:'fixture-1',title_fr:'Titre fictif',title_fr_reviewed:true,title_original:'Fixture',rights_verified:true,image_verified:true,dimensions_verified:true,original_dimensions:'30 × 40 cm',image_url:'https://fixture.invalid/1.jpg',source_url:'https://fixture.invalid/notice',rights_url:'https://fixture.invalid/rights'};
-test('valid fixture accepted',()=>assert.deepEqual(gate([sample]),[sample]));
-test('missing validation flags rejected',()=>{for(const key of ['title_fr_reviewed','rights_verified','image_verified','dimensions_verified'])assert.equal(gate([{...sample,[key]:false}]).length,0,key)});
-test('duplicate ids and images rejected',()=>{assert.equal(gate([sample,{...sample,image_url:'https://fixture.invalid/2.jpg'}]).length,0);assert.equal(gate([sample,{...sample,id:'fixture-2'}]).length,0)});
-test('unsafe or missing URLs rejected',()=>{for(const key of ['image_url','source_url','rights_url'])for(const url of ['http://fixture.invalid','javascript:alert(1)','https://user:password@fixture.invalid',''])assert.equal(gate([{...sample,[key]:url}]).length,0,key+' '+url)});
-test('geography requires explicit evidence',()=>{assert.equal(gate([{...sample,geography:'Corse'}]).length,0);assert.equal(gate([{...sample,geography:'Corse',geography_verified:true,geography_evidence:'Fixture'}]).length,1)});
-test('empty or invalid record rejected',()=>assert.deepEqual(gate([null,{},'fixture']),[]));
-// Journal 2026-12-22 : 6/6 PASS, Node 22.16.0, index.html reproduit localement
-// avec SHA Git identique au blob 8075d06cb1c9529baf5c7068ad7e9521f9410460.
-// Fixtures uniquement, aucune preuve de droits ou d'accès image réelle.
-// Chromium 144.0.7559.96 : navigation locale interceptée refusée
-// (ERR_BLOCKED_BY_ADMINISTRATOR). Aucun test navigateur terminé ni test public.
-// DNS local AIC indisponible ; API directe web également inaccessible.
-// Documentation officielle consultée : https://api.artic.edu/docs/
-// Lot AIC : 100 candidats, 2 statuts institutionnels domaine public et
-// dimensions confirmés, 0 droits/image complètement validés à cette date.
-// Pas de publication, IA suspendue.
+const {validate,minimum}=new Function(html.slice(start,end)+';return {validate:validatedRecords,minimum:meetsInitialCatalogueMinimum}')();
+function runChecks(validate,minimum,check){
+const row=i=>({id:String(i),title_fr:"Titre fictif",title_original:"Fixture",title_fr_reviewed:true,rights_verified:true,image_verified:true,dimensions_verified:true,original_dimensions:"10 × 20 cm",source_url:"https://museum.example/art/"+i,rights_url:"https://museum.example/rights",image_url:"https://museum.example/image/"+i+".jpg",preview_width:800,preview_height:600,image_audit:{bytes:1000,sha256:i.toString(16).padStart(64,"0"),checked_at:"2026-12-26T09:00:00Z"}});
+const a=row(1),b=row(2),geo={geography:"Corse — Ajaccio",geography_verified:true,geography_evidence:"Notice explicite",geography_evidence_url:a.source_url};
+const cinema={category:"Affiches de cinéma",cinema_poster_verified:true,cinema_poster_evidence_url:a.source_url,dimensions_source:a.source_url};
+const cases=[
+["two valid", [a,b],2],["null", [null,b],1],["duplicate id",[a,{...b,id:" 1 "}],0],
+["duplicate notice",[a,{...b,source_url:a.source_url+"?x=1"}],0],
+["duplicate image",[a,{...b,image_url:a.image_url+"#detail"}],0],
+["duplicate bytes",[a,{...b,image_audit:a.image_audit}],0],
+["no audit",[{...a,image_audit:null}],0],["bad dimensions",[{...a,preview_width:0}],0],
+["bad SHA",[{...a,image_audit:{...a.image_audit,sha256:"bad"}}],0],
+["bad date",[{...a,image_audit:{...a.image_audit,checked_at:"bad"}}],0],
+["empty image",[{...a,image_audit:{...a.image_audit,bytes:0}}],0],
+["unsafe source",[{...a,source_url:"https://user:pass@museum.example/art/1"}],0],
+["unsafe image",[{...a,image_url:"http://museum.example/image/1.jpg"}],0],
+["unsafe rights",[{...a,rights_url:"javascript:alert(1)"}],0],
+["geography without evidence",[{...a,geography:"Corse"}],0],
+["geography missing link",[{...a,...geo,geography_evidence_url:undefined}],0],
+["geography unsafe link",[{...a,...geo,geography_evidence_url:"http://museum.example/art/1"}],0],
+["geography documented",[{...a,...geo}],1],
+["Corse category missing location",[{...a,category:"Corse"}],0],
+["Corse category wrong place",[{...a,...geo,category:"Corse",geography:"Paris"}],0],
+["Corse category documented",[{...a,...geo,category:"Corse"}],1],
+["cinema no poster evidence",[{...a,category:"Affiches de cinéma"}],0],
+["cinema no dimensions source",[{...a,...cinema,dimensions_source:undefined}],0],
+["cinema unsafe link",[{...a,...cinema,cinema_poster_evidence_url:"https://user:pass@museum.example/art/1"}],0],
+["cinema documented",[{...a,...cinema}],1],
+["different proxy assets",[{...a,image_url:"https://museum.example/_next/image?q=75&url=a.jpg"},{...b,image_url:"https://museum.example/_next/image?q=75&url=b.jpg"}],2],
+["same proxy asset",[{...a,image_url:"https://museum.example/_next/image?q=75&url=a.jpg"},{...b,image_url:"https://museum.example/_next/image?q=75&url=a.jpg#detail"}],0],
+["100 unique",Array.from({length:100},(_,i)=>row(i+1)),100]];
+for(const key of ["title_fr_reviewed","rights_verified","image_verified","dimensions_verified"])cases.push(["missing "+key,[{...a,[key]:false}],0]);
+for(const [name,rows,n] of cases)check(name,()=>validate(rows).length===n);
+check("99 rejected",()=>!minimum(validate(Array.from({length:99},(_,i)=>row(i+1)))));
+check("100 accepted",()=>minimum(validate(Array.from({length:100},(_,i)=>row(i+1)))));
+}
+runChecks(validate,minimum,(name,fn)=>test(name,()=>assert.ok(fn())));
+// 2026-12-26 : 34/34 assertions sur fonctions extraites du HTML exact et fixtures synthétiques dans moteur V8. CLI Node et navigateur non exécutés. Aucun catalogue réel promu.
