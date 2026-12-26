@@ -16,9 +16,9 @@ function rowsOf(input) {
 
 function nonempty(x){return typeof x==='string'&&x.trim().length>0;}
 
-function https(x){return typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s#]*)?(?:#[^\s]*)?$/i.test(x)&&!x.includes('\\');}
+function https(x){return typeof x==='string'&&!/[\s\\]/.test(x)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(x);}
 
-function canonical(x){return https(x)?x.split(/[?#]/)[0].replace(/\/+$/,''):'';}
+function canonical(x){if(!https(x))return '';const m=x.match(/^https:\/\/([a-z0-9.-]+\.[a-z]{2,})(\/[^?#]*)?/i);return m?'https://'+m[1].toLowerCase()+(m[2]||'').replace(/\/+$/,''):'';}
 
 // Les paramètres des URL de proxy institutionnel peuvent identifier l'œuvre elle-même.
 // Ne jamais les supprimer pour la déduplication d'image ; les SHA-256 restent obligatoires.
@@ -28,7 +28,7 @@ function stamp(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d
 
 function specialCollectionOk(r){
   const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
-  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const secure=https;
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
     return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
@@ -59,7 +59,7 @@ function promote(input,auditInput,minimum=100){
     if(!https(r.source_url)||sources.get(canonical(r.source_url))!==1)why.push('notice');
     if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
     if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
-    if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)))why.push('géographie');
+    if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)||!https(r.geography_evidence_url)))why.push('géographie');
     if(!specialCollectionOk(r))why.push('collection spécifique non documentée');
     if(!https(r.image_url)||images.get(imageKey(r.image_url))!==1)why.push('URL image');
     const a=evidence.get(JSON.stringify([r.id,r.image_url]));
@@ -96,7 +96,13 @@ function selfTest(){
     ['documented Corsica accepted',()=>promote([{...r,category:'Corse',geography:'France — Corse, Ajaccio',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/1'}],[a],1).ready],
     ['cinema generic size rejected',()=>!promote([{...r,category:'Affiches de cinéma'}],[a],1).ready],
     ['documented cinema accepted',()=>promote([{...r,category:'Affiches cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example/1'}],[a],1).ready],
-    ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0]
+    ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0],
+    ['non-Corsican geography needs URL',()=>!promote([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice'}],[a],1).ready],
+    ['non-Corsican geography accepts HTTPS evidence',()=>promote([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/notice'}],[a],1).ready],
+    ['non-Corsican geography rejects HTTP evidence',()=>!promote([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'http://museum.example/notice'}],[a],1).ready],
+    ['notice aliases with host case rejected',()=>promote([r,{...b,source_url:'https://MUSEUM.example/1/?ref=x'}],[a,ba],1).accepted.length===0],
+    ['cinema rejects noncanonical port evidence',()=>!promote([{...r,category:'Affiches cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example:443/1'}],[a],1).ready],
+    ['notice whitespace rejected',()=>!promote([{...r,source_url:'https://museum.example/with space'}],[a],1).ready]
   ];
   for(const [name,fn] of cases)if(!fn())throw Error('FAIL '+name);
   return cases.length;
@@ -120,3 +126,5 @@ else if(process.argv.length===5){
 // correction du faux doublon des URL CMA à paramètres. Aucun audit binaire ni recette navigateur.
 
 // 2026-12-26 : 8 cas synthétiques du nouveau prédicat testés isolément sous Node 22 et Chromium 144 (page mémoire). Pas de recette de la boutique ni de test HTTP : localhost bloqué ERR_BLOCKED_BY_ADMINISTRATOR. Pas de nouvel audit institutionnel.
+
+// 2026-12-26 22h10 : aligne promotion, paquet et navigateur sur les URL de preuve géographique et la canonicalisation des notices. 27 assertions synthétiques sur les fonctions exactes en moteur JS, hors CLI et navigateur. API CMA v5 et politique CC0 consultées (https://openaccess-api.clevelandart.org/api/docs, https://www.clevelandart.org/open-access) ; endpoint groupé non accessible via web, DNS local curl 6. Chromium minimal expiré (124), aucun test navigateur V2 ou public. Aucune promotion de candidat ni publication.
