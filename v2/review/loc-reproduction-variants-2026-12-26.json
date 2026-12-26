@@ -1,0 +1,95 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-26",
+  "status": "review-only",
+  "method": "Notices et pages ressources LOC indexées consultées ce jour. Les tailles de fichiers sont annoncées par la LOC, pas mesurées. Titres français éditoriaux. Ordre des dimensions de la notice préservé ; orientation visuelle non testée.",
+  "rights_note": "La LOC indique l’absence de restrictions connues pour ces notices mais précise que la responsabilité de l’évaluation appartient au réutilisateur. Aucun statut commercial en France validé. https://www.loc.gov/pictures/about/",
+  "records": [
+    {
+      "id": "loc-2003689462",
+      "title_original": "Edison's greatest marvel--The Vitascope",
+      "title_fr": "La grande merveille d’Edison : le Vitascope",
+      "notice": "https://www.loc.gov/pictures/item/2003689462/",
+      "dimensions_cm_as_catalogued": [
+        73,
+        97
+      ],
+      "variants": [
+        {
+          "digital_id": "ppmsc.03761",
+          "source": "https://www.loc.gov/pictures/resource/ppmsc.03761/",
+          "object": "Exemplaire no 1, numérisation de l’original",
+          "tiff_size_mb_reported": 59.6,
+          "jpeg_sizes_kb_reported": [
+            84,
+            211
+          ]
+        },
+        {
+          "digital_id": "ppmsca.05943",
+          "source": "https://www.loc.gov/pictures/resource/ppmsca.05943/",
+          "object": "Exemplaire no 1a, numérisation après conservation",
+          "tiff_size_mb_reported": 71.5,
+          "jpeg_sizes_kb_reported": [
+            67,
+            176
+          ]
+        }
+      ],
+      "resolution": "Les deux identifiants divergents des lots du 25 décembre sont légitimes mais correspondent à deux exemplaires. Conserver un seul produit candidat par LCCN ; retenir provisoirement le scan post-conservation comme préférence éditoriale, sans mélanger empreintes et pixels de l’autre exemplaire.",
+      "rights_verified": false,
+      "image_verified": false
+    },
+    {
+      "id": "loc-2004671446",
+      "title_original": "Love's stratagem",
+      "title_fr": "Le stratagème amoureux",
+      "notice": "https://www.loc.gov/pictures/item/2004671446/",
+      "dimensions_cm_as_catalogued": [
+        101.8,
+        68
+      ],
+      "variants": [
+        {
+          "digital_id": "ppmsca.05539",
+          "source": "https://www.loc.gov/resource/ppmsca.05539/",
+          "object": "Numérisation de l’affiche originale"
+        }
+      ],
+      "resolution": "Concordance des identifiants de notice et de reproduction. Une seule fiche par LCCN.",
+      "rights_verified": false,
+      "image_verified": false
+    },
+    {
+      "id": "loc-2007676113",
+      "title_original": "Ivanhoe",
+      "title_fr": "Ivanhoé",
+      "notice": "https://www.loc.gov/pictures/item/2007676113/",
+      "dimensions_cm_as_catalogued": [
+        225,
+        101
+      ],
+      "variants": [
+        {
+          "digital_id": "ppmsc.03520",
+          "source": "https://hdl.loc.gov/loc.pnp/ppmsc.03520",
+          "object": "Numérisation de l’original entier, selon la notice"
+        }
+      ],
+      "resolution": "Les transparents LC-USZC4-13516, 13517 et 13518 sont des sections (haut, milieu, bas), pas des reproductions de l’affiche entière. Ne pas les utiliser comme image produit unique.",
+      "rights_verified": false,
+      "image_verified": false
+    }
+  ],
+  "checks": {
+    "distinct_lccn": 3,
+    "all_candidates": true,
+    "new_validated": 0,
+    "unit_tests": "Non exécutés ; assertions structurelles uniquement.",
+    "local_browser": "Non exécuté dans cette intervention.",
+    "public_browser": "Non exécuté.",
+    "network": "DNS local CMA en échec ; endpoint CMA groupé inaccessible via web ; ouvertures directes des pages ressources LOC en échec, résultats indexés disponibles.",
+    "aic": "Le répertoire GitHub officiel json/artworks ne renvoie que dix entrées, déjà présentes dans la file ; lecture de 24645.json renvoie 404. Documentation https://api.artic.edu/docs/ accessible, politique de licence image directe inaccessible."
+  },
+  "safety": "Aucun achat, déploiement, changement Render ou main ; IA suspendue."
+}
