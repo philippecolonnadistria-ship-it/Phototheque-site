@@ -54,7 +54,7 @@ def stage(staged, manifest, derivatives, dest, minimum=100):
     # The original institutional image URL remains in each record for provenance and audit.
     # Only the two display/availability reads in the staged HTML use the local preview.
     replacements = [('img.src=r.image_url', 'img.src=r.local_preview'),
-                    ('await check(record.image_url)', 'await check(record.local_preview)')]
+                    ('await check(record.image_url,record)', 'await check(record.local_preview,record)')]
     if '<title>La Fifoutheque</title>' not in html or 'noindex,nofollow' not in html:
         raise ValueError('Identité démo absente')
     for old, new in replacements:
@@ -68,6 +68,8 @@ def stage(staged, manifest, derivatives, dest, minimum=100):
         (temp / 'previews').mkdir()
         for row in rows:
             ident = row['id']
+            if not all(type(row.get(k)) is int and row[k] > 0 for k in ('preview_width', 'preview_height')):
+                raise ValueError('Dimensions source non auditées: ' + ident)
             if ident in seen or ident not in by_id or not all(row.get(k) is True for k in ('title_fr_reviewed','rights_verified','dimensions_verified','image_verified')):
                 raise ValueError('Fiche non validée ou dérivé absent: ' + ident)
             seen.add(ident)
@@ -93,6 +95,10 @@ def stage(staged, manifest, derivatives, dest, minimum=100):
             (temp / 'previews' / name).write_bytes(data)
             row['local_preview'] = './previews/' + name
             row['local_preview_sha256'] = sha
+            # Browser checks refer to the displayed derivative, not the larger institutional JPEG.
+            row['institutional_preview_width'] = row['preview_width']
+            row['institutional_preview_height'] = row['preview_height']
+            row['preview_width'], row['preview_height'] = v['width'], v['height']
             total += len(data)
         (temp / 'index.html').write_text(html, encoding='utf-8')
         (temp / 'catalogue-validated.json').write_text(json.dumps(rows, ensure_ascii=False)+'\n', encoding='utf-8')
@@ -113,3 +119,8 @@ if __name__ == '__main__':
     p.add_argument('destination', type=Path)
     a = p.parse_args()
     print(json.dumps(stage(a.staged, json.loads(a.manifest.read_text()), a.derivatives, a.destination)))
+
+# 2026-12-26 : corrige l’intégration avec le contrôle dimensionnel du panier actuel.
+# Conserve les dimensions du JPEG institutionnel et l’audit d’origine ; la taille
+# affichée et contrôlée par le navigateur correspond au WebP local dérivé.
+# Aucun changement de droits, aucune publication ni modification de main/Render.
