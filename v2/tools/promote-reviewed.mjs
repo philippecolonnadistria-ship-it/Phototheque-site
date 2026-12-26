@@ -26,6 +26,19 @@ function imageKey(x){return https(x)?x.split('#')[0]:'';}
 
 function stamp(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|\+00:00)$/.test(x)&&Number.isFinite(Date.parse(x));}
 
+function specialCollectionOk(r){
+  const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+  const secure=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!!u.hostname&&!u.username&&!u.password;}catch{return false;}};
+  const category=norm(r.category);
+  if(/\b(corse|corsica)\b/.test(category)){
+    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+  }
+  if(/\bcinema\b/.test(category)){
+    return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
+  }
+  return true;
+}
+
 function promote(input,auditInput,minimum=100){
   if(!Number.isSafeInteger(minimum)||minimum<1)throw Error('Seuil invalide');
   const rows=rowsOf(input),audits=rowsOf(auditInput),evidence=new Map(),ids=new Map(),sources=new Map(),images=new Map(),hashes=new Map();
@@ -47,6 +60,7 @@ function promote(input,auditInput,minimum=100){
     if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
     if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
     if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)))why.push('géographie');
+    if(!specialCollectionOk(r))why.push('collection spécifique non documentée');
     if(!https(r.image_url)||images.get(imageKey(r.image_url))!==1)why.push('URL image');
     const a=evidence.get(JSON.stringify([r.id,r.image_url]));
     if(!a||a.ok!==true||![a.width,a.height,a.bytes].every(n=>Number.isSafeInteger(n)&&n>0)||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||hashes.get(a.sha256.toLowerCase())!==1||!stamp(a.checked_at))why.push('décodage image');
@@ -78,6 +92,10 @@ function selfTest(){
     ['distinct query-based museum previews accepted',()=>{const p='https://museum.example/_next/image?q=75&url=';const x={...r,image_url:p+'first.jpg'},y={...b,image_url:p+'second.jpg'};return promote([x,y],[{...a,image_url:x.image_url},{...ba,image_url:y.image_url}],2).ready;}],
     ['same preview with fragment rejected',()=>{const y={...b,image_url:r.image_url+'#detail'};return promote([r,y],[a,{...ba,image_url:y.image_url}],1).accepted.length===0;}],
     ['query aliases with identical bytes rejected',()=>{const y={...b,image_url:r.image_url+'?q=75'};return promote([r,y],[a,{...ba,image_url:y.image_url,sha256:a.sha256}],1).accepted.length===0;}],
+    ['Corsica creation alone rejected',()=>!promote([{...r,category:'Corse',place_of_creation:'Corse'}],[a],1).ready],
+    ['documented Corsica accepted',()=>promote([{...r,category:'Corse',geography:'France — Corse, Ajaccio',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/1'}],[a],1).ready],
+    ['cinema generic size rejected',()=>!promote([{...r,category:'Affiches de cinéma'}],[a],1).ready],
+    ['documented cinema accepted',()=>promote([{...r,category:'Affiches cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example/1'}],[a],1).ready],
     ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0]
   ];
   for(const [name,fn] of cases)if(!fn())throw Error('FAIL '+name);
@@ -100,3 +118,5 @@ else if(process.argv.length===5){
 
 // 2026-12-24 : 17 tests de fonctions synthétiques réussis dans un moteur JS ;
 // correction du faux doublon des URL CMA à paramètres. Aucun audit binaire ni recette navigateur.
+
+// 2026-12-26 : 8 cas synthétiques du nouveau prédicat testés isolément sous Node 22 et Chromium 144 (page mémoire). Pas de recette de la boutique ni de test HTTP : localhost bloqué ERR_BLOCKED_BY_ADMINISTRATOR. Pas de nouvel audit institutionnel.
