@@ -10,7 +10,7 @@ function specialCollectionOk(r){
   const secure=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
-    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+    if(!(r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url)))return false;
   }
   if(/\bcinema\b/.test(category)){
     return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
@@ -59,6 +59,8 @@ function selfTest(){
  const corse={...r,category:'Corse',geography:'Corse — Ajaccio',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/location'};
  cases.push(
  ()=>{const out=prepareCatalogue([cinema],1)[0];return out.cinema_poster_verified===true&&out.cinema_poster_evidence_url===cinema.cinema_poster_evidence_url&&out.dimensions_source===cinema.dimensions_source;},
+ ()=>reject([{...corse,category:'Affiches cinéma Corse'}]),
+ ()=>prepareCatalogue([{...cinema,...corse,category:'Affiches cinéma Corse',cinema_poster_verified:true,cinema_poster_evidence_url:cinema.cinema_poster_evidence_url,dimensions_source:cinema.dimensions_source}],1).length===1,
  ()=>reject([{...cinema,cinema_poster_verified:false}]),
  ()=>reject([{...cinema,dimensions_source:null}]),
  ()=>reject([{...cinema,cinema_poster_evidence_url:'http://museum.example/poster'}]),
@@ -124,3 +126,9 @@ else if(process.argv.length===3){
 // DNS local AIC/CMA en échec ; documentation CMA (v4 archivée, v5 depuis le 17/12) :
 // https://openaccess-api.clevelandart.org/ ; source AIC : https://github.com/art-institute-of-chicago/api-data.
 // Aucun nouvel actif décodé, aucun catalogue promu, aucune publication ou dépense. IA suspendue.
+
+// 2026-12-27 16h10 : conditions Corse et cinéma cumulatives, alignées sur index.html.
+// 40 tests synthétiques du code exact exécutés en V8, dont deux cas combinés supplémentaires.
+// Chromium Playwright : page mémoire minimale réussie ; navigation HTTP locale minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de recette V2 ni publique.
+// API AIC : DNS local curl 6 ; quatre notices et URL IIIF inaccessibles via web. Documentation https://api.artic.edu/docs/ accessible.
+// Aucune image réelle validée, aucun catalogue promu, aucun déploiement. IA suspendue.
