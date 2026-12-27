@@ -1,0 +1,66 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-27",
+  "status": "review-only",
+  "records": [
+    {
+      "id": "met-16082",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "50.130.151kk verso",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "title_fr": "Corse, 1904 (extrait d’un carnet de croquis)",
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice du musée, traduction éditoriale française.",
+      "date": "1904",
+      "category": "Corse",
+      "geography": "Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre explicite et panorama côtier montagneux avec inscription Corsica visible sur l’image. Aucun lieu plus précis attribué.",
+      "geography_evidence_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "original_dimensions": "14,9 × 21,9 cm (ordre de la notice, par feuillet)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/16082",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "rights_license": "CC0 — politique Open Access du Met",
+      "rights_evidence": {
+        "notice": "Public Domain ; Download Image",
+        "policy": "https://www.metmuseum.org/policies/image-resources",
+        "terms": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "faq": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources",
+        "checked_at": "2026-12-27",
+        "scope": "Le musée identifie la reproduction comme domaine public et explique sa politique CC0 pour les images de ces œuvres, permettant la réutilisation commerciale, sous réserve des autres droits applicables."
+      },
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "image_verified": false,
+      "image_review": {
+        "checked_at": "2026-12-27",
+        "web_visual_render": true,
+        "description": "Panorama de montagnes et de mer, sur deux pages du carnet ; la reproduction couvre deux feuillets, ne pas déduire le format du panorama des dimensions de la notice.",
+        "local_download": "curl code 6, DNS indisponible",
+        "sha256": null,
+        "note": "Image affichée par le service de consultation web via le lien exact de la notice ; pas de récupération locale des octets ni mesure vérifiée des pixels. Non promouvable."
+      }
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "id": "met-16083",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16083",
+      "accession": "50.130.151ll recto",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image",
+      "reason": "Même panorama sur deux feuillets affiché visuellement pour les deux notices, conserver une seule référence de reproduction. Identité binaire non vérifiée."
+    }
+  ],
+  "tests": {
+    "unit": "Non exécutés : ajout de données préparatoires seulement.",
+    "browser_local": "Non exécuté sur la V2.",
+    "browser_public": "Non exécuté.",
+    "web_source": "Deux notices et deux images institutionnelles consultées et comparées visuellement ; politique CC0 consultée ; API JSON du Met non accessible ; DNS local CMA et Met en échec.",
+    "promotion": "Aucune",
+    "deployment": "Aucun",
+    "ai": "Suspendue"
+  }
+}
