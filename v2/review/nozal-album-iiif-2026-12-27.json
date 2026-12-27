@@ -1,0 +1,153 @@
+{
+  "project": "La Fifoutheque",
+  "checked_at": "2026-12-27",
+  "status": "source documentaire, hors catalogue marchand",
+  "parent": {
+    "institution": "Petit Palais — Paris Musées",
+    "accession": "PPPH00769",
+    "title_fr": "Voyage d'Alexandre Nozal en Corse",
+    "title_original": "Voyage d'Alexandre Nozal en Corse",
+    "artist": "Photographe anonyme",
+    "date": "1903",
+    "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/voyage-d-alexandre-nozal-en-corse",
+    "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+    "license": "CC0",
+    "rights_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/voyage-d-alexandre-nozal-en-corse",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creation_place": "Corse",
+    "album_dimensions_cm": {
+      "width": 26.5,
+      "height": 19.3,
+      "depth": 3.3
+    },
+    "photographs_in_album": 72,
+    "views_reported_by_notice": 59
+  },
+  "policy": {
+    "distinct_works_count": 0,
+    "reason": "Un canvas IIIF représente une vue numérisée et pas nécessairement une photographie autonome. Les dimensions de l'album ne doivent jamais être héritées par les tirages individuels. Vérifier sujet représenté, cadrage, dimensions physiques, droits propres et image avant promotion.",
+    "image_audit": "Lecture du manifeste institutionnel par consultation web ; aucun téléchargement ni décodage binaire. Test local de connexion CMA : curl 6, DNS. Aucun test navigateur ou public."
+  },
+  "views": [
+    {
+      "id": "pm-160053300-001",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_001",
+      "source_label": "AZE_PPPH00769_001",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_001.jpg?itok=q69ZRpza",
+      "declared_pixels": {
+        "width": 2952,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "pm-160053300-002",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_002",
+      "source_label": "AZE_PPPH00769_002",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_002.jpg?itok=RExJXnAl",
+      "declared_pixels": {
+        "width": 2933,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "pm-160053300-003",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_003",
+      "source_label": "AZE_PPPH00769_003",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_003.jpg?itok=QIJQpBlK",
+      "declared_pixels": {
+        "width": 3000,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "pm-160053300-004",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_004",
+      "source_label": "AZE_PPPH00769_004",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_004.jpg?itok=arYsPiZ2",
+      "declared_pixels": {
+        "width": 2945,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "pm-160053300-005",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_005",
+      "source_label": "AZE_PPPH00769_005",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_005.jpg?itok=m6iXmHAP",
+      "declared_pixels": {
+        "width": 3000,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "pm-160053300-006",
+      "canvas_id": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest/canvas/AZE_PPPH00769_006",
+      "source_label": "AZE_PPPH00769_006",
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppph00769_006.jpg?itok=cYodWJxz",
+      "declared_pixels": {
+        "width": 2945,
+        "height": 2160
+      },
+      "rights_status": "CC0 indiqué sur le canvas",
+      "rights_evidence": "https://apicollections.parismusees.paris.fr/iiif/160053300/manifest",
+      "rights_verified": true,
+      "image_verified": false,
+      "dimensions_verified": false,
+      "geography_verified": false,
+      "title_fr_reviewed": false,
+      "original_dimensions": null,
+      "geography": null,
+      "publication_eligible": false
+    }
+  ]
+}
