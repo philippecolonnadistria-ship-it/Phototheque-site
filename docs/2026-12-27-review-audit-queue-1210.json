@@ -1,0 +1,105 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-27",
+  "status": "review-only; no publication",
+  "source_commit": "ede1e23508ffbde59d210dd3d43b6496b046fe70",
+  "sources": [
+    {
+      "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+      "blob": "249ab2e90acf6922956962251a7cf2e975052bfc"
+    },
+    {
+      "path": "v2/review/aic-verification-queue-2026-12-27.json",
+      "blob": "02a9e5ec351887e0a35849b6676fed3db15492c6"
+    },
+    {
+      "path": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "blob": "81f46650761bd77148bd28c6e11f5738ddd9c48d"
+    },
+    {
+      "path": "v2/review/paris-musees-corse-2026-12-26.json",
+      "blob": "bbe0daffcb0df6bd08e43060d69fe7a4f25539a6"
+    },
+    {
+      "path": "v2/review/cma-notices-images-2026-12-26.json",
+      "blob": "31bdb8c747b025a1c0def7b328570329b7c1c355"
+    },
+    {
+      "path": "v2/review/cma-photo-estampe-composite-2026-12-27.json",
+      "blob": "395c0e987e7f0fb0e308f35afe51284c0c5e6ff4"
+    },
+    {
+      "path": "v2/review/cma-seine-venise-2026-12-27.json",
+      "blob": "04aea2be6255c4d967a40610aa9789591933aa1d"
+    },
+    {
+      "path": "v2/review/cma-notices-2026-12-25.json",
+      "blob": "4adff217a3f76b25bef4cfc98f6191bc2b9c46a8"
+    }
+  ],
+  "tests": {
+    "synthetic_js": 7,
+    "node_cli": "not run",
+    "local_browser": "not run",
+    "public_browser": "not run"
+  },
+  "network": "Local CMA DNS error 6; grouped and individual CMA API URLs inaccessible via web; institutional policy and individual notices available.",
+  "counts": {
+    "files": 8,
+    "occurrences": 124,
+    "distinct": 121,
+    "duplicate_occurrences": 3,
+    "documentary": 6,
+    "all_flags": 0,
+    "ready_for_image_audit": 2
+  },
+  "ignored_files": [],
+  "skipped_rows": [
+    {
+      "file": "v2/review/aic-verification-queue-2026-12-27.json",
+      "count": 100
+    }
+  ],
+  "ready_for_image_audit": [
+    {
+      "file": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "index": 0,
+      "id": "pm-160021211",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+      "title_fr": "Ajaccio",
+      "category": "Corse"
+    },
+    {
+      "file": "v2/review/paris-musees-corse-2026-12-26.json",
+      "index": 1,
+      "id": "parismusees-ppd3576",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/maison-a-travers-les-arbres-dit-aussi-maison-a-piana-corse",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-1.jpg?itok=FfqR6Rd4",
+      "title_fr": "Maison à travers les arbres, dit aussi Maison à Piana (Corse)",
+      "category": "Corse"
+    }
+  ],
+  "withheld_conflicts": [
+    {
+      "ids": [
+        "cma-2011.73"
+      ],
+      "conflicts": [
+        "original_dimensions",
+        "geography"
+      ],
+      "blockedByRejection": false
+    },
+    {
+      "ids": [
+        "cma-1958.39"
+      ],
+      "conflicts": [
+        "original_dimensions"
+      ],
+      "blockedByRejection": false
+    }
+  ],
+  "warning": "Flags and URLs do not demonstrate rights or decoded image bytes. This is a partial inventory, not a publication gate."
+}
