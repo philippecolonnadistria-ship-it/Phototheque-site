@@ -28,17 +28,16 @@ function stamp(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d
 
 function specialCollectionOk(r){
   const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
-  const secure=https;
+  const secure=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
-    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+    if(!(r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url)))return false;
   }
   if(/\bcinema\b/.test(category)){
     return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
   }
   return true;
 }
-
 function promote(input,auditInput,minimum=100){
   if(!Number.isSafeInteger(minimum)||minimum<1)throw Error('Seuil invalide');
   const rows=rowsOf(input),audits=rowsOf(auditInput),evidence=new Map(),ids=new Map(),sources=new Map(),images=new Map(),hashes=new Map();
@@ -96,6 +95,8 @@ function selfTest(){
     ['query aliases with identical bytes rejected',()=>{const y={...b,image_url:r.image_url+'?q=75'};return promote([r,y],[a,{...ba,image_url:y.image_url,sha256:a.sha256}],1).accepted.length===0;}],
     ['Corsica creation alone rejected',()=>!promote([{...r,category:'Corse',place_of_creation:'Corse'}],[a],1).ready],
     ['documented Corsica accepted',()=>promote([{...r,category:'Corse',geography:'France — Corse, Ajaccio',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/1'}],[a],1).ready],
+    ['combined Corse and cinema rejects absent cinema evidence',()=>!promote([{...r,category:'Affiches cinéma Corse',geography:'Corse',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/1'}],[a],1).ready],
+    ['combined Corse and cinema accepts both evidence sets',()=>promote([{...r,category:'Affiches cinéma Corse',geography:'Corse',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'https://museum.example/1',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example/1'}],[a],1).ready],
     ['cinema generic size rejected',()=>!promote([{...r,category:'Affiches de cinéma'}],[a],1).ready],
     ['documented cinema accepted',()=>promote([{...r,category:'Affiches cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example/1'}],[a],1).ready],
     ['no audit cannot be promoted',()=>promote([r],[],1).accepted.length===0],
@@ -138,3 +139,9 @@ else if(process.argv.length===5){
 // Lot réel 397858f7eb2a73d5daab39a8f12a5662f157aa57 sans nouvel audit : 0 acceptée(s), 100 rejetée(s) ; motifs {"droits":100,"décodage image":100,"dimensions":93,"auteur / institution / collection":6}.
 // CMA v5 : https://openaccess-api.clevelandart.org/api/docs ; politique : https://www.clevelandart.org/open-access-api.
 // Endpoint CMA groupé inaccessible via web et DNS local en échec. Aucun catalogue promu, aucun déploiement.
+
+// 2026-12-27 16h10 : conditions Corse et cinéma cumulatives, alignées sur index.html.
+// 42 tests synthétiques du code exact exécutés en V8, dont deux cas combinés supplémentaires.
+// Chromium Playwright : page mémoire minimale réussie ; navigation HTTP locale minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de recette V2 ni publique.
+// API AIC : DNS local curl 6 ; quatre notices et URL IIIF inaccessibles via web. Documentation https://api.artic.edu/docs/ accessible.
+// Aucune image réelle validée, aucun catalogue promu, aucun déploiement. IA suspendue.
