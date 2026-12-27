@@ -9,8 +9,16 @@ import {readFileSync} from 'node:fs';
 function inventory(batches) {
   const clean=x=>typeof x==='string'?x.trim():'';
   const notice=x=>{const m=/^https:\/\/([a-z0-9.-]+)(\/[^?#\s]*)?(\?[^#\s]*)?(?:#[^\s]*)?$/i.exec(clean(x));if(!m)return '';const host=m[1].toLowerCase().replace(/^www\./,'');let p=(m[2]||'').replace(/\/+$/,'');if(host==='loc.gov')p=p.replace(/^\/pictures\/item\//,'/item/');if(host==='parismuseescollections.paris.fr')p=p.replace(/^\/[a-z]{2}\/node\//,'/node/');return host+p+(m[3]||'');};
-  const institution=(r)=>{const s=notice(r.source_url);for(const h of ['clevelandart.org','parismuseescollections.paris.fr','artic.edu','loc.gov','metmuseum.org','artsmia.org'])if(s.startsWith(h+'/'))return h;return clean(r.institution).toLowerCase();};
-  const rows=[];for(const [file,input] of Object.entries(batches)){const list=Array.isArray(input)?input:input?.records??input?.candidates;if(!Array.isArray(list))throw Error('Unsupported candidate file: '+file);for(const [index,r] of list.entries()){if(!r||!clean(r.id)||!clean(r.title_original)||!notice(r.source_url))continue;rows.push({file,index,r});}}
+  const institution=r=>{const s=notice(r.source_url);for(const h of ['clevelandart.org','parismuseescollections.paris.fr','artic.edu','loc.gov','metmuseum.org','artsmia.org'])if(s.startsWith(h+'/'))return h;return clean(r.institution).toLowerCase();};
+  const rejected=r=>r.promote===false&&r.review_status==='rejected'||/^(rejected|exclu|excluded|refusé)\b/i.test(clean(r.review_status??r.status));
+  const rows=[], ignoredFiles=[], skippedRows=[];
+  for(const [file,input] of Object.entries(batches)){
+    const list=Array.isArray(input)?input:input?.records??input?.candidates??input?.rows;
+    if(!Array.isArray(list)){ignoredFiles.push({file,reason:'no candidate array'});continue;}
+    let ignored=0;
+    for(const [index,r] of list.entries()){if(!r||!clean(r.id)||!clean(r.title_original)||!notice(r.source_url)){ignored++;continue;}rows.push({file,index,r});}
+    if(ignored)skippedRows.push({file,count:ignored});
+  }
   const parents=rows.map((_,i)=>i);
   const root=i=>{while(parents[i]!==i){parents[i]=parents[parents[i]];i=parents[i];}return i;};
   const keys=new Map();
@@ -20,8 +28,30 @@ function inventory(batches) {
     for(const k of aliases){if(keys.has(k))parents[root(i)]=root(keys.get(k));else keys.set(k,i);}
   }
   const groups=new Map();for(const [i,row] of rows.entries()){const k=root(i);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(row);}
-  const identityGroups=[...groups.values()].map(g=>({ids:[...new Set(g.map(x=>x.r.id))],occurrences:g.map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url??null,rights_verified:r.rights_verified===true,dimensions_verified:r.dimensions_verified===true,title_fr_reviewed:r.title_fr_reviewed===true,image_verified:r.image_verified===true})),conflicts:['title_original','title_fr','original_dimensions','geography','image_url'].filter(k=>new Set(g.map(x=>clean(x.r[k])).filter(Boolean)).size>1)}));
-  return {inputFiles:Object.keys(batches).length,occurrences:rows.length,distinctIdentityGroups:groups.size,duplicateOccurrences:rows.length-groups.size,groupsWithDocumentaryReview:identityGroups.filter(g=>g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed)).length,groupsWithAllFlagsOnSameRecord:identityGroups.filter(g=>g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed&&x.image_verified)).length,duplicates:identityGroups.filter(g=>g.occurrences.length>1)};
+  const documentary=r=>!rejected(r)&&r.rights_verified===true&&r.dimensions_verified===true&&r.title_fr_reviewed===true;
+  const dimensions=r=>[r.original_width_cm,r.original_height_cm].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0)?`${r.original_width_cm}x${r.original_height_cm}:explicit-wh`:clean(r.original_dimensions);
+  const field=(r,k)=>k==='original_dimensions'?dimensions(r):clean(r[k]);
+  const identityGroups=[...groups.values()].map(g=>({
+    ids:[...new Set(g.map(x=>x.r.id))],
+    occurrences:g.map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url??null,rights_verified:r.rights_verified===true,dimensions_verified:r.dimensions_verified===true,title_fr_reviewed:r.title_fr_reviewed===true,image_verified:r.image_verified===true,rejected:rejected(r)})),
+    conflicts:['title_original','title_fr','original_dimensions','geography','image_url'].filter(k=>new Set(g.map(x=>field(x.r,k)).filter(Boolean)).size>1),
+    blockedByRejection:g.some(x=>rejected(x.r)),
+    auditCandidates:g.filter(({r})=>documentary(r)&&notice(r.image_url)&&notice(r.rights_url||r.rights_source)&&notice(r.dimensions_source)&&clean(r.title_fr)&&clean(r.artist)&&clean(r.original_dimensions)).map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url,title_fr:r.title_fr,category:r.category??null}))
+  }));
+  const readyForImageAudit=identityGroups.filter(g=>!g.blockedByRejection&&!g.conflicts.length&&g.auditCandidates.length).map(g=>g.auditCandidates[0]);
+  return {inputFiles:Object.keys(batches).length,ignoredFiles,skippedRows,occurrences:rows.length,distinctIdentityGroups:groups.size,duplicateOccurrences:rows.length-groups.size,groupsWithDocumentaryReview:identityGroups.filter(g=>!g.blockedByRejection&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed)).length,groupsWithAllFlagsOnSameRecord:identityGroups.filter(g=>!g.blockedByRejection&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed&&x.image_verified)).length,readyForImageAudit,withheldConflicts:identityGroups.filter(g=>g.conflicts.length||g.blockedByRejection).map(g=>({ids:g.ids,conflicts:g.conflicts,blockedByRejection:g.blockedByRejection})),duplicates:identityGroups.filter(g=>g.occurrences.length>1)};
+}
+function extraSelfTest(inventory){
+ const r={id:'a',institution:'Cleveland Museum of Art',accession:'X.1',source_url:'https://www.clevelandart.org/art/X.1',title_original:'Original',title_fr:'Titre',artist:'Artiste',original_dimensions:'10 × 20 cm',original_width_cm:10,original_height_cm:20,rights_verified:true,dimensions_verified:true,title_fr_reviewed:true,rights_url:'https://www.clevelandart.org/open-access',dimensions_source:'https://www.clevelandart.org/art/X.1',image_url:'https://example.org/a.jpg'};
+ const test=(ok,msg)=>{if(!ok)throw Error(msg)};
+ test(inventory({a:{rows:[r]}}).readyForImageAudit.length===1,'rows wrapper');
+ test(inventory({a:{rows:[{id:'a',notice:r.source_url}]},b:{summary:1}}).skippedRows[0].count===1,'queue summary not candidate');
+ test(inventory({a:[r],b:[{...r,original_dimensions:'10 x 20 cm (L × H)'}]}).readyForImageAudit.length===1,'explicit identical dimensions');
+ test(inventory({a:[r],b:[{...r,original_height_cm:21}]}).readyForImageAudit.length===0,'real dimensional conflict');
+ test(inventory({a:[r],b:[{...r,review_status:'rejected'}]}).readyForImageAudit.length===0,'rejected alias');
+ test(inventory({a:[{...r,dimensions_source:''}]}).readyForImageAudit.length===0,'missing evidence');
+ test(inventory({a:[r],b:[{...r,image_url:'https://example.org/b.jpg'}]}).readyForImageAudit.length===0,'different image needs review');
+ return 7;
 }
 function selfTest(){
 const r={id:'a',institution:'Cleveland Museum of Art',accession:'X.1',source_url:'https://www.clevelandart.org/art/X.1',title_original:'Original',title_fr:'Titre',image_url:'https://example.org/a.jpg'};
@@ -35,8 +65,12 @@ test(inventory({a:[{id:'audit-only'}]}).occurrences===0,'not a candidate');
 return 6;
 }
 export {inventory,selfTest};
-const paths=process.argv.slice(2);if(paths[0]==='--self-test'){console.log(selfTest()+' tests synthétiques réussis');}else if(paths.length){console.log(JSON.stringify(inventory(Object.fromEntries(paths.map(p=>[p,JSON.parse(readFileSync(p,'utf8'))]))),null,2));}
+const paths=process.argv.slice(2);if(paths[0]==='--self-test'){console.log((selfTest()+extraSelfTest(inventory))+' tests synthétiques réussis');}else if(paths.length){console.log(JSON.stringify(inventory(Object.fromEntries(paths.map(p=>[p,JSON.parse(readFileSync(p,'utf8'))]))),null,2));}
 
 // Résultat constaté sur les cinq fichiers suivants (aucune promotion) :
 // ["v2/review/aic-100-crosschecked-2026-12-22.json","v2/review/cma-notices-2026-12-24.json","v2/review/cma-landscapes-2026-12-24-batch02.json","v2/review/paris-musees-loc-2026-12-24.json","v2/review/paris-musees-corse-et-cinema-2026-12-24.json"]
 // {"inputFiles":5,"occurrences":119,"distinctIdentityGroups":115,"duplicateOccurrences":4,"groupsWithDocumentaryReview":9,"groupsWithAllFlagsOnSameRecord":0,"duplicates":[{"ids":["cma-accession-1960.81"],"occurrences":2,"conflicts":[]},{"ids":["pm-PPD3577","pm-231618"],"occurrences":2,"conflicts":["original_dimensions","geography","image_url"]},{"ids":["pm-PPD3576","pm-231617"],"occurrences":2,"conflicts":["original_dimensions","geography"]},{"ids":["loc-2007676113"],"occurrences":2,"conflicts":[]}]}
+
+// 2026-12-27 : wrappers rows, compteurs de lignes ignorées, blocage des alias rejetés,
+// rapprochement des dimensions numériques explicitement orientées, file d'audit sans conflit.
+// 7 assertions nouvelles exécutées dans un moteur JS ; ni CLI Node ni navigateur V2 testé.
