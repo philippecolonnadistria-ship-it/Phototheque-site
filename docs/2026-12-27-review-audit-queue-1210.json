@@ -40,10 +40,10 @@
   "tests": {
     "synthetic_js": 7,
     "node_cli": "not run",
-    "local_browser": "not run",
+    "local_browser": "Chromium minimal data URL timeout, exit 124; actual V2 not tested",
     "public_browser": "not run"
   },
-  "network": "Local CMA DNS error 6; grouped and individual CMA API URLs inaccessible via web; institutional policy and individual notices available.",
+  "network": "Local CMA DNS error 6; grouped and individual CMA API URLs inaccessible via web; institutional policy and individual notices available.; direct Paris Musées Ajaccio JPEG also failed local DNS (curl 6).",
   "counts": {
     "files": 8,
     "occurrences": 124,
@@ -101,5 +101,23 @@
       "blockedByRejection": false
     }
   ],
-  "warning": "Flags and URLs do not demonstrate rights or decoded image bytes. This is a partial inventory, not a publication gate."
+  "warning": "Flags and URLs do not demonstrate rights or decoded image bytes. This is a partial inventory, not a publication gate.",
+  "verified_commits": [
+    {
+      "sha": "ede1e23508ffbde59d210dd3d43b6496b046fe70",
+      "push_workflow_runs": 0
+    },
+    {
+      "sha": "793892d0b9a6f39f7b3e32805f9dafabe029dc56",
+      "push_workflow_runs": 0
+    }
+  ],
+  "source_recheck": [
+    "https://www.clevelandart.org/open-access",
+    "https://openaccess-api.clevelandart.org/api/docs",
+    "https://www.clevelandart.org/art/135382",
+    "https://parismuseescollections.paris.fr/en/node/231618",
+    "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio"
+  ],
+  "publication": "none; only independent branch updated; Render untouched; AI suspended"
 }
