@@ -56,6 +56,8 @@ function promote(input,auditInput,minimum=100){
     const why=[];
     if(!nonempty(r.id)||r.id!==r.id.trim()||ids.get(r.id)!==1)why.push('identifiant');
     if(!nonempty(r.title_fr)||r.title_fr_reviewed!==true||!nonempty(r.title_original))why.push('titre');
+    // Même exigence que validatedRecords dans index.html : aucune fiche anonyme sans mention explicite.
+    if(!nonempty(r.artist)||!nonempty(r.institution)||!nonempty(r.category))why.push('auteur / institution / collection');
     if(!https(r.source_url)||sources.get(canonical(r.source_url))!==1)why.push('notice');
     if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
     if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
@@ -71,7 +73,7 @@ function promote(input,auditInput,minimum=100){
 }
 
 function selfTest(){
-  const r={id:'a',title_fr:'Titre',title_fr_reviewed:true,title_original:'Title',rights_verified:true,rights_url:'https://museum.example/rights',source_url:'https://museum.example/1',original_dimensions:'10 × 20 cm',dimensions_verified:true,image_url:'https://museum.example/1.jpg'};
+  const r={id:'a',title_fr:'Titre',title_fr_reviewed:true,title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',rights_verified:true,rights_url:'https://museum.example/rights',source_url:'https://museum.example/1',original_dimensions:'10 × 20 cm',dimensions_verified:true,image_url:'https://museum.example/1.jpg'};
   const a={id:'a',image_url:r.image_url,ok:true,width:843,height:600,bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T12:00:00Z'};
   const b={...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'};
   const ba={...a,id:'b',image_url:b.image_url,sha256:'b'.repeat(64)};
@@ -102,7 +104,9 @@ function selfTest(){
     ['non-Corsican geography rejects HTTP evidence',()=>!promote([{...r,geography:'Normandie',geography_verified:true,geography_evidence:'Notice',geography_evidence_url:'http://museum.example/notice'}],[a],1).ready],
     ['notice aliases with host case rejected',()=>promote([r,{...b,source_url:'https://MUSEUM.example/1/?ref=x'}],[a,ba],1).accepted.length===0],
     ['cinema rejects noncanonical port evidence',()=>!promote([{...r,category:'Affiches cinéma',cinema_poster_verified:true,cinema_poster_evidence_url:'https://museum.example/1',dimensions_source:'https://museum.example:443/1'}],[a],1).ready],
-    ['notice whitespace rejected',()=>!promote([{...r,source_url:'https://museum.example/with space'}],[a],1).ready]
+    ['notice whitespace rejected',()=>!promote([{...r,source_url:'https://museum.example/with space'}],[a],1).ready],
+    ...['artist','institution','category'].flatMap(field=>[undefined,'','  ',42].map(value=>['missing or invalid '+field+' '+String(value),()=>!promote([{...r,[field]:value}],[a],1).ready])),
+    ['explicit unknown artist accepted',()=>promote([{...r,artist:'Auteur non identifié'}],[a],1).ready]
   ];
   for(const [name,fn] of cases)if(!fn())throw Error('FAIL '+name);
   return cases.length;
@@ -128,3 +132,9 @@ else if(process.argv.length===5){
 // 2026-12-26 : 8 cas synthétiques du nouveau prédicat testés isolément sous Node 22 et Chromium 144 (page mémoire). Pas de recette de la boutique ni de test HTTP : localhost bloqué ERR_BLOCKED_BY_ADMINISTRATOR. Pas de nouvel audit institutionnel.
 
 // 2026-12-26 22h10 : aligne promotion, paquet et navigateur sur les URL de preuve géographique et la canonicalisation des notices. 27 assertions synthétiques sur les fonctions exactes en moteur JS, hors CLI et navigateur. API CMA v5 et politique CC0 consultées (https://openaccess-api.clevelandart.org/api/docs, https://www.clevelandart.org/open-access) ; endpoint groupé non accessible via web, DNS local curl 6. Chromium minimal expiré (124), aucun test navigateur V2 ou public. Aucune promotion de candidat ni publication.
+
+// 2026-12-27 : promotion alignée sur le contrôle navigateur des champs auteur, institution et collection.
+// 40 assertions synthétiques sur les fonctions exactes en moteur JS, hors CLI et navigateur.
+// Lot réel 397858f7eb2a73d5daab39a8f12a5662f157aa57 sans nouvel audit : 0 acceptée(s), 100 rejetée(s) ; motifs {"droits":100,"décodage image":100,"dimensions":93,"auteur / institution / collection":6}.
+// CMA v5 : https://openaccess-api.clevelandart.org/api/docs ; politique : https://www.clevelandart.org/open-access-api.
+// Endpoint CMA groupé inaccessible via web et DNS local en échec. Aucun catalogue promu, aucun déploiement.
