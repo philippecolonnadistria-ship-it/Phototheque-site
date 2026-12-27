@@ -36,6 +36,16 @@ https://openaccess-api.clevelandart.org/ accessible; API v5 dated
 2026-12-17, compatibility must be checked before live ingestion.
 No real image or rights validation, no catalogue promotion or deployment.
 IA suspended.
+
+2026-12-27: synthetic smoke fixtures repaired after the production gate
+made institution mandatory; added explicit empty-institution and empty-artist
+rejection scenarios. Ten assertions against the exact validation code in
+V8 using equivalent synthetic rows passed (HTML blob 2bb62ec8a4271b4fa4a8e5499463d986c563c0a4).
+Minimal Chromium 144.0.7559.96 title check passed; full revised smoke not
+executed, no public browser test. CMA policy verified at
+https://www.clevelandart.org/open-access-api ; local API DNS failed (curl 6)
+and direct API web request unavailable. No real catalogue promotion,
+deployment or payment. IA suspended.
 """
 import functools
 import json
@@ -51,7 +61,7 @@ SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="50"><rect widt
 
 def run():
     rows = [dict(id=str(i), title_fr=f'Épreuve {i:03d}', title_original=f'Fixture {i:03d}',
-                 artist='Test local', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True,
+                 artist='Test local', institution='Musée fictif — test uniquement', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True,
                  original_dimensions='30 × 40 cm', source_url=f'https://fixture.invalid/notice/{i}', rights_url='https://fixture.invalid/rights',
                  image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50,
                  image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'),
@@ -79,6 +89,15 @@ def run():
                      category='Corse', geography='Corse', geography_verified=True, geography_evidence='Fixture sans lien',
                      source_url='https://fixture.invalid/notice/103', image_url='https://fixture.invalid/103.svg',
                      image_audit=dict(bytes=100, sha256=f'{103:064x}', checked_at='2026-12-23T09:00:00Z')))
+    # A missing institutional identity must not count towards the minimum.
+    rows.append(dict(rows[1], id='no-institution', title_fr='Institution absente',
+                     institution='', source_url='https://fixture.invalid/notice/104',
+                     image_url='https://fixture.invalid/104.svg',
+                     image_audit=dict(bytes=100, sha256=f'{104:064x}', checked_at='2026-12-23T09:00:00Z')))
+    rows.append(dict(rows[1], id='no-artist', title_fr='Auteur absent',
+                     artist='', source_url='https://fixture.invalid/notice/105',
+                     image_url='https://fixture.invalid/105.svg',
+                     image_audit=dict(bytes=100, sha256=f'{105:064x}', checked_at='2026-12-23T09:00:00Z')))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -140,7 +159,7 @@ def run():
                     page.locator('#next').click()
                 expect(page.locator('article')).to_have_count(5)
                 expect(page.locator('#next')).to_be_disabled()
-                for rejected in ('interdite', 'cinema sans preuve', 'corse sans preuve'):
+                for rejected in ('interdite', 'cinema sans preuve', 'corse sans preuve', 'institution absente', 'auteur absent'):
                     page.locator('#q').fill(rejected)
                     expect(page.locator('article')).to_have_count(0)
                 page.locator('#q').fill('')
