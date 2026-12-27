@@ -669,6 +669,16 @@
         "ordinary_fr_term_expired": true,
         "legal_source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
         "scope": "Indice biographique et calcul du délai patrimonial ordinaire en France (article L123-1), sous réserve de l’identité et de l’attribution de tous les coauteurs, règles particulières, droits moraux, droits de tiers et droits sur la reproduction. Ne constitue pas une validation commerciale de la fiche ou du fichier image."
+      },
+      "secondary_dimensions_evidence_2026_12_27": {
+        "dimensions": "25,8 × 38 cm",
+        "sources": [
+          "https://www.topartprint.com/artists/Hokusai/art-print/20574/Togetsu-Bridge-at-Arashiyama-in-Yamashiro-Province.php",
+          "https://linkedculture.org/object/artic/3652"
+        ],
+        "accession_match": "Identifiant 3652 confirmé par LinkedCulture ; dimensions issues uniquement du revendeur, non validées",
+        "consulted": "2026-12-27",
+        "scope": "Piste documentaire secondaire ; ne pas recopier dans dimensions originales validées sans notice institutionnelle exacte."
       }
     },
     {
@@ -857,6 +867,16 @@
         "ordinary_fr_term_expired": true,
         "legal_source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
         "scope": "Indice biographique et calcul du délai patrimonial ordinaire en France (article L123-1), sous réserve de l’identité et de l’attribution de tous les coauteurs, règles particulières, droits moraux, droits de tiers et droits sur la reproduction. Ne constitue pas une validation commerciale de la fiche ou du fichier image."
+      },
+      "secondary_dimensions_evidence_2026_12_27": {
+        "dimensions": "21,3 × 18,5 cm ; montage 45,8 × 35,6 cm",
+        "sources": [
+          "https://secondhang.art/art/self-portrait-as-a-fisherman-katsushika-hokusai",
+          "https://ukiyo-e.org/image/aic/69121_1159733"
+        ],
+        "accession_match": "1954.625 indiqué par Ukiyo-e.org ; largeur 18,43 cm dans cette seconde source, à réconcilier",
+        "consulted": "2026-12-27",
+        "scope": "Piste documentaire secondaire ; ne pas recopier dans dimensions originales validées sans notice institutionnelle exacte."
       }
     },
     {
@@ -1075,6 +1095,16 @@
         "ordinary_fr_term_expired": true,
         "legal_source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
         "scope": "Indice biographique et calcul du délai patrimonial ordinaire en France (article L123-1), sous réserve de l’identité et de l’attribution de tous les coauteurs, règles particulières, droits moraux, droits de tiers et droits sur la reproduction. Ne constitue pas une validation commerciale de la fiche ou du fichier image."
+      },
+      "secondary_dimensions_evidence_2026_12_27": {
+        "dimensions": "Approx. 38,2 × 25,4 cm ; montage 71,2 × 50,8 cm",
+        "sources": [
+          "https://publicark.com/art/katsushika-hokusai/katsushika-hokusai-ono-falls-on-the-kisokaid-road-kisokaid-ono-no-bakufu-from-the-series-tour-of-th-aic-25183",
+          "https://wallandwick.com/art/aic-25183"
+        ],
+        "accession_match": "1925.3389 indiqué par PublicArk",
+        "consulted": "2026-12-27",
+        "scope": "Piste documentaire secondaire ; ne pas recopier dans dimensions originales validées sans notice institutionnelle exacte."
       }
     },
     {
@@ -4219,5 +4249,16 @@
     "hosting": "Cloudflare Pages Free : requêtes statiques gratuites et illimitées, 20 000 fichiers maximum par site, 25 MiB par fichier, 500 builds mensuels. Ne pas activer Functions ni stockage facturable. https://developers.cloudflare.com/pages/platform/limits/ ; https://developers.cloudflare.com/pages/functions/pricing/ ; aucun déploiement.",
     "tests": "Contrôles structurels uniquement ; aucun test navigateur ou unitaire de la boutique durant cette intervention.",
     "promotion": "Aucune."
+  },
+  "secondary_dimension_review_2026_12_27": {
+    "checked": 3,
+    "official_records_unavailable": [
+      3652,
+      81212,
+      57271,
+      25183
+    ],
+    "source": "https://api.artic.edu/docs/",
+    "scope": "Aucun changement des indicateurs de droits, images ou dimensions. Les dimensions secondaires sont des pistes à confirmer."
   }
 }
