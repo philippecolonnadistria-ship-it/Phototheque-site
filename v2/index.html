@@ -100,7 +100,7 @@ function specialCollectionOk(r){
   const secure=v=>typeof v==='string'&&!/[\s\\]/.test(v)&&/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$/i.test(v);
   const category=norm(r.category);
   if(/\b(corse|corsica)\b/.test(category)){
-    return r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url);
+    if(!(r.geography_verified===true&&/\b(corse|corsica)\b/.test(norm(r.geography))&&typeof r.geography_evidence==='string'&&!!r.geography_evidence.trim()&&secure(r.geography_evidence_url)))return false;
   }
   if(/\bcinema\b/.test(category)){
     return r.cinema_poster_verified===true&&secure(r.cinema_poster_evidence_url)&&r.dimensions_verified===true&&secure(r.dimensions_source)&&typeof r.original_dimensions==='string'&&!!r.original_dimensions.trim();
@@ -180,3 +180,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-26 : contrôle des dimensions intrinsèques de l’aperçu au chargement, à la restauration du panier et à la simulation de commande. Un aperçu de dimensions différentes de l’audit est refusé, sans prétendre détecter un changement de contenu de mêmes dimensions. 8/8 assertions V8 sur la fonction exacte, données synthétiques, et 5 remplacements contrôlés. Chromium minimal : expiration (124), aucun test navigateur V2 ou public. DNS CMA : curl 6; endpoint CMA direct non accessible via web, politique CC0 consultée https://www.clevelandart.org/open-access-api. Aucun catalogue promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
 
 <!-- 2026-12-27 : validation de la notice renforcée : auteur (mention explicite si non identifié), institution et collection obligatoires et non vides. 15/15 assertions unitaires V8 sur le code exact, données synthétiques non enregistrées : notice complète, champs absents/vides/non textuels, doublons et droits non validés. Chromium minimal : expiration (124), aucun test navigateur V2 ou public. Accès DNS local AIC en échec; endpoint AIC et page de licence inaccessibles via web; documentation https://api.artic.edu/docs/ accessible. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
+
+<!-- 2026-12-27 : contrôle cumulatif Corse et cinéma lorsque la catégorie mentionne les deux ; fixtures de la suite catalogue actualisées (auteur, institution, catégorie). 40/40 assertions exécutées dans V8 sur le code exact extrait du HTML et données synthétiques ; le cas combiné sans preuve cinéma échouait avant correction. CLI Node et recette navigateur complète non exécutés. API CMA v5 : documentation https://openaccess-api.clevelandart.org/api/docs accessible ; requête directe web inaccessible, DNS local curl (6). Aucune validation réelle d'image, aucune promotion, aucun déploiement. IA suspendue. -->

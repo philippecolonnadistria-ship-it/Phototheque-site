@@ -9,7 +9,7 @@ const start=html.indexOf('function specialCollectionOk('),end=html.indexOf('func
 assert.ok(start>=0&&end>start,'Catalogue gate not found');
 const {validate,minimum}=new Function(html.slice(start,end)+';return {validate:validatedRecords,minimum:meetsInitialCatalogueMinimum}')();
 function runChecks(validate,minimum,check){
-const row=i=>({id:String(i),title_fr:"Titre fictif",title_original:"Fixture",title_fr_reviewed:true,rights_verified:true,image_verified:true,dimensions_verified:true,original_dimensions:"10 × 20 cm",source_url:"https://museum.example/art/"+i,rights_url:"https://museum.example/rights",image_url:"https://museum.example/image/"+i+".jpg",preview_width:800,preview_height:600,image_audit:{bytes:1000,sha256:i.toString(16).padStart(64,"0"),checked_at:"2026-12-26T09:00:00Z"}});
+const row=i=>({id:String(i),title_fr:"Titre fictif",title_original:"Fixture",artist:"Auteur fictif",institution:"Musée fictif",category:"Peinture",title_fr_reviewed:true,rights_verified:true,image_verified:true,dimensions_verified:true,original_dimensions:"10 × 20 cm",source_url:"https://museum.example/art/"+i,rights_url:"https://museum.example/rights",image_url:"https://museum.example/image/"+i+".jpg",preview_width:800,preview_height:600,image_audit:{bytes:1000,sha256:i.toString(16).padStart(64,"0"),checked_at:"2026-12-26T09:00:00Z"}});
 const a=row(1),b=row(2),geo={geography:"Corse — Ajaccio",geography_verified:true,geography_evidence:"Notice explicite",geography_evidence_url:a.source_url};
 const cinema={category:"Affiches de cinéma",cinema_poster_verified:true,cinema_poster_evidence_url:a.source_url,dimensions_source:a.source_url};
 const cases=[
@@ -35,6 +35,12 @@ const cases=[
 ["cinema no dimensions source",[{...a,...cinema,dimensions_source:undefined}],0],
 ["cinema unsafe link",[{...a,...cinema,cinema_poster_evidence_url:"https://user:pass@museum.example/art/1"}],0],
 ["cinema documented",[{...a,...cinema}],1],
+["mixed Corse cinema without poster evidence",[{...a,...geo,category:"Corse — Affiches de cinéma"}],0],
+["mixed Corse cinema without geography",[{...a,...cinema,category:"Corse — Affiches de cinéma"}],0],
+["mixed Corse cinema both documented",[{...a,...geo,...cinema,category:"Corse — Affiches de cinéma"}],1],
+["missing artist",[{...a,artist:""}],0],
+["missing institution",[{...a,institution:""}],0],
+["missing category",[{...a,category:""}],0],
 ["different proxy assets",[{...a,image_url:"https://museum.example/_next/image?q=75&url=a.jpg"},{...b,image_url:"https://museum.example/_next/image?q=75&url=b.jpg"}],2],
 ["same proxy asset",[{...a,image_url:"https://museum.example/_next/image?q=75&url=a.jpg"},{...b,image_url:"https://museum.example/_next/image?q=75&url=a.jpg#detail"}],0],
 ["100 unique",Array.from({length:100},(_,i)=>row(i+1)),100]];
@@ -45,3 +51,5 @@ check("100 accepted",()=>minimum(validate(Array.from({length:100},(_,i)=>row(i+1
 }
 runChecks(validate,minimum,(name,fn)=>test(name,()=>assert.ok(fn())));
 // 2026-12-26 : 34/34 assertions sur fonctions extraites du HTML exact et fixtures synthétiques dans moteur V8. CLI Node et navigateur non exécutés. Aucun catalogue réel promu.
+
+// 2026-12-27 : 40/40 assertions V8 sur fonctions exactes et fixtures de cette suite ; CLI Node et navigateur non exécutés.
