@@ -122,11 +122,12 @@ function validatedRecords(data){
 }
 function meetsInitialCatalogueMinimum(rows){return Array.isArray(rows)&&rows.length>=100;}
 function represented(r){return r.geography_verified===true&&typeof r.geography_evidence==='string'&&r.geography_evidence.trim()&&typeof r.geography==='string'?r.geography.trim():''}
-function safeLink(parent,label,url){try{const u=new URL(url);if(u.protocol!=='https:')return;const a=document.createElement('a');a.textContent=label;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';parent.append(a)}catch{}}
+function safeLink(parent,label,url){try{if(typeof url!=='string'||/[\s\\]/.test(url))return;const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password||!u.hostname.includes('.'))return;const a=document.createElement('a');a.textContent=label;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';parent.append(a)}catch{}}
 function provenance(r){
   const div=document.createElement('div');div.className='provenance';
   const line=(label,value)=>{if(typeof value!=='string'||!value.trim())return;const p=document.createElement('p');p.textContent=label+': '+value.trim();div.append(p)};
-  line('Titre source',r.title_original);
+  line('Titre de la notice source',r.title_original);
+  line('Langue et statut du titre',r.title_original_note||'Titre repris de la notice institutionnelle ; sa langue peut différer de celle de création. Le titre français est éditorial.');
   line('Date de création',r.date||r.date_display);
   line('Collection institutionnelle',r.institution);
   line('Numéro d’inventaire',r.accession||r.accession_number);
@@ -135,6 +136,8 @@ function provenance(r){
   if(Number.isSafeInteger(r.preview_width)&&Number.isSafeInteger(r.preview_height))line('Aperçu numérique',r.preview_width+' × '+r.preview_height+' px — non destiné à la production');
   safeLink(div,'Notice institutionnelle',r.source_url);
   safeLink(div,'Droits de reproduction',r.rights_url||r.rights_source);
+  if(r.dimensions_verified===true)safeLink(div,'Justificatif des dimensions originales',r.dimensions_source);
+  if(r.cinema_poster_verified===true)safeLink(div,'Justificatif de l’affiche de cinéma',r.cinema_poster_evidence_url);
   if(place)safeLink(div,'Justificatif géographique',r.geography_evidence_url);
   return div;
 }
@@ -184,3 +187,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-27 : contrôle cumulatif Corse et cinéma lorsque la catégorie mentionne les deux ; fixtures de la suite catalogue actualisées (auteur, institution, catégorie). 40/40 assertions exécutées dans V8 sur le code exact extrait du HTML et données synthétiques ; le cas combiné sans preuve cinéma échouait avant correction. CLI Node et recette navigateur complète non exécutés. API CMA v5 : documentation https://openaccess-api.clevelandart.org/api/docs accessible ; requête directe web inaccessible, DNS local curl (6). Aucune validation réelle d'image, aucune promotion, aucun déploiement. IA suspendue. -->
 
 <!-- 2026-12-27 22h10 : le configurateur du format original accepte désormais les collections combinées (cinéma + Corse) si toutes les preuves sont présentes ; exige explicitement la preuve cinéma et appelle le même prédicat que la validation du catalogue. 11 cas synthétiques sur le prédicat recopié, contrôle statique de son insertion, sans test navigateur V2. Chromium minimal : ERR_BLOCKED_BY_ADMINISTRATOR ; API CMA locale : DNS curl 6. Politique CC0 : https://www.clevelandart.org/open-access ; documentation API v5 : https://openaccess-api.clevelandart.org/api/docs. Aucun catalogue promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
+
+<!-- 2026-12-27 : provenance : distinction explicite entre titre source et titre français éditorial ; liens justificatifs dimensions et affiches cinéma lorsqu'ils existent et sont validés ; refus de liens à identifiants, espaces, hôtes locaux ou protocoles non HTTPS. 13/13 assertions V8 sur fonctions exactes, DOM et URL simulés, sans navigateur. Chromium minimal : expiration (124), CMA DNS curl 6 et API directe web inaccessible ; politique CC0 officielle https://www.clevelandart.org/open-access-api consultée, API v5 https://openaccess-api.clevelandart.org/api/docs, documentation AIC https://api.artic.edu/docs/ accessible, pages de licence AIC non accessibles. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
