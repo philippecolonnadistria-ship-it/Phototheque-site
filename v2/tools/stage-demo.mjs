@@ -25,7 +25,7 @@ function prepareCatalogue(rows,minimum=100){
   const imageKey=x=>url(x)?x.split('#')[0]:'';
   const ids=new Set(),sources=new Set(),images=new Set(),hashes=new Set();
   return rows.map(r=>{
-    if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
+    if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.artist)||!str(r.institution)||!str(r.category)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
     const a=r.image_audit;
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
     if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)||!url(r.geography_evidence_url)))throw Error('Lieu non documenté');
@@ -38,7 +38,7 @@ function prepareCatalogue(rows,minimum=100){
   });
 }
 function selfTest(){
- const r={id:'a',title_fr:'Titre',title_original:'Title',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
+ const r={id:'a',title_fr:'Titre',title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
  const reject=(rows,n=1)=>{try{prepareCatalogue(rows,n);return false}catch{return true}};
  const cases=[
  ()=>{const fields={accession:'1930.2',date:'1900',geography:'Corse',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/evidence'};const out=prepareCatalogue([{...r,...fields}],1)[0];return Object.entries(fields).every(([k,v])=>out[k]===v)},
@@ -72,6 +72,7 @@ function selfTest(){
  ()=>reject([{...cinema,dimensions_source:'https://museum.example:443/dimensions'}]),
  ()=>reject([{...r,source_url:'https://museum.example/with space'}])
  );
+ cases.push(...['artist','institution','category'].flatMap(field=>[undefined,'','  ',42].map(value=>()=>reject([{...r,[field]:value}]))));
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
 }
 export {prepareCatalogue};
@@ -114,3 +115,12 @@ else if(process.argv.length===3){
 // Ni CLI Node complète, ni navigateur local/public testés sur cette modification.
 // API AIC : DNS local en échec, URL directe inaccessible via web ; documentation https://api.artic.edu/docs/ accessible.
 // Catalogue validé absent, aucun déploiement, aucune dépense, IA suspendue.
+
+// 2026-12-27 : le paquet refuse désormais les fiches sans auteur explicite,
+// institution ou collection, comme la promotion et validatedRecords dans index.html.
+// 38 tests synthétiques du code exact dans moteur JS, plus comparaison inter-portes :
+// 100/100 fiches fictives acceptées et 12 cas invalides rejetés des deux côtés.
+// Ni CLI Node complète, ni navigateur V2/public exécutés. Chromium minimal : timeout 10 s.
+// DNS local AIC/CMA en échec ; documentation CMA (v4 archivée, v5 depuis le 17/12) :
+// https://openaccess-api.clevelandart.org/ ; source AIC : https://github.com/art-institute-of-chicago/api-data.
+// Aucun nouvel actif décodé, aucun catalogue promu, aucune publication ou dépense. IA suspendue.
