@@ -11,11 +11,11 @@
       "date": "1913",
       "death_year": 1939,
       "source_url": "https://www.clevelandart.org/art/2011.73",
-      "original_dimensions": "53,3 × 63,5 cm (hauteur × largeur, sans cadre)",
+      "original_dimensions": "53,3 × 63,5 cm (hors cadre, hauteur × largeur)",
       "category": "Paysages",
-      "geography": "France — Normandie — Gisors",
+      "geography": "France — Gisors, Normandie",
       "geography_evidence": "La notice identifie explicitement le canal de Gisors, en Normandie, sur l’Epte.",
-      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DE0FF40200DD065E922064A88950A2AAB9B83FCF670D702A95DDBB0322C71145A%26s%3D24247294%26se%3D116628280%26v%3D2%26f%3D2011.73det01_o5.jpg&w=640",
+      "image_url": null,
       "visual_note": "Canal et reflets d’automne. Le nom du fichier contient det01 : possibilité d’une vue de détail, à confirmer avant choix de l’aperçu.",
       "id": "cma-2011.73",
       "institution": "Cleveland Museum of Art",
@@ -34,7 +34,19 @@
       "web_visual_reviewed": true,
       "api_url": "https://openaccess-api.clevelandart.org/api/artworks/2011.73",
       "api_status": "Inaccessible lors de cette exécution ; pas de réponse JSON contrôlée.",
-      "image_check_note": "Lien image de la notice ouvert et rendu visuellement par l'outil web le 26/12/2026. URL de présentation du musée, non garantie stable. Pas de téléchargement local, empreinte, décodage local ni fichier de production. Ne pas promouvoir automatiquement."
+      "image_check_note": "Lien image de la notice ouvert et rendu visuellement par l'outil web le 26/12/2026. URL de présentation du musée, non garantie stable. Pas de téléchargement local, empreinte, décodage local ni fichier de production. Ne pas promouvoir automatiquement.",
+      "metadata_reconciliation_2026_12_27": {
+        "checked_at": "2026-12-27",
+        "previous_dimensions": "53,3 × 63,5 cm (hauteur × largeur, sans cadre)",
+        "previous_geography": "France — Normandie — Gisors",
+        "source_notice": "https://www.clevelandart.org/art/2011.73",
+        "source_print": "https://www.clevelandart.org/print/art/2011.73",
+        "print_page_image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DBB11DBB46156C43E558BFFF52BCDC2A00F555B94F14088C9BCFD738C675136E3%26s%3D24247294%26se%3D116628280%26v%3D2%26f%3D2011.73det01_o2.jpg&w=3840",
+        "web_rendered": true,
+        "local_download_verified": false,
+        "note": "Vue rendue par le lecteur web depuis la fiche imprimable du musée ; le suffixe det01 demeure ambigu. Aucun aperçu de production accepté."
+      },
+      "review_image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DE0FF40200DD065E922064A88950A2AAB9B83FCF670D702A95DDBB0322C71145A%26s%3D24247294%26se%3D116628280%26v%3D2%26f%3D2011.73det01_o5.jpg&w=640"
     },
     {
       "accession": "1958.39",
@@ -44,7 +56,7 @@
       "date": "vers 1868–1873",
       "death_year": 1926,
       "source_url": "https://www.clevelandart.org/art/135382",
-      "original_dimensions": "99 × 79,8 cm (hauteur × largeur, sans cadre)",
+      "original_dimensions": "99 × 79,8 cm (hors cadre, hauteur × largeur)",
       "category": "Portraits",
       "geography": "France — Argenteuil",
       "geography_evidence": "La notice situe Camille Monet devant les portes-fenêtres de leur maison à Argenteuil.",
@@ -55,9 +67,9 @@
       "title_original_note": "Titre principal de la notice ; pas nécessairement titre dans la langue de création.",
       "title_fr_reviewed": true,
       "dimensions_verified": true,
-      "dimensions_source": "https://www.clevelandart.org/art/135382",
+      "dimensions_source": "https://www.clevelandart.org/art/1958.39",
       "geography_verified": true,
-      "geography_evidence_url": "https://www.clevelandart.org/art/135382",
+      "geography_evidence_url": "https://www.clevelandart.org/art/1958.39",
       "rights_url": "https://www.clevelandart.org/open-access",
       "rights_source": "https://www.clevelandart.org/art/135382",
       "rights_verified": false,
@@ -67,7 +79,18 @@
       "web_visual_reviewed": true,
       "api_url": "https://openaccess-api.clevelandart.org/api/artworks/1958.39",
       "api_status": "Inaccessible lors de cette exécution ; pas de réponse JSON contrôlée.",
-      "image_check_note": "Lien image de la notice ouvert et rendu visuellement par l'outil web le 26/12/2026. URL de présentation du musée, non garantie stable. Pas de téléchargement local, empreinte, décodage local ni fichier de production. Ne pas promouvoir automatiquement."
+      "image_check_note": "Lien image de la notice ouvert et rendu visuellement par l'outil web le 26/12/2026. URL de présentation du musée, non garantie stable. Pas de téléchargement local, empreinte, décodage local ni fichier de production. Ne pas promouvoir automatiquement.",
+      "metadata_reconciliation_2026_12_27": {
+        "checked_at": "2026-12-27",
+        "previous_dimensions": "99 × 79,8 cm (hauteur × largeur, sans cadre)",
+        "previous_geography": "France — Argenteuil",
+        "source_notice": "https://www.clevelandart.org/art/1958.39",
+        "source_print": "https://www.clevelandart.org/print/art/1958.39",
+        "print_page_image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D1F876D26E93F71EEA647DA71176E8EE2D403ED0725741162A532AE42936646EC%26s%3D24247294%26se%3D116628280%26v%3D0%26f%3D1958.39_o2.jpg&w=3840",
+        "web_rendered": true,
+        "local_download_verified": false,
+        "note": "Vue de la fiche imprimable rendue dans le lecteur web, cohérente avec l'aperçu ; tentative de téléchargement local échouée. 3840 est une largeur demandée, pas mesurée."
+      }
     },
     {
       "accession": "2019.18",
@@ -108,5 +131,28 @@
     "API CMA v5 : https://openaccess-api.clevelandart.org/api/docs ; filtre cc0=1, limite maximale 1000, ne pas utiliser cc0=false pour sélectionner le domaine public.",
     "Réseau local : résolution DNS CMA échouée. Requêtes web API groupées et individuelles non accessibles. Test de lancement Chromium local sur page minimale : aucun DOM obtenu dans le délai de 12 secondes, donc aucun test V2 réussi. Tests unitaires et publics : non exécutés.",
     "Aucune publication, aucune transaction, IA suspendue. Le fichier est volontairement hors catalogue publié."
-  ]
+  ],
+  "reconciliation_2026_12_27": {
+    "source": "https://www.clevelandart.org/open-access",
+    "api_docs": "https://openaccess-api.clevelandart.org/api/docs",
+    "checks": [
+      {
+        "id": "cma-2011.73",
+        "conflicts": [],
+        "rights": false,
+        "image": false,
+        "eligiblePreview": false
+      },
+      {
+        "id": "cma-1958.39",
+        "conflicts": [],
+        "rights": false,
+        "image": false,
+        "eligiblePreview": true
+      }
+    ],
+    "local_network": "API DNS curl 6; téléchargement local de la vue imprimable Monet échoué.",
+    "tests": "Comparaison des deux dossiers réels sur cinq champs, invariance des indicateurs de droits et d’image ; aucun test navigateur V2 ou public, aucun octet d'image validé.",
+    "publication": "review-only; no promotion"
+  }
 }
