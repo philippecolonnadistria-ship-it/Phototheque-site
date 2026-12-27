@@ -9,7 +9,7 @@
     "image_verified": false,
     "dimensions_verified": true,
     "geography_verified": true,
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-27",
     "review_status": "candidat — aperçu rendu par le service de consultation web, téléchargement binaire et SHA-256 non vérifiés",
     "id": "pm-160021211",
     "accession": "PPD3577",
@@ -18,13 +18,39 @@
     "artist": "Henry Brokman (1868–1933)",
     "date": "1920",
     "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
-    "original_dimensions": "13.3 × 9 cm (largeur × hauteur)",
-    "geography": "Corse",
+    "original_dimensions": "13.3 × 9 cm (L × H, œuvre seule)",
+    "geography": "Corse — Ajaccio",
     "geography_evidence": "La notice indexe Ajaccio comme lieu représenté, indépendamment du lieu d'exécution.",
     "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
     "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
     "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
-    "rights_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio"
+    "rights_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+    "original_width_cm": 13.3,
+    "original_height_cm": 9,
+    "dimensions_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+    "creation_place": "Ajaccio",
+    "reconciliation": {
+      "alias": "parismusees-ppd3577",
+      "source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "original_dimension_label": "13.3 × 9 cm (largeur × hauteur)",
+      "confirmed_work_cm": {
+        "width": 13.3,
+        "height": 9
+      },
+      "mount_cm": {
+        "width": 24.8,
+        "height": 19.9
+      },
+      "mat_cm": {
+        "width": 53,
+        "height": 40
+      },
+      "place_represented": "Ajaccio",
+      "place_created": "Ajaccio",
+      "resolution": "Deux libellés différents décrivaient la même œuvre, sans contradiction numérique. Notice française consultée le 27 décembre 2026 ; œuvre seule, et non montage ou passe-partout. Lieu représenté confirmé séparément du lieu d'exécution.",
+      "image_audit": "Téléchargement ZIP institutionnel indisponible via web ; audit binaire et décodage non effectués. DNS local CMA en échec. Chromium minimal: délai dépassé, code 124. Aucun test navigateur V2 ou public, aucun nouveau test unitaire.",
+      "publication": "Candidat uniquement, aucun changement de statut image ni de catalogue public."
+    }
   },
   {
     "institution": "Petit Palais — Paris Musées",
