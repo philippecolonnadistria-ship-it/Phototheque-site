@@ -1,4 +1,4 @@
-"""La Fifoutheque: audit des aperçus AIC, CMA, Mia et Paris Musées, hors publication.
+"""La Fifoutheque: audit des aperçus AIC, CMA, Mia, Met et Paris Musées, hors publication.
 Usage: python audit-image-decode.py candidates.json report.json
 Tests locaux: python audit-image-decode.py --self-test
 Dépendance: Pillow. Aucune validation des droits ou du fichier maître.
@@ -11,6 +11,9 @@ AIC = re.compile(r'https://www\.artic\.edu/iiif/2/[a-fA-F0-9-]+/full/(?:400|843)
 CMA = re.compile(r'https://openaccess-cdn\.clevelandart\.org/([A-Za-z0-9][A-Za-z0-9.-]*)/\1_web\.jpg')
 MIA = re.compile(r'https://api\.artsmia\.org/images/[1-9][0-9]*/large\.jpg')
 PARIS = re.compile(r'https://apicollections\.parismusees\.paris\.fr/sites/default/files/styles/thumbnail/collections/atoms/images/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+\.jpg\?itok=[A-Za-z0-9_-]+')
+MET_IIIF = re.compile(r'https://collectionapi\.metmuseum\.org/api/collection/v1/iiif/[1-9][0-9]*/[1-9][0-9]*/main-image')
+MET_CDN = re.compile(r'https://images\.metmuseum\.org/CRDImages/[a-z]{2}/(?:original|web-large)/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg')
+PARIS_NOTICE = re.compile(r'https://www\.parismuseescollections\.paris\.fr/sites/default/files/styles/pm_notice/public/atoms/images/[A-Za-z0-9_-]+/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg\?itok=[A-Za-z0-9_-]+')
 MAX_BYTES = 12 * 1024 * 1024
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -18,7 +21,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 def supported(url):
-    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url))
+    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url))
 
 def decode(data):
     if len(data) > MAX_BYTES:
@@ -85,6 +88,24 @@ class Tests(unittest.TestCase):
                   'https://api.artsmia.org/images/17/large.jpg?other=1',
                   'https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/47572-2.jpg?itok=abc&redirect=x']:
             self.assertFalse(supported(u))
+    def test_met_and_paris_notice(self):
+        valid = [
+            'https://collectionapi.metmuseum.org/api/collection/v1/iiif/415970/776523/main-image',
+            'https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image',
+            'https://collectionapi.metmuseum.org/api/collection/v1/iiif/812230/1831421/main-image',
+            'https://images.metmuseum.org/CRDImages/ad/original/264999.jpg',
+            'https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M',
+            'https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/aze_ppd05650_008.jpg?itok=EgVHOZqu',
+            'https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/aze_ppd05665_011.jpg?itok=WJdSpC28'
+        ]
+        invalid = [valid[0].replace('https:', 'http:'),valid[0].replace('.org/', '.org.evil.test/'),
+                   valid[0]+'?x=1',valid[0].replace('/415970/', '/0/'),valid[3].replace('/ad/', '/../'),
+                   valid[3].replace('/original/','/original/../'),valid[4]+'&redirect=x',
+                   valid[4].replace('.fr/', '.fr.evil.test/'),valid[4].replace('47572-2.jpg', '../47572-2.jpg'),None]
+        for u in valid:
+            self.assertTrue(supported(u), u)
+        for u in invalid:
+            self.assertFalse(supported(u), u)
     def test_records_wrapper(self):
         rows = [{'id': 'fixture'}]
         self.assertEqual(records_from(rows), rows)
@@ -121,3 +142,14 @@ if __name__ == '__main__':
 # Aucun navigateur ni déploiement, aucun indicateur image_verified modifié.
 # Politique Mia: https://new.artsmia.org/copyright-and-image-access
 # Documentation AIC: https://api.artic.edu/docs/
+
+# 2026-12-27 : élargit le filtre de transport à sept URL existantes des candidats Corse
+# (Met IIIF/CDN et Paris Musées pm_notice), auparavant rejetées avant tout téléchargement.
+# 17 assertions Python locales sur les trois nouvelles expressions exactes (7 URL réelles,
+# 10 variantes refusées). Test du script complet non exécuté. Les contrôles JPEG,
+# taille, SHA-256 et absence de redirection restent inchangés. Aucun droit déduit de l'URL.
+# Politique Met : https://www.metmuseum.org/policies/image-resources
+# CMA : https://www.clevelandart.org/open-access ; documentation API v5 consultée.
+# DNS local CMA, Met et Paris Musées : curl 6 ; aucun nouvel actif décodé.
+# Chromium minimal data: interrompu après 12 s (124), aucun test navigateur V2/public.
+# Aucun catalogue promu, aucun déploiement, IA suspendue.
