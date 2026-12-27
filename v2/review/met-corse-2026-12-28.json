@@ -1,0 +1,93 @@
+{
+  "name": "La Fifoutheque",
+  "status": "candidats non publiables — audit binaire et validation finale requis",
+  "date": "2026-12-28",
+  "records": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice du Met ; traduction éditoriale française.",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": false,
+      "institutional_public_domain_verified": true,
+      "dimensions_verified": true,
+      "image_verified": false,
+      "image_audit": null,
+      "reviewed_at": "2026-12-28",
+      "rights_evidence_note": "Notice institutionnelle portant Public Domain, politique officielle Open Access CC0 et lien direct à la reproduction. Réserve : fichier binaire non obtenu pour empreinte et contrôle local ; pas de promotion.",
+      "image_review_scope": "Image ouverte et rendue visuellement par l'outil de recherche web depuis le lien principal de la notice ; pas de fichier binaire, de SHA-256, ni de dimensions de décodage local.",
+      "id": "met-16082",
+      "accession": "50.130.151kk verso",
+      "artist": "Mary Newbold Sargent",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "title_fr": "Corse, 1904 (carnet de croquis)",
+      "date": "1904",
+      "medium": "Graphite et aquarelle sur papier",
+      "category": "Corse",
+      "geography": "France — Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre de la notice et inscription visible sur le carnet : Corsica. Panorama côtier, sans localisation communale revendiquée.",
+      "geography_evidence_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "original_dimensions": "14,9 × 21,9 cm (dimensions de la feuille selon la notice)",
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/16082",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "image_visual_note": "Panorama du carnet ouvert sur deux pages. Dimensions de la feuille ne sont pas assimilées à celles du panorama."
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice du Met ; traduction éditoriale française.",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": false,
+      "institutional_public_domain_verified": true,
+      "dimensions_verified": true,
+      "image_verified": false,
+      "image_audit": null,
+      "reviewed_at": "2026-12-28",
+      "rights_evidence_note": "Notice institutionnelle portant Public Domain, politique officielle Open Access CC0 et lien direct à la reproduction. Réserve : fichier binaire non obtenu pour empreinte et contrôle local ; pas de promotion.",
+      "image_review_scope": "Image ouverte et rendue visuellement par l'outil de recherche web depuis le lien principal de la notice ; pas de fichier binaire, de SHA-256, ni de dimensions de décodage local.",
+      "id": "met-812230",
+      "accession": "53.600.1530",
+      "artist": "Robert Daudet, d’après Joseph Vernet",
+      "title_original": "The Corsican Fishermen",
+      "title_fr": "Les Pêcheurs corses",
+      "date": "1767",
+      "medium": "Gravure",
+      "category": "Marine et paysages",
+      "geography": null,
+      "geography_verified": false,
+      "geography_evidence": "Le titre et l'inscription identifient les pêcheurs comme corses ; la notice consultée ne démontre pas que la côte représentée se trouve en Corse. Collection géographique non attribuée.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/812230",
+      "original_dimensions": "34,3 × 43,2 cm (feuille rognée)",
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/812230",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/812230/1831421/main-image",
+      "image_visual_note": "Port, pêcheurs, tour, voilier ; inscription LES PECHEURS CORSES visible."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "met-16083",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16083",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image",
+      "accession": "50.130.151ll recto",
+      "reason": "Même panorama de carnet ouvert observé visuellement que met-16082 malgré une autre notice et une autre URL. Exclu du décompte en attendant contrôle binaire."
+    },
+    {
+      "id": "cma-1992.107",
+      "source_url": "https://www.clevelandart.org/art/1992.107",
+      "reason": "Corsican Landscape, John Heins ; la notice institutionnelle indique que cette œuvre est protégée par le droit d'auteur. Exclue."
+    }
+  ],
+  "checks": {
+    "notice_and_policy": "2 notices et politique Met Open Access consultées le 28/12/2026",
+    "web_image_visual": "2 aperçus distincts rendus ; 1 doublon visuel exclu",
+    "binary": "Tentative de téléchargement de l’aperçu 16082 dans le conteneur échouée. Pas d'empreinte ni de décodage local.",
+    "network": "API CMA et AIC groupées inaccessibles via web ; DNS CMA local en échec. API JSON Met directe indisponible via web, mais lien image institutionnel depuis les notices accessible via web.",
+    "unit_tests": "Contrôle structurel des données dans l'environnement JS, pas de tests unitaires de la boutique.",
+    "browser_local": "Non exécuté",
+    "browser_public": "Non exécuté",
+    "deployment": "Aucun",
+    "ai": "Suspendue"
+  }
+}
