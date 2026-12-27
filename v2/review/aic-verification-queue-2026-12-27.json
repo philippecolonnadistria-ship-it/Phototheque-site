@@ -1,0 +1,1517 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-27",
+  "source": "v2/review/aic-100-crosschecked-2026-12-22.json",
+  "source_blob": "397858f7eb2a73d5daab39a8f12a5662f157aa57",
+  "scope": "File de contrôle interne. Aucun candidat promu; priorité aux notices présentant le moins de justificatifs manquants. Les aperçus archivés ne remplacent pas le contrôle institutionnel.",
+  "institutional_docs": [
+    "https://api.artic.edu/docs/",
+    "https://www.clevelandart.org/open-access",
+    "https://openaccess-api.clevelandart.org/api/docs"
+  ],
+  "network": "DNS local CMA inaccessible; endpoint CMA groupé non accessible via web. Documentation CMA v5 accessible, version du 17 décembre 2026.",
+  "tests": {
+    "data_checks": "100 lignes et identifiants uniques; droits image et décodage manquants pour chaque candidat.",
+    "browser_local": "Non effectué",
+    "browser_public": "Non effectué"
+  },
+  "missing_by_check": {
+    "droits commerciaux de la reproduction": 100,
+    "téléchargement et décodage de l’aperçu": 100,
+    "statut domaine public de la notice": 98,
+    "dimensions originales": 93
+  },
+  "rows": [
+    {
+      "id": "aic-24645",
+      "title_fr": "La Grande Vague au large de Kanagawa, de la série « Trente-six vues du mont Fuji »",
+      "notice": "https://www.artic.edu/artworks/24645",
+      "api": "https://api.artic.edu/api/v1/artworks/24645",
+      "image": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-47398",
+      "title_fr": "Kohada Koheiji, de la série « Cent histoires de fantômes »",
+      "notice": "https://www.artic.edu/artworks/47398",
+      "api": "https://api.artic.edu/api/v1/artworks/47398",
+      "image": "https://www.artic.edu/iiif/2/792d6c6e-1782-dc76-f75a-35e8d1a60357/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-100626",
+      "title_fr": "Chasse à la baleine au large des îles Gotō, de la série « Mille images de l’océan »",
+      "notice": "https://www.artic.edu/artworks/100626",
+      "api": "https://api.artic.edu/api/v1/artworks/100626",
+      "image": "https://www.artic.edu/iiif/2/ecf15def-563f-2fc1-f793-7ebdae5cd68a/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-100627",
+      "title_fr": "Bateaux de pêche à Chōshi, dans la province de Shimōsa, de la série « Mille images de l’océan »",
+      "notice": "https://www.artic.edu/artworks/100627",
+      "api": "https://api.artic.edu/api/v1/artworks/100627",
+      "image": "https://www.artic.edu/iiif/2/36b4069d-1129-ae14-d4b3-ae9af261cf0c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-21720",
+      "title_fr": "Grues sur un pin enneigé",
+      "notice": "https://www.artic.edu/artworks/21720",
+      "api": "https://api.artic.edu/api/v1/artworks/21720",
+      "image": "https://www.artic.edu/iiif/2/cc5fce96-3635-35da-e7fd-a68f4b2a26c3/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-25110",
+      "title_fr": "Chrysanthème et taon, de la série sans titre des Grandes Fleurs",
+      "notice": "https://www.artic.edu/artworks/25110",
+      "api": "https://api.artic.edu/api/v1/artworks/25110",
+      "image": "https://www.artic.edu/iiif/2/e81e632c-2e27-d79c-527d-365519796f9f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-87008",
+      "title_fr": "Averse sous le sommet, de la série « Trente-six vues du mont Fuji »",
+      "notice": "https://www.artic.edu/artworks/87008",
+      "api": "https://api.artic.edu/api/v1/artworks/87008",
+      "image": "https://www.artic.edu/iiif/2/bbb6d024-f931-2e2f-eb95-750991834b1c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": true
+    },
+    {
+      "id": "aic-100476",
+      "title_fr": "Plage à Cabasson (Baigne-Cul)",
+      "notice": "https://www.artic.edu/artworks/100476",
+      "api": "https://api.artic.edu/api/v1/artworks/100476",
+      "image": "https://www.artic.edu/iiif/2/16e53257-ade2-4f5d-3521-2bc9666bc4cf/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-102142",
+      "title_fr": "Tulipe et rose",
+      "notice": "https://www.artic.edu/artworks/102142",
+      "api": "https://api.artic.edu/api/v1/artworks/102142",
+      "image": "https://www.artic.edu/iiif/2/c8561311-d4d7-143e-645c-acf29b142b80/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-103911",
+      "title_fr": "Oiseau",
+      "notice": "https://www.artic.edu/artworks/103911",
+      "api": "https://api.artic.edu/api/v1/artworks/103911",
+      "image": "https://www.artic.edu/iiif/2/6547b50c-2180-74d2-d549-bb7d0e0467cb/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-105102",
+      "title_fr": "Chêne",
+      "notice": "https://www.artic.edu/artworks/105102",
+      "api": "https://api.artic.edu/api/v1/artworks/105102",
+      "image": "https://www.artic.edu/iiif/2/7d19b358-59d1-f92a-eab1-bda28d2beb69/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-105764",
+      "title_fr": "Les deux Marie découvrent le tombeau vide, dans une initiale historiée M",
+      "notice": "https://www.artic.edu/artworks/105764",
+      "api": "https://api.artic.edu/api/v1/artworks/105764",
+      "image": "https://www.artic.edu/iiif/2/2967e752-192b-ed64-4956-28c961094dab/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-106549",
+      "title_fr": "Carte céleste du ciel austral",
+      "notice": "https://www.artic.edu/artworks/106549",
+      "api": "https://api.artic.edu/api/v1/artworks/106549",
+      "image": "https://www.artic.edu/iiif/2/981a34ff-c78a-95b1-e4b0-aea7d42b0140/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-106550",
+      "title_fr": "Carte céleste du ciel boréal et les douze signes du zodiaque",
+      "notice": "https://www.artic.edu/artworks/106550",
+      "api": "https://api.artic.edu/api/v1/artworks/106550",
+      "image": "https://www.artic.edu/iiif/2/8d78cb88-9377-3e24-c62c-9bcc16ac3920/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-110647",
+      "title_fr": "La troupe de Mademoiselle Églantine",
+      "notice": "https://www.artic.edu/artworks/110647",
+      "api": "https://api.artic.edu/api/v1/artworks/110647",
+      "image": "https://www.artic.edu/iiif/2/6f47e395-e4b4-90ce-54cd-00b6ed104481/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-111986",
+      "title_fr": "Zodiaque (La Plume)",
+      "notice": "https://www.artic.edu/artworks/111986",
+      "api": "https://api.artic.edu/api/v1/artworks/111986",
+      "image": "https://www.artic.edu/iiif/2/119dba14-acf2-cdcd-e9e6-b9cd38bc3aad/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-114835",
+      "title_fr": "L'Adoration des mages",
+      "notice": "https://www.artic.edu/artworks/114835",
+      "api": "https://api.artic.edu/api/v1/artworks/114835",
+      "image": "https://www.artic.edu/iiif/2/7e599502-7d36-0073-9edb-d90f71c492eb/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-124050",
+      "title_fr": "Versailles, Grand Trianon",
+      "notice": "https://www.artic.edu/artworks/124050",
+      "api": "https://api.artic.edu/api/v1/artworks/124050",
+      "image": "https://www.artic.edu/iiif/2/996ec22d-9a86-dc32-b495-8fece030368e/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-126485",
+      "title_fr": "Ciel nuageux, mer Méditerranée",
+      "notice": "https://www.artic.edu/artworks/126485",
+      "api": "https://api.artic.edu/api/v1/artworks/126485",
+      "image": "https://www.artic.edu/iiif/2/03911f46-250d-79f7-5cbb-37cfabc37c09/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-13591",
+      "title_fr": "La Vache enragée",
+      "notice": "https://www.artic.edu/artworks/13591",
+      "api": "https://api.artic.edu/api/v1/artworks/13591",
+      "image": "https://www.artic.edu/iiif/2/764cef59-2527-b174-6ade-9b1447380322/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-13598",
+      "title_fr": "Aristide Bruant",
+      "notice": "https://www.artic.edu/artworks/13598",
+      "api": "https://api.artic.edu/api/v1/artworks/13598",
+      "image": "https://www.artic.edu/iiif/2/31d7fb60-ddd1-c78d-1cc1-eca25cb603c1/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-13602",
+      "title_fr": "L'Artisan moderne",
+      "notice": "https://www.artic.edu/artworks/13602",
+      "api": "https://api.artic.edu/api/v1/artworks/13602",
+      "image": "https://www.artic.edu/iiif/2/d78ac119-9ded-9ce4-93fb-baf3f5607d79/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-13606",
+      "title_fr": "La Revue blanche",
+      "notice": "https://www.artic.edu/artworks/13606",
+      "api": "https://api.artic.edu/api/v1/artworks/13606",
+      "image": "https://www.artic.edu/iiif/2/46cb742b-aeea-56bd-d319-fc0cca59f676/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-145349",
+      "title_fr": "Florence",
+      "notice": "https://www.artic.edu/artworks/145349",
+      "api": "https://api.artic.edu/api/v1/artworks/145349",
+      "image": "https://www.artic.edu/iiif/2/2526b0fd-3bc1-de04-6899-c0d44b47ee68/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-14620",
+      "title_fr": "Promenade sur la falaise à Pourville",
+      "notice": "https://www.artic.edu/artworks/14620",
+      "api": "https://api.artic.edu/api/v1/artworks/14620",
+      "image": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-146701",
+      "title_fr": "Ruisseau de montagne",
+      "notice": "https://www.artic.edu/artworks/146701",
+      "api": "https://api.artic.edu/api/v1/artworks/146701",
+      "image": "https://www.artic.edu/iiif/2/d55b0cfc-0716-d6cd-3b38-5742903ce046/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-14859",
+      "title_fr": "La Carte",
+      "notice": "https://www.artic.edu/artworks/14859",
+      "api": "https://api.artic.edu/api/v1/artworks/14859",
+      "image": "https://www.artic.edu/iiif/2/4ed40b57-8c92-9f36-2cd6-08573d25ab35/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-150828",
+      "title_fr": "Roses dans un vase",
+      "notice": "https://www.artic.edu/artworks/150828",
+      "api": "https://api.artic.edu/api/v1/artworks/150828",
+      "image": "https://www.artic.edu/iiif/2/a153e6ac-16fa-88f3-4984-f96ee6e7353b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-15132",
+      "title_fr": "Ouvrage de broderie (carte)",
+      "notice": "https://www.artic.edu/artworks/15132",
+      "api": "https://api.artic.edu/api/v1/artworks/15132",
+      "image": "https://www.artic.edu/iiif/2/bb513b07-82c7-cdd3-cca3-1fe729bc82e5/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-152509",
+      "title_fr": "Carte du monde",
+      "notice": "https://www.artic.edu/artworks/152509",
+      "api": "https://api.artic.edu/api/v1/artworks/152509",
+      "image": "https://www.artic.edu/iiif/2/ae325ad1-8efd-7228-ff83-2b151e98a6fc/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-152512",
+      "title_fr": "Carte en projection de Mercator",
+      "notice": "https://www.artic.edu/artworks/152512",
+      "api": "https://api.artic.edu/api/v1/artworks/152512",
+      "image": "https://www.artic.edu/iiif/2/1127aafa-aded-ae56-d0ff-f7ac0f41ee29/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-15817",
+      "title_fr": "Ichikawa Danjūrō VI",
+      "notice": "https://www.artic.edu/artworks/15817",
+      "api": "https://api.artic.edu/api/v1/artworks/15817",
+      "image": "https://www.artic.edu/iiif/2/f6c62014-cc92-2d00-617d-e504172d1c74/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-16241",
+      "title_fr": "Diptyque de la Vierge à l'Enfant en majesté et de la Crucifixion",
+      "notice": "https://www.artic.edu/artworks/16241",
+      "api": "https://api.artic.edu/api/v1/artworks/16241",
+      "image": "https://www.artic.edu/iiif/2/158bdd65-2dd1-7def-98a7-d5671decdf62/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-16398",
+      "title_fr": "La Leçon de musique",
+      "notice": "https://www.artic.edu/artworks/16398",
+      "api": "https://api.artic.edu/api/v1/artworks/16398",
+      "image": "https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-16907",
+      "title_fr": "La Samaritaine",
+      "notice": "https://www.artic.edu/artworks/16907",
+      "api": "https://api.artic.edu/api/v1/artworks/16907",
+      "image": "https://www.artic.edu/iiif/2/1e5bac6e-a121-8c30-f237-aa46c4fe404f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-183283",
+      "title_fr": "Projet visuel d’affiche pour la cantate « Le Naufrage » de Wagenaar",
+      "notice": "https://www.artic.edu/artworks/183283",
+      "api": "https://api.artic.edu/api/v1/artworks/183283",
+      "image": "https://www.artic.edu/iiif/2/e0a26a9a-80a8-dcd5-bba5-0fa007375721/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-185220",
+      "title_fr": "Le Champ de Mars de la Rome antique, œuvre de G. B. Piranèse, membre de la Société royale des antiquaires de Londres",
+      "notice": "https://www.artic.edu/artworks/185220",
+      "api": "https://api.artic.edu/api/v1/artworks/185220",
+      "image": "https://www.artic.edu/iiif/2/3a30e920-6603-5906-2156-da570a1bf896/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-18967",
+      "title_fr": "Versailles, coin de parc",
+      "notice": "https://www.artic.edu/artworks/18967",
+      "api": "https://api.artic.edu/api/v1/artworks/18967",
+      "image": "https://www.artic.edu/iiif/2/b3c58950-d321-b2e6-32ad-fd5b2fb74487/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196332",
+      "title_fr": "Plan de Chicago (Illinois) : diagramme des circuits ferroviaires",
+      "notice": "https://www.artic.edu/artworks/196332",
+      "api": "https://api.artic.edu/api/v1/artworks/196332",
+      "image": "https://www.artic.edu/iiif/2/be9ed8a8-62d9-8fde-7ffb-29d9361d5cee/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196335",
+      "title_fr": "Plan de Chicago (1909), planche 74 : diagramme du centre-ville indiquant l’emplacement général des gares de marchandises et des voies ferrées existantes, le réseau de tunnels actuel, le circuit projeté et les raccordements de ces services vers les gares de triage centrales",
+      "notice": "https://www.artic.edu/artworks/196335",
+      "api": "https://api.artic.edu/api/v1/artworks/196335",
+      "image": "https://www.artic.edu/iiif/2/e45b05ed-2d62-3917-f46b-ce8013bbbe9f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196336",
+      "title_fr": "Plan de Chicago (1909), planche 75 : diagramme de la ville présentant le système complet des circuits intérieurs",
+      "notice": "https://www.artic.edu/artworks/196336",
+      "api": "https://api.artic.edu/api/v1/artworks/196336",
+      "image": "https://www.artic.edu/iiif/2/a0479061-7814-1834-8a19-8ac6279f56a2/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196346",
+      "title_fr": "Plan de Chicago (1909), planche 80 : diagramme du centre-ville présentant l’agencement projeté des gares de voyageurs, le réseau complet de transport, notamment le transport rapide, le métro et les voies surélevées, ainsi que la ligne de métro circulaire",
+      "notice": "https://www.artic.edu/artworks/196346",
+      "api": "https://api.artic.edu/api/v1/artworks/196346",
+      "image": "https://www.artic.edu/iiif/2/44fb60db-abc6-50fb-4b56-f865ddb9665c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196347",
+      "title_fr": "Plan de Chicago (Illinois) : diagramme de la croissance urbaine",
+      "notice": "https://www.artic.edu/artworks/196347",
+      "api": "https://api.artic.edu/api/v1/artworks/196347",
+      "image": "https://www.artic.edu/iiif/2/8da8a9e1-48f7-9bc1-982a-2206dae4f522/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-196348",
+      "title_fr": "Plan de Chicago, planche 91 : artères diagonales projetées",
+      "notice": "https://www.artic.edu/artworks/196348",
+      "api": "https://api.artic.edu/api/v1/artworks/196348",
+      "image": "https://www.artic.edu/iiif/2/b402b84a-ba81-5d06-7824-906ce802e7f3/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2158",
+      "title_fr": "Noah Smith",
+      "notice": "https://www.artic.edu/artworks/2158",
+      "api": "https://api.artic.edu/api/v1/artworks/2158",
+      "image": "https://www.artic.edu/iiif/2/59bf5216-383d-c2d4-912a-f8cfcbdaa55a/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-223184",
+      "title_fr": "Cabaret de l'Homme Armé, rue des Blancs-Manteaux",
+      "notice": "https://www.artic.edu/artworks/223184",
+      "api": "https://api.artic.edu/api/v1/artworks/223184",
+      "image": "https://www.artic.edu/iiif/2/8312ee04-06f2-47a1-9898-34e88ebac134/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-23430",
+      "title_fr": "Ouvrage de broderie cartographique",
+      "notice": "https://www.artic.edu/artworks/23430",
+      "api": "https://api.artic.edu/api/v1/artworks/23430",
+      "image": "https://www.artic.edu/iiif/2/4039e7c8-ad12-1a73-e32e-56d75e612e35/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-23436",
+      "title_fr": "Panneau (carte)",
+      "notice": "https://www.artic.edu/artworks/23436",
+      "api": "https://api.artic.edu/api/v1/artworks/23436",
+      "image": "https://www.artic.edu/iiif/2/2dbcd989-298b-e731-cfeb-69745336e044/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-23650",
+      "title_fr": "La station de Fujieda sur le Tōkaidō",
+      "notice": "https://www.artic.edu/artworks/23650",
+      "api": "https://api.artic.edu/api/v1/artworks/23650",
+      "image": "https://www.artic.edu/iiif/2/f9641f2c-6f57-80e4-e228-1848ae45d372/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-240421",
+      "title_fr": "Cray",
+      "notice": "https://www.artic.edu/artworks/240421",
+      "api": "https://api.artic.edu/api/v1/artworks/240421",
+      "image": "https://www.artic.edu/iiif/2/b12d4c6a-099b-49a2-8dcd-647c871975f2/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-25183",
+      "title_fr": "Les chutes d’Ono sur la route du Kisokaidō, de la série « Voyage au fil des cascades des provinces »",
+      "notice": "https://www.artic.edu/artworks/25183",
+      "api": "https://api.artic.edu/api/v1/artworks/25183",
+      "image": "https://www.artic.edu/iiif/2/6610ddf3-b8d5-a8fa-5a03-a803e7e76042/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2885",
+      "title_fr": "Nihonbashi, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/2885",
+      "api": "https://api.artic.edu/api/v1/artworks/2885",
+      "image": "https://www.artic.edu/iiif/2/92c19482-deea-c24e-47c6-b20bd16b1855/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2887",
+      "title_fr": "Shinagawa, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/2887",
+      "api": "https://api.artic.edu/api/v1/artworks/2887",
+      "image": "https://www.artic.edu/iiif/2/2e753770-2d08-d5dc-58d7-3692b7a67a72/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2906",
+      "title_fr": "Odawara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/2906",
+      "api": "https://api.artic.edu/api/v1/artworks/2906",
+      "image": "https://www.artic.edu/iiif/2/4034fcc3-bb21-0a88-17c8-ff42d5f99a5d/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2914",
+      "title_fr": "Hara, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/2914",
+      "api": "https://api.artic.edu/api/v1/artworks/2914",
+      "image": "https://www.artic.edu/iiif/2/2aa38207-8079-0d50-a5bd-34df8f9ec90f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-2927",
+      "title_fr": "Fuchū, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/2927",
+      "api": "https://api.artic.edu/api/v1/artworks/2927",
+      "image": "https://www.artic.edu/iiif/2/ab78f8fe-4b2f-5d02-cc13-45cd1dfef372/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-29979",
+      "title_fr": "Affiche pour Die Brücke",
+      "notice": "https://www.artic.edu/artworks/29979",
+      "api": "https://api.artic.edu/api/v1/artworks/29979",
+      "image": "https://www.artic.edu/iiif/2/9bf21a68-9419-5128-8513-2e07712d5e25/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-3028",
+      "title_fr": "Kameyama, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/3028",
+      "api": "https://api.artic.edu/api/v1/artworks/3028",
+      "image": "https://www.artic.edu/iiif/2/5aa37ed8-220d-2c25-c8fe-3436d421d6bf/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-3035",
+      "title_fr": "Sakanoshita, de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/3035",
+      "api": "https://api.artic.edu/api/v1/artworks/3035",
+      "image": "https://www.artic.edu/iiif/2/8123af5d-17ec-dcef-5db8-7ed61fc45bb7/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-3046",
+      "title_fr": "Ishibe (Ishibei dans la notice), de la série « Les Cinquante-trois Stations du Tōkaidō »",
+      "notice": "https://www.artic.edu/artworks/3046",
+      "api": "https://api.artic.edu/api/v1/artworks/3046",
+      "image": "https://www.artic.edu/iiif/2/31a664b4-9ede-ad07-da35-20a2011fb0ac/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-31867",
+      "title_fr": "Carte du monde : alizés",
+      "notice": "https://www.artic.edu/artworks/31867",
+      "api": "https://api.artic.edu/api/v1/artworks/31867",
+      "image": "https://www.artic.edu/iiif/2/08167716-6ac1-df8c-b9df-b5572f7b30af/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-31869",
+      "title_fr": "Carte de Rome",
+      "notice": "https://www.artic.edu/artworks/31869",
+      "api": "https://api.artic.edu/api/v1/artworks/31869",
+      "image": "https://www.artic.edu/iiif/2/8167bd18-28b1-d634-09ad-6c529f0cee40/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-31870",
+      "title_fr": "Carte de la Libye, du Moyen-Orient et de l'Afrique du Nord",
+      "notice": "https://www.artic.edu/artworks/31870",
+      "api": "https://api.artic.edu/api/v1/artworks/31870",
+      "image": "https://www.artic.edu/iiif/2/09a59416-0ddb-6a4b-2a71-41cf42e90d4c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-31874",
+      "title_fr": "Cartes : projections",
+      "notice": "https://www.artic.edu/artworks/31874",
+      "api": "https://api.artic.edu/api/v1/artworks/31874",
+      "image": "https://www.artic.edu/iiif/2/bae29760-c89d-e100-10b3-6592829139b7/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-31876",
+      "title_fr": "Oronce Fine (Orontius Finaeus)",
+      "notice": "https://www.artic.edu/artworks/31876",
+      "api": "https://api.artic.edu/api/v1/artworks/31876",
+      "image": "https://www.artic.edu/iiif/2/506aacd7-b2e1-085a-b0d1-bc3c2b04523b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-3652",
+      "title_fr": "Le pont Togetsu à Arashiyama, dans la province de Yamashiro, de la série « Vues insolites de ponts célèbres dans diverses provinces »",
+      "notice": "https://www.artic.edu/artworks/3652",
+      "api": "https://api.artic.edu/api/v1/artworks/3652",
+      "image": "https://www.artic.edu/iiif/2/e5dfa01d-b460-73e4-9c40-112385fce56b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-38927",
+      "title_fr": "Spécimen botanique",
+      "notice": "https://www.artic.edu/artworks/38927",
+      "api": "https://api.artic.edu/api/v1/artworks/38927",
+      "image": "https://www.artic.edu/iiif/2/13e8b1a0-4184-6add-ec70-efd1a9667619/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-39143",
+      "title_fr": "Souci",
+      "notice": "https://www.artic.edu/artworks/39143",
+      "api": "https://api.artic.edu/api/v1/artworks/39143",
+      "image": "https://www.artic.edu/iiif/2/3345af11-f33b-d9ac-43ba-2d92db8d2c77/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-39146",
+      "title_fr": "Windrush",
+      "notice": "https://www.artic.edu/artworks/39146",
+      "api": "https://api.artic.edu/api/v1/artworks/39146",
+      "image": "https://www.artic.edu/iiif/2/ccbdf402-408d-5e53-ab9c-653ebab3edaf/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-39149",
+      "title_fr": "Tulipe",
+      "notice": "https://www.artic.edu/artworks/39149",
+      "api": "https://api.artic.edu/api/v1/artworks/39149",
+      "image": "https://www.artic.edu/iiif/2/fdd14e4c-7a78-0534-9b08-8668cf6b4758/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-39157",
+      "title_fr": "Nielle des blés",
+      "notice": "https://www.artic.edu/artworks/39157",
+      "api": "https://api.artic.edu/api/v1/artworks/39157",
+      "image": "https://www.artic.edu/iiif/2/2a87a9c0-970a-d5e4-45e0-40c572652386/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-39492",
+      "title_fr": "Nature morte",
+      "notice": "https://www.artic.edu/artworks/39492",
+      "api": "https://api.artic.edu/api/v1/artworks/39492",
+      "image": "https://www.artic.edu/iiif/2/862608e5-8953-b1a3-53fd-ec009662516f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-45334",
+      "title_fr": "May Belfort",
+      "notice": "https://www.artic.edu/artworks/45334",
+      "api": "https://api.artic.edu/api/v1/artworks/45334",
+      "image": "https://www.artic.edu/iiif/2/1987066c-1f78-e721-de8d-6f8b728cac3d/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-45884",
+      "title_fr": "Tapis « Lys »",
+      "notice": "https://www.artic.edu/artworks/45884",
+      "api": "https://api.artic.edu/api/v1/artworks/45884",
+      "image": "https://www.artic.edu/iiif/2/ae791ca2-a37a-cfbf-ade0-3f22c00675e3/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-52412",
+      "title_fr": "Acanthe",
+      "notice": "https://www.artic.edu/artworks/52412",
+      "api": "https://api.artic.edu/api/v1/artworks/52412",
+      "image": "https://www.artic.edu/iiif/2/08e75846-134f-f4e7-509f-9a470a7b470c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-55394",
+      "title_fr": "Joueur d'orgue",
+      "notice": "https://www.artic.edu/artworks/55394",
+      "api": "https://api.artic.edu/api/v1/artworks/55394",
+      "image": "https://www.artic.edu/iiif/2/b0bbd380-e176-e2ee-41c8-5f5a6957e365/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-55402",
+      "title_fr": "Porteuse de pain, de la série « Petits Métiers »",
+      "notice": "https://www.artic.edu/artworks/55402",
+      "api": "https://api.artic.edu/api/v1/artworks/55402",
+      "image": "https://www.artic.edu/iiif/2/4837cc09-6944-3872-87c9-881adaa0c04c/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-57271",
+      "title_fr": "Un paysan traverse un pont, de la série « Miroir fidèle de poèmes chinois et japonais »",
+      "notice": "https://www.artic.edu/artworks/57271",
+      "api": "https://api.artic.edu/api/v1/artworks/57271",
+      "image": "https://www.artic.edu/iiif/2/a0a3469e-c44e-0498-0fe6-5f8dfb16e54e/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-60482",
+      "title_fr": "Olivier, Nice",
+      "notice": "https://www.artic.edu/artworks/60482",
+      "api": "https://api.artic.edu/api/v1/artworks/60482",
+      "image": "https://www.artic.edu/iiif/2/8c24d3c9-c89a-7aa9-deed-1ee95811d24b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-60649",
+      "title_fr": "Au pied de l'échafaud",
+      "notice": "https://www.artic.edu/artworks/60649",
+      "api": "https://api.artic.edu/api/v1/artworks/60649",
+      "image": "https://www.artic.edu/iiif/2/b2e1df97-de26-481b-5668-1867df806e92/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-63598",
+      "title_fr": "Affiche pour Elles",
+      "notice": "https://www.artic.edu/artworks/63598",
+      "api": "https://api.artic.edu/api/v1/artworks/63598",
+      "image": "https://www.artic.edu/iiif/2/a549d0a7-852e-43d5-2829-0dcf0b02cf29/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-63620",
+      "title_fr": "Ambassadeurs : Aristide Bruant",
+      "notice": "https://www.artic.edu/artworks/63620",
+      "api": "https://api.artic.edu/api/v1/artworks/63620",
+      "image": "https://www.artic.edu/iiif/2/73c2c773-f730-efb8-2af6-886298b7ff8b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-63622",
+      "title_fr": "May Milton",
+      "notice": "https://www.artic.edu/artworks/63622",
+      "api": "https://api.artic.edu/api/v1/artworks/63622",
+      "image": "https://www.artic.edu/iiif/2/d684a35a-f312-baa0-d86e-a5844e38fbac/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-67166",
+      "title_fr": "Divan japonais",
+      "notice": "https://www.artic.edu/artworks/67166",
+      "api": "https://api.artic.edu/api/v1/artworks/67166",
+      "image": "https://www.artic.edu/iiif/2/56008e6a-8647-b265-8a42-cff562c560f8/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-67172",
+      "title_fr": "Aristide Bruant dans son cabaret",
+      "notice": "https://www.artic.edu/artworks/67172",
+      "api": "https://api.artic.edu/api/v1/artworks/67172",
+      "image": "https://www.artic.edu/iiif/2/e8eb880c-7b7a-f3b3-58e4-f49715523a95/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-67181",
+      "title_fr": "Jane Avril",
+      "notice": "https://www.artic.edu/artworks/67181",
+      "api": "https://api.artic.edu/api/v1/artworks/67181",
+      "image": "https://www.artic.edu/iiif/2/d82bf487-b606-b957-0eaf-b84c8ca8760b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-67194",
+      "title_fr": "Eldorado : Aristide Bruant",
+      "notice": "https://www.artic.edu/artworks/67194",
+      "api": "https://api.artic.edu/api/v1/artworks/67194",
+      "image": "https://www.artic.edu/iiif/2/45da9221-948b-bdda-64b4-5b6c2675df11/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-67370",
+      "title_fr": "Le deuxième volume de Bruant",
+      "notice": "https://www.artic.edu/artworks/67370",
+      "api": "https://api.artic.edu/api/v1/artworks/67370",
+      "image": "https://www.artic.edu/iiif/2/d9333760-9e2d-9779-2557-0e11d80bde8b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-70742",
+      "title_fr": "Marchand d'abat-jours",
+      "notice": "https://www.artic.edu/artworks/70742",
+      "api": "https://api.artic.edu/api/v1/artworks/70742",
+      "image": "https://www.artic.edu/iiif/2/f218d011-5c7d-91e7-f7a3-dabb0b5ccfff/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-74713",
+      "title_fr": "Wey",
+      "notice": "https://www.artic.edu/artworks/74713",
+      "api": "https://api.artic.edu/api/v1/artworks/74713",
+      "image": "https://www.artic.edu/iiif/2/fe3b016c-69b8-a164-07c0-440d9243b389/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-77145",
+      "title_fr": "Croix-Rouge : « Our Day », 1917",
+      "notice": "https://www.artic.edu/artworks/77145",
+      "api": "https://api.artic.edu/api/v1/artworks/77145",
+      "image": "https://www.artic.edu/iiif/2/e7eb4b2b-07af-4f99-0418-786d4a5201f0/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-77855",
+      "title_fr": "Carte de l'Amérique du Nord (mouchoir)",
+      "notice": "https://www.artic.edu/artworks/77855",
+      "api": "https://api.artic.edu/api/v1/artworks/77855",
+      "image": "https://www.artic.edu/iiif/2/64bbfef9-22b3-b339-77de-ec0de0b1b672/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-7945",
+      "title_fr": "Le Hun ou le foyer ?",
+      "notice": "https://www.artic.edu/artworks/7945",
+      "api": "https://api.artic.edu/api/v1/artworks/7945",
+      "image": "https://www.artic.edu/iiif/2/4cc0909c-0f6c-43d2-4acf-1a6c55db2e9b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-81212",
+      "title_fr": "Autoportrait en pêcheur",
+      "notice": "https://www.artic.edu/artworks/81212",
+      "api": "https://api.artic.edu/api/v1/artworks/81212",
+      "image": "https://www.artic.edu/iiif/2/95e11a7e-2f5e-a711-f56b-8da1c9a1ca2f/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-81248",
+      "title_fr": "Le mont Fuji et les cerisiers en fleurs",
+      "notice": "https://www.artic.edu/artworks/81248",
+      "api": "https://api.artic.edu/api/v1/artworks/81248",
+      "image": "https://www.artic.edu/iiif/2/0b20c446-9a86-f638-6ad8-9fbd57352146/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-82287",
+      "title_fr": "Moulin Rouge, La Goulue",
+      "notice": "https://www.artic.edu/artworks/82287",
+      "api": "https://api.artic.edu/api/v1/artworks/82287",
+      "image": "https://www.artic.edu/iiif/2/1d82da66-d99e-f4f6-d5fc-56b22b6678ba/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-88629",
+      "title_fr": "Reine de joie",
+      "notice": "https://www.artic.edu/artworks/88629",
+      "api": "https://api.artic.edu/api/v1/artworks/88629",
+      "image": "https://www.artic.edu/iiif/2/6f049e2f-b98b-6dd1-62bc-738483c23a9d/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-89524",
+      "title_fr": "Ariwara no Narihira, de la série « Cent poèmes expliqués par la nourrice »",
+      "notice": "https://www.artic.edu/artworks/89524",
+      "api": "https://api.artic.edu/api/v1/artworks/89524",
+      "image": "https://www.artic.edu/iiif/2/c1c10e48-68dc-9326-0ae8-494ced8eba4e/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-90048",
+      "title_fr": "Vue lointaine des chutes du Niagara",
+      "notice": "https://www.artic.edu/artworks/90048",
+      "api": "https://api.artic.edu/api/v1/artworks/90048",
+      "image": "https://www.artic.edu/iiif/2/18092196-50ae-3ff1-9205-1b3110e966c3/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    },
+    {
+      "id": "aic-91",
+      "title_fr": "Saint Guillaume de Maleval",
+      "notice": "https://www.artic.edu/artworks/91",
+      "api": "https://api.artic.edu/api/v1/artworks/91",
+      "image": "https://www.artic.edu/iiif/2/f3afcea8-97c6-fa73-50d9-bdb29687b57b/full/843,/0/default.jpg",
+      "rights_policy": "https://www.artic.edu/image-licensing",
+      "remaining": [
+        "dimensions originales",
+        "statut domaine public de la notice",
+        "droits commerciaux de la reproduction",
+        "téléchargement et décodage de l’aperçu"
+      ],
+      "has_archived_preview": false
+    }
+  ]
+}
