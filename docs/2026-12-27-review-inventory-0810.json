@@ -1,0 +1,154 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-27",
+  "status": "review-only; no promotion",
+  "method": "Partial inventory of eight selected review files; union by ID, canonical notice or same accession and source host; require rights, French title and dimensions on the same row. No evidence stitching. Conflicting metadata or rejected aliases withheld. Not a publication gate or proof of image accessibility.",
+  "counts": {
+    "files_selected": 8,
+    "files_read_as_arrays": 7,
+    "files_skipped": 1,
+    "occurrences": 124,
+    "identity_groups": 121,
+    "duplicates": 3,
+    "documentary_candidates": 5,
+    "priority_download_queue": 3,
+    "documentary_conflicts": 2,
+    "rows_with_image_audit_flags_by_identity": 0
+  },
+  "skipped": [
+    {
+      "path": "v2/review/aic-verification-queue-2026-12-27.json",
+      "keys": [
+        "project",
+        "date",
+        "source",
+        "source_blob",
+        "scope",
+        "institutional_docs",
+        "network",
+        "tests",
+        "missing_by_check",
+        "rows"
+      ]
+    }
+  ],
+  "source_files": [
+    {
+      "path": "v2/review/aic-100-crosschecked-2026-12-22.json",
+      "blob_sha": "397858f7eb2a73d5daab39a8f12a5662f157aa57",
+      "rows": 100
+    },
+    {
+      "path": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "blob_sha": "1eb63348561cebfdc51cc9cf93c456adab9326ec",
+      "rows": 6
+    },
+    {
+      "path": "v2/review/paris-musees-corse-2026-12-26.json",
+      "blob_sha": "bbe0daffcb0df6bd08e43060d69fe7a4f25539a6",
+      "rows": 3
+    },
+    {
+      "path": "v2/review/cma-notices-images-2026-12-26.json",
+      "blob_sha": "31bdb8c747b025a1c0def7b328570329b7c1c355",
+      "rows": 3
+    },
+    {
+      "path": "v2/review/cma-photo-estampe-composite-2026-12-27.json",
+      "blob_sha": "395c0e987e7f0fb0e308f35afe51284c0c5e6ff4",
+      "rows": 3
+    },
+    {
+      "path": "v2/review/cma-seine-venise-2026-12-27.json",
+      "blob_sha": "04aea2be6255c4d967a40610aa9789591933aa1d",
+      "rows": 7
+    },
+    {
+      "path": "v2/review/cma-notices-2026-12-25.json",
+      "blob_sha": "4adff217a3f76b25bef4cfc98f6191bc2b9c46a8",
+      "rows": 2
+    }
+  ],
+  "priority_download_queue": [
+    {
+      "id": "pm-160051383",
+      "category": "Corse",
+      "title_fr": "Corte, matinée",
+      "source_url": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/aze_ppd05650_008.jpg?itok=EgVHOZqu",
+      "source_file": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "source_index": 1,
+      "identity_aliases": [
+        "pm-160051383"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "pm-160051372",
+      "category": "Corse",
+      "title_fr": "Croquis pour les calanques de Piana",
+      "source_url": "https://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/croquis-pour-les-calanques-de-piana",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/aze_ppd05665_011.jpg?itok=WJdSpC28",
+      "source_file": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "source_index": 2,
+      "identity_aliases": [
+        "pm-160051372"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "parismusees-ppd3576",
+      "category": "Corse",
+      "title_fr": "Maison à travers les arbres, dit aussi Maison à Piana (Corse)",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/maison-a-travers-les-arbres-dit-aussi-maison-a-piana-corse",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-1.jpg?itok=FfqR6Rd4",
+      "source_file": "v2/review/paris-musees-corse-2026-12-26.json",
+      "source_index": 1,
+      "identity_aliases": [
+        "parismusees-ppd3576"
+      ],
+      "conflicts": []
+    }
+  ],
+  "withheld_conflicts": [
+    {
+      "id": "pm-160021211",
+      "category": "Corse",
+      "title_fr": "Ajaccio",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_notice/public/atoms/images/PPA/47572-2.jpg?itok=wYalea9M",
+      "source_file": "v2/review/candidates-corse-cinema-2026-12-26.json",
+      "source_index": 0,
+      "identity_aliases": [
+        "pm-160021211",
+        "parismusees-ppd3577"
+      ],
+      "conflicts": [
+        "original_dimensions",
+        "geography"
+      ]
+    },
+    {
+      "id": "cma-1958.39",
+      "category": "Impressionnisme",
+      "title_fr": "Femme à la capeline rouge",
+      "source_url": "https://www.clevelandart.org/art/135382",
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3DFFFCD6DDAD8D7EC152F4C775455B0C5C1E8D6380C6B8090415E121F58678CB0A%26s%3D24247294%26se%3D116628280%26v%3D0%26f%3D1958.39_o5.jpg&w=640",
+      "source_file": "v2/review/cma-notices-2026-12-25.json",
+      "source_index": 0,
+      "identity_aliases": [
+        "cma-1958.39"
+      ],
+      "conflicts": [
+        "original_dimensions"
+      ]
+    }
+  ],
+  "run_checks": {
+    "local_api": "DNS CMA failed; grouped API unavailable via web",
+    "local_browser": "Chromium minimal data URL timed out (124); V2 browser not tested",
+    "public_browser": "not tested",
+    "source_policy": "https://www.clevelandart.org/open-access",
+    "promotion": "none"
+  }
+}
