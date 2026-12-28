@@ -33,6 +33,11 @@ function prepareCatalogue(rows,minimum=100){
     for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
     const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url','cinema_poster_verified','cinema_poster_evidence_url','dimensions_source'];
     const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
+    // La langue de la notice et celle de création peuvent différer : conserver
+    // les titres documentés et leur note publique sans exporter les notes internes.
+    for(const k of ['title_source','title_original_note']){
+      if(str(r[k]))out[k]=r[k].trim();
+    }
     out.image_audit={bytes:a.bytes,sha256:a.sha256,checked_at:a.checked_at};
     return out;
   });
@@ -77,6 +82,11 @@ function selfTest(){
  ()=>reject([{...r,source_url:'https://museum.example/with space'}])
  );
  cases.push(...['artist','institution','category'].flatMap(field=>[undefined,'','  ',42].map(value=>()=>reject([{...r,[field]:value}]))));
+ cases.push(
+ ()=>{const out=prepareCatalogue([{...r,title_original:'猿橋',title_source:'The Monkey Bridge',title_original_note:'Titre japonais transcrit dans la notice.',internal_note:'privé'}],1)[0];return out.title_original==='猿橋'&&out.title_source==='The Monkey Bridge'&&out.title_original_note==='Titre japonais transcrit dans la notice.'&&!Object.hasOwn(out,'internal_note');},
+ ()=>{const out=prepareCatalogue([{...r,title_source:'  ',title_original_note:{private:'ne pas diffuser'}}],1)[0];return !Object.hasOwn(out,'title_source')&&!Object.hasOwn(out,'title_original_note');},
+ ()=>{const out=prepareCatalogue([{...r,title_source:'  Title  ',title_original_note:'  Titre anglais de la notice.  '}],1)[0];return out.title_source==='Title'&&out.title_original_note==='Titre anglais de la notice.';}
+ );
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
 }
 export {prepareCatalogue};
@@ -140,3 +150,10 @@ else if(process.argv.length===3){
 // ni CLI Node complète, ni navigateur V2/public exécutés. API CMA groupée inaccessible via web,
 // DNS local en échec. Politique CC0 : https://www.clevelandart.org/open-access-api
 // Aucun catalogue promu, aucun déploiement, aucune dépense, IA suspendue.
+
+// 2026-12-28 18h10 : préserve la provenance linguistique des titres dans le paquet statique,
+// sans exporter les notes internes. 49/49 assertions synthétiques sur les fonctions exactes en V8.
+// Aucun test CLI complet ni navigateur V2/public ; Chromium minimal data: expiré (124),
+// DNS API CMA en échec. Documentation vérifiée : https://openaccess-api.clevelandart.org/api/docs
+// Politique CC0 : https://www.clevelandart.org/open-access. Aucun catalogue réel promu,
+// aucun déploiement, aucune dépense. IA suspendue.
