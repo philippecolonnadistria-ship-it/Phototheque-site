@@ -29,12 +29,32 @@ function inventory(batches) {
   }
   const groups=new Map();for(const [i,row] of rows.entries()){const k=root(i);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(row);}
   const documentary=r=>!rejected(r)&&r.rights_verified===true&&r.dimensions_verified===true&&r.title_fr_reviewed===true;
-  const dimensions=r=>[r.original_width_cm,r.original_height_cm].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0)?`${r.original_width_cm}x${r.original_height_cm}:explicit-wh`:clean(r.original_dimensions);
+  // Only reconcile explicit width/height evidence; never infer orientation from a bare pair.
+  const dimensions=r=>{
+    const raw=clean(r.original_dimensions);
+    const valid=x=>typeof x==='number'&&Number.isFinite(x)&&x>0;
+    const canonical=(w,h)=>w+'x'+h+':explicit-wh';
+    const numeric=[r.original_width_cm,r.original_height_cm].every(valid)?canonical(r.original_width_cm,r.original_height_cm):'';
+    const m=/^(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*cm\s*\(([^()]*)\)$/iu.exec(raw);
+    let labeled='';
+    if(m){
+      const parts=m[3].split(/[,;]/).map(v=>v.trim().toLowerCase());
+      const orientation=parts.filter(v=>/^(?:hauteur|largeur)\s*[x×]\s*(?:hauteur|largeur)$/u.test(v)).map(v=>v.replace(/\s+/g,'').replace('×','x'));
+      const other=parts.filter(v=>!/^(?:hauteur|largeur)\s*[x×]\s*(?:hauteur|largeur)$/u.test(v));
+      const a=Number(m[1].replace(',','.')),b=Number(m[2].replace(',','.'));
+      if(orientation.length===1&&other.length===1&&/^(?:hors|sans) cadre$/u.test(other[0])&&valid(a)&&valid(b)){
+        if(orientation[0]==='hauteurxlargeur')labeled=canonical(b,a);
+        if(orientation[0]==='largeurxhauteur')labeled=canonical(a,b);
+      }
+    }
+    if(numeric&&labeled&&numeric!==labeled)return 'contradictory:'+numeric+':'+labeled;
+    return numeric||labeled||raw;
+  };
   const field=(r,k)=>k==='original_dimensions'?dimensions(r):clean(r[k]);
   const identityGroups=[...groups.values()].map(g=>({
     ids:[...new Set(g.map(x=>x.r.id))],
     occurrences:g.map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url??null,rights_verified:r.rights_verified===true,dimensions_verified:r.dimensions_verified===true,title_fr_reviewed:r.title_fr_reviewed===true,image_verified:r.image_verified===true,rejected:rejected(r)})),
-    conflicts:['title_original','title_fr','original_dimensions','geography','image_url'].filter(k=>new Set(g.map(x=>field(x.r,k)).filter(Boolean)).size>1),
+    conflicts:['title_original','title_fr','original_dimensions','geography','image_url'].filter(k=>new Set(g.map(x=>field(x.r,k)).filter(Boolean)).size>1||(k==='original_dimensions'&&g.some(x=>dimensions(x.r).startsWith('contradictory:')))),
     blockedByRejection:g.some(x=>rejected(x.r)),
     auditCandidates:g.filter(({r})=>documentary(r)&&notice(r.image_url)&&notice(r.rights_url||r.rights_source)&&notice(r.dimensions_source)&&clean(r.title_fr)&&clean(r.artist)&&clean(r.original_dimensions)).map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url,title_fr:r.title_fr,category:r.category??null}))
   }));
@@ -51,7 +71,16 @@ function extraSelfTest(inventory){
  test(inventory({a:[r],b:[{...r,review_status:'rejected'}]}).readyForImageAudit.length===0,'rejected alias');
  test(inventory({a:[{...r,dimensions_source:''}]}).readyForImageAudit.length===0,'missing evidence');
  test(inventory({a:[r],b:[{...r,image_url:'https://example.org/b.jpg'}]}).readyForImageAudit.length===0,'different image needs review');
- return 7;
+ const explicit={...r,original_width_cm:79.8,original_height_cm:99,original_dimensions:'99 × 79,8 cm (hors cadre, hauteur × largeur)'};
+  const textOnly={...explicit,original_width_cm:undefined,original_height_cm:undefined};
+  test(inventory({a:[explicit],b:[textOnly]}).readyForImageAudit.length===1,'same dimensions with French explicit orientation');
+  test(inventory({a:[explicit],b:[{...textOnly,original_dimensions:'79.8 x 99 cm (largeur x hauteur, sans cadre)'}]}).readyForImageAudit.length===1,'equivalent width-first notation');
+  test(inventory({a:[explicit],b:[{...textOnly,original_dimensions:'99 × 79,8 cm (sans cadre ; ordre de la notice)'}]}).readyForImageAudit.length===0,'unknown orientation remains a conflict');
+  test(inventory({a:[explicit],b:[{...textOnly,original_dimensions:'99 × 79,8 cm (avec cadre, hauteur × largeur)'}]}).readyForImageAudit.length===0,'framed measurements not equated');
+  test(inventory({a:[explicit],b:[{...explicit,original_height_cm:98}]}).readyForImageAudit.length===0,'contradictory explicit fields remain conflict');
+  test(inventory({a:[{...explicit,original_height_cm:98}]}).readyForImageAudit.length===0,'single contradictory record blocked');
+  test(inventory({a:[explicit],b:[{...textOnly,original_dimensions:'99 × 79,8 cm (hors cadre, largeur × hauteur)'}]}).readyForImageAudit.length===0,'reversed orientation remains conflict');
+  return 14;
 }
 function selfTest(){
 const r={id:'a',institution:'Cleveland Museum of Art',accession:'X.1',source_url:'https://www.clevelandart.org/art/X.1',title_original:'Original',title_fr:'Titre',image_url:'https://example.org/a.jpg'};
@@ -74,3 +103,10 @@ const paths=process.argv.slice(2);if(paths[0]==='--self-test'){console.log((self
 // 2026-12-27 : wrappers rows, compteurs de lignes ignorées, blocage des alias rejetés,
 // rapprochement des dimensions numériques explicitement orientées, file d'audit sans conflit.
 // 7 assertions nouvelles exécutées dans un moteur JS ; ni CLI Node ni navigateur V2 testé.
+
+// 2026-12-28 : normalisation stricte des mesures hors cadre explicitement orientées,
+// sans déduire l'orientation d'une paire brute. 20 assertions synthétiques dans un moteur JS.
+// Notice CMA 1958.39 : 99 (H) × 79,8 (L) cm hors cadre, https://www.clevelandart.org/art/1958.39.
+// Notice CMA 2011.73 : 53,3 (H) × 63,5 (L) cm hors cadre, https://www.clevelandart.org/art/2011.73.
+// Le lieu représenté reste une preuve distincte. Aucune promotion ni validation image.
+// DNS CMA indisponible localement ; Chromium minimal délai dépassé (124), aucun test navigateur V2/public.
