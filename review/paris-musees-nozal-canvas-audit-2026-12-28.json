@@ -1,0 +1,93 @@
+{
+  "project": "La Fifoutheque",
+  "date": "2026-12-28",
+  "status": "review_only_not_publishable",
+  "notes": [
+    "Deux notices et manifestes IIIF ouverts le 28/12. Enrichissement des preuves, pas deux nouvelles œuvres uniques revendiquées : Corte déjà identifié dans les inventaires. Dédupliquer par identifiant de manifeste.",
+    "Écart de proportions calculé sur dimensions déclarées, pas sur images décodées. Contrôles structurels JavaScript sur 2 fiches, pas de tests unitaires de l'application.",
+    "Requêtes web directes vers les deux miniatures en échec; curl CMA et Paris Musées erreur DNS 6. Chromium minimal : délai dépassé 15 secondes, aucun DOM. Aucun test navigateur V2 ou public, aucun actif validé.",
+    "Aucune publication, dépense ou IA. Ne pas fusionner vers main."
+  ],
+  "records": [
+    {
+      "id": "parismusees:160051373",
+      "existing_aliases": [
+        "pm-160051373",
+        "parismusees-160051373"
+      ],
+      "title_fr": "Les calanques de Piana",
+      "title_original": "Les calanques de Piana",
+      "title_original_kind": "Titre français de la notice",
+      "artist": "Alexandre Nozal",
+      "date": "1903-04-27",
+      "category": "Corse",
+      "geography": "Corse",
+      "creation_place": "Corse",
+      "geography_evidence": "Titre localisé et description iconographique de la notice : paysage corse.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/les-calanques-de-piana",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160051373/manifest",
+      "institution": "Petit Palais, Paris Musées",
+      "drawing_reference": "Carnet de dessins n°2, dessin n°10",
+      "original_dimensions_cm": {
+        "width": 27.6,
+        "height": 21.9
+      },
+      "dimensions_verified": true,
+      "rights_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_status": "CC0 déclaré sur notice et canvas",
+      "rights_verified": false,
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/aze_ppd05650_012.jpg?itok=R4z8mqnF",
+      "large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd05650_012.jpg?itok=4vVw7KLD",
+      "declared_canvas_width": 3000,
+      "declared_canvas_height": 1250,
+      "declared_thumbnail_width": 300,
+      "declared_thumbnail_height": 125,
+      "declared_aspect_ratio": 2.4,
+      "original_aspect_ratio": 1.2602739726027399,
+      "aspect_ratio_relative_difference": 0.9043478260869562,
+      "image_verified": false,
+      "review_status": "hold_crop_review",
+      "review_note": "Rapport largeur/hauteur du canvas environ 2,4 contre 1,26 pour l'œuvre : possible double page ou marges. Vérifier visuellement avant recadrage non destructif, conserver l'original et documenter le cadrage. Ne pas publier automatiquement."
+    },
+    {
+      "id": "parismusees:160051383",
+      "existing_aliases": [
+        "pm-160051383",
+        "parismusees-160051383"
+      ],
+      "title_fr": "Corte, matinée",
+      "title_original": "Corte, matinée",
+      "title_original_kind": "Titre français de la notice",
+      "artist": "Alexandre Nozal",
+      "date": "1903-04-24",
+      "category": "Corse",
+      "geography": "Corse",
+      "creation_place": "Corse",
+      "geography_evidence": "Titre localisé et description iconographique de la notice : paysage corse.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "manifest_url": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+      "institution": "Petit Palais, Paris Musées",
+      "drawing_reference": "Carnet de dessins n°2, dessin n°6",
+      "original_dimensions_cm": {
+        "width": 27.6,
+        "height": 21.9
+      },
+      "dimensions_verified": true,
+      "rights_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_status": "CC0 déclaré sur notice et canvas",
+      "rights_verified": false,
+      "image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/thumbnail/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=OR811bmt",
+      "large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=4HrOHf3Z",
+      "declared_canvas_width": 3000,
+      "declared_canvas_height": 1251,
+      "declared_thumbnail_width": 300,
+      "declared_thumbnail_height": 125,
+      "declared_aspect_ratio": 2.3980815347721824,
+      "original_aspect_ratio": 1.2602739726027399,
+      "aspect_ratio_relative_difference": 0.9028255656344488,
+      "image_verified": false,
+      "review_status": "hold_crop_review",
+      "review_note": "Rapport largeur/hauteur du canvas environ 2,4 contre 1,26 pour l'œuvre : possible double page ou marges. Vérifier visuellement avant recadrage non destructif, conserver l'original et documenter le cadrage. Ne pas publier automatiquement."
+    }
+  ]
+}
