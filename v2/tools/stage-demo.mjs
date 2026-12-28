@@ -25,7 +25,7 @@ function prepareCatalogue(rows,minimum=100){
   const imageKey=x=>url(x)?x.split('#')[0]:'';
   const ids=new Set(),sources=new Set(),images=new Set(),hashes=new Set();
   return rows.map(r=>{
-    if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.artist)||!str(r.institution)||!str(r.category)||!str(r.original_dimensions)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
+    if(!r||!str(r.id)||r.id!==r.id.trim()||!str(r.title_fr)||!str(r.title_original)||!str(r.artist)||!str(r.institution)||!str(r.category)||!str(r.original_dimensions)||!url(r.dimensions_source)||![r.title_fr_reviewed,r.rights_verified,r.dimensions_verified,r.image_verified].every(x=>x===true)||!url(r.image_url)||!url(r.source_url)||!url(r.rights_url||r.rights_source))throw Error('Fiche non validée');
     const a=r.image_audit;
     if(!a||!Number.isSafeInteger(a.bytes)||a.bytes<1||typeof a.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(a.sha256)||!str(a.checked_at)||!Number.isFinite(Date.parse(a.checked_at))||![r.preview_width,r.preview_height].every(x=>Number.isSafeInteger(x)&&x>0))throw Error('Audit image absent ou incomplet');
     if(str(r.geography)&&(r.geography_verified!==true||!str(r.geography_evidence)||!url(r.geography_evidence_url)))throw Error('Lieu non documenté');
@@ -38,7 +38,7 @@ function prepareCatalogue(rows,minimum=100){
   });
 }
 function selfTest(){
- const r={id:'a',title_fr:'Titre',title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
+ const r={id:'a',title_fr:'Titre',title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',title_fr_reviewed:true,rights_verified:true,dimensions_verified:true,image_verified:true,original_dimensions:'10 × 20 cm',dimensions_source:'https://museum.example/1',source_url:'https://museum.example/1',rights_url:'https://museum.example/rights',image_url:'https://museum.example/1.jpg',preview_width:843,preview_height:600,image_audit:{bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T00:00:00Z'},internal_note:'not public'};
  const reject=(rows,n=1)=>{try{prepareCatalogue(rows,n);return false}catch{return true}};
  const cases=[
  ()=>{const fields={accession:'1930.2',date:'1900',geography:'Corse',geography_verified:true,geography_evidence:'Notice fictive',geography_evidence_url:'https://museum.example/evidence'};const out=prepareCatalogue([{...r,...fields}],1)[0];return Object.entries(fields).every(([k,v])=>out[k]===v)},
@@ -47,6 +47,8 @@ function selfTest(){
  ()=>reject([r],100),
  ()=>reject([{...r,image_verified:false}]),
  ()=>reject([{...r,rights_verified:false}]),
+ ...[null,'','http://museum.example/1','https://museum.example:443/1','https://museum.example/with space'].map(value=>()=>reject([{...r,dimensions_source:value}])),
+ ()=>prepareCatalogue([r],1)[0].dimensions_source===r.dimensions_source,
  ()=>reject([{...r,image_audit:null}]),
  ()=>reject([{...r,geography:'Corse'}]),
  ()=>reject([r,{...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'}],2),
@@ -132,3 +134,9 @@ else if(process.argv.length===3){
 // Chromium Playwright : page mémoire minimale réussie ; navigation HTTP locale minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de recette V2 ni publique.
 // API AIC : DNS local curl 6 ; quatre notices et URL IIIF inaccessibles via web. Documentation https://api.artic.edu/docs/ accessible.
 // Aucune image réelle validée, aucun catalogue promu, aucun déploiement. IA suspendue.
+
+// 2026-12-28 09h10 : justificatif HTTPS des dimensions obligatoire pour toute œuvre,
+// comme dans index.html. 46/46 assertions synthétiques sur les fonctions exactes en moteur JS ;
+// ni CLI Node complète, ni navigateur V2/public exécutés. API CMA groupée inaccessible via web,
+// DNS local en échec. Politique CC0 : https://www.clevelandart.org/open-access-api
+// Aucun catalogue promu, aucun déploiement, aucune dépense, IA suspendue.
