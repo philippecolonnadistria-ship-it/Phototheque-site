@@ -1,0 +1,77 @@
+{
+  "name": "La Fifoutheque",
+  "status": "review_only",
+  "date": "2026-12-28",
+  "records": [
+    {
+      "id": "aic-28560",
+      "institution": "Art Institute of Chicago",
+      "accession": "1926.417",
+      "title_fr": "La Chambre de Van Gogh à Arles",
+      "title_fr_reviewed": true,
+      "title_original": "The Bedroom",
+      "title_original_note": "Titre de la notice en anglais, non titre original attesté de l'artiste.",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "category": "Peinture — postimpressionnisme",
+      "source_url": "https://www.artic.edu/artworks/28560",
+      "geography": "France — Arles",
+      "geography_verified": true,
+      "geography_evidence": "La description de la notice et du manifeste situe la chambre représentée dans la Maison jaune à Arles ; le tableau a été peint à Saint-Rémy-de-Provence.",
+      "geography_evidence_url": "https://api.artic.edu/api/v1/artworks/28560",
+      "place_of_creation": "Saint-Rémy-de-Provence",
+      "original_dimensions": "73,6 × 92,3 cm (hauteur × largeur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/28560",
+      "institutional_public_domain_verified": true,
+      "rights_verified": false,
+      "rights_url": "https://www.artic.edu/open-access/open-access-images",
+      "institutional_rights_evidence": {
+        "consulted": "2026-12-28",
+        "source": "https://api.artic.edu/api/v1/artworks/28560",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "6644829f-f292-c5c4-a73c-0356a6fdbf0d",
+        "api_timestamp": "2026-12-28T12:54:21-06:00",
+        "source_updated_at": "2026-12-09T14:30:33-06:00",
+        "scope": "Statut de la notice vérifié. La politique de licence de la reproduction n'a pas pu être ouverte directement ; droits commerciaux non validés."
+      },
+      "image_url": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/843,/0/default.jpg",
+      "image_verified": false,
+      "iiif_manifest_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/28560/manifest.json",
+        "consulted": "2026-12-28",
+        "reported_width": 843,
+        "reported_height": 660,
+        "attribution": "Digital image courtesy of the Art Institute of Chicago.",
+        "manifest_has_explicit_license": false,
+        "scope": "Correspondance inventaire, identifiant, dimensions de l'œuvre et URL de l'aperçu. Dimensions pixels déclarées seulement ; aucun JPEG téléchargé ou décodé."
+      },
+      "image_master_pixels_reported": {
+        "width": 12614,
+        "height": 9875,
+        "source": "https://api.artic.edu/api/v1/artworks/28560"
+      }
+    }
+  ],
+  "notes": "Candidat supplémentaire distinct du lot de 100 AIC de référence (identifiant absent de ce lot). Ne pas compter comme œuvre validée et ne pas fusionner automatiquement dans le catalogue.",
+  "checks": {
+    "institutional_api": "accessible via lecteur web",
+    "institutional_manifest": "accessible via lecteur web",
+    "jpeg": "URL directe inaccessible",
+    "local_api": "échec DNS",
+    "local_browser": "Chromium minimal : ERR_BLOCKED_BY_ADMINISTRATOR ; recette V2 non effectuée",
+    "public_browser": "non effectué",
+    "unit_tests": "aucun nouveau test unitaire ; contrôle des correspondances documentaires uniquement",
+    "other_api_attempts_failed": [
+      21720,
+      87008,
+      25110
+    ],
+    "hosting": {
+      "source": "https://developers.cloudflare.com/pages/platform/limits/",
+      "pricing": "https://developers.cloudflare.com/pages/functions/pricing/",
+      "note": "Documentation revérifiée : 20 000 fichiers sur Free, requêtes statiques gratuites et illimitées, aucune activation. Catalogue final nécessite architecture sous plafond et vérification des conditions."
+    }
+  }
+}
