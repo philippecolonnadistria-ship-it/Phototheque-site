@@ -46,6 +46,18 @@ executed, no public browser test. CMA policy verified at
 https://www.clevelandart.org/open-access-api ; local API DNS failed (curl 6)
 and direct API web request unavailable. No real catalogue promotion,
 deployment or payment. IA suspended.
+2026-12-28: repaired synthetic browser fixtures after the universal
+dimensions_source gate was added. Every standard fixture now has a notice
+URL; added a missing-source rejection scenario. Eight checks (six on exact
+production validation functions in V8 with equivalent synthetic records,
+two static fixture checks) passed. Local Chromium 144.0.7559.96 minimal
+set_content/title check succeeded; full revised V2 browser test and public
+test NOT executed. CMA official CC0 policy and API v5 docs consulted:
+https://www.clevelandart.org/open-access-api
+https://openaccess-api.clevelandart.org/api/docs
+Grouped API direct web access failed and local DNS lookup failed again.
+No actual artwork/image promotion, deployment, paid workflow or AI.
+
 """
 import functools
 import json
@@ -62,7 +74,7 @@ SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="50"><rect widt
 def run():
     rows = [dict(id=str(i), title_fr=f'Épreuve {i:03d}', title_original=f'Fixture {i:03d}',
                  artist='Test local', institution='Musée fictif — test uniquement', rights_verified=True, image_verified=True, title_fr_reviewed=True, dimensions_verified=True,
-                 original_dimensions='30 × 40 cm', source_url=f'https://fixture.invalid/notice/{i}', rights_url='https://fixture.invalid/rights',
+                 original_dimensions='30 × 40 cm', dimensions_source=f'https://fixture.invalid/notice/{i}', source_url=f'https://fixture.invalid/notice/{i}', rights_url='https://fixture.invalid/rights',
                  image_url=f'https://fixture.invalid/{i}.svg', preview_width=40, preview_height=50,
                  image_audit=dict(bytes=100, sha256=f'{i:064x}', checked_at='2026-12-23T09:00:00Z'),
                  category='Peinture') for i in range(100)]
@@ -98,6 +110,10 @@ def run():
                      artist='', source_url='https://fixture.invalid/notice/105',
                      image_url='https://fixture.invalid/105.svg',
                      image_audit=dict(bytes=100, sha256=f'{105:064x}', checked_at='2026-12-23T09:00:00Z')))
+    rows.append(dict(rows[1], id='no-dimensions-source', title_fr='Dimensions sans source',
+                     dimensions_source='', source_url='https://fixture.invalid/notice/106',
+                     image_url='https://fixture.invalid/106.svg',
+                     image_audit=dict(bytes=100, sha256=f'{106:064x}', checked_at='2026-12-23T09:00:00Z')))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -159,7 +175,7 @@ def run():
                     page.locator('#next').click()
                 expect(page.locator('article')).to_have_count(5)
                 expect(page.locator('#next')).to_be_disabled()
-                for rejected in ('interdite', 'cinema sans preuve', 'corse sans preuve', 'institution absente', 'auteur absent'):
+                for rejected in ('interdite', 'cinema sans preuve', 'corse sans preuve', 'institution absente', 'auteur absent', 'dimensions sans source'):
                     page.locator('#q').fill(rejected)
                     expect(page.locator('article')).to_have_count(0)
                 page.locator('#q').fill('')
