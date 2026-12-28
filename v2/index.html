@@ -141,13 +141,30 @@ function provenance(r){
   if(place)safeLink(div,'Justificatif géographique',r.geography_evidence_url);
   return div;
 }
+// Préindexation unique à l'ouverture du catalogue : les changements de page ne refont pas la recherche.
+function createCatalogueSearch(rows){
+  const indexed=rows.map(record=>({record,category:categoryOf(record),geography:represented(record),
+    text:normalize([record.title_fr,record.title_original,record.artist,record.category,represented(record)].join(' '))}));
+  let previous=null,result=[];
+  return (query='',category='',geography='')=>{
+    const words=normalize(query).trim().split(/\s+/).filter(Boolean);
+    const key=JSON.stringify([words,category,geography]);
+    if(key!==previous){
+      result=indexed.filter(x=>(!category||x.category===category)&&(!geography||x.geography===geography)&&words.every(w=>x.text.includes(w))).map(x=>x.record);
+      previous=key;
+    }
+    return result;
+  };
+}
+let searchCatalogue=createCatalogueSearch([]);
 function populateFilters(){for(const [id,extract] of [['category',categoryOf],['geography',represented]]){const values=[...new Set(records.map(extract).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr'));for(const value of values)$(id).add(new Option(value,value))}}
-function render(){const q=normalize($('q').value).trim().split(/\s+/).filter(Boolean),cat=$('category').value,geo=$('geography').value;const filtered=records.filter(r=>(!cat||categoryOf(r)===cat)&&(!geo||represented(r)===geo)&&q.every(word=>normalize([r.title_fr,r.title_original,r.artist,r.category,represented(r)].join(' ')).includes(word)));const pages=Math.max(1,Math.ceil(filtered.length/size));page=Math.min(page,pages-1);$('grid').replaceChildren();for(const r of filtered.slice(page*size,(page+1)*size)){const a=document.createElement('article'),img=document.createElement('img'),h=document.createElement('h2'),p=document.createElement('p');img.alt=r.title_fr;img.loading='lazy';img.decoding='async';const rejectPreview=()=>{img.remove();const msg=document.createElement('p');msg.textContent='Image indisponible ou différente de l’aperçu contrôlé — œuvre non commandable';a.prepend(msg)};img.addEventListener('error',rejectPreview,{once:true});img.addEventListener('load',()=>{if(!previewMatches(r,img.naturalWidth,img.naturalHeight))rejectPreview()},{once:true});h.textContent=r.title_fr;p.textContent=r.artist||'';a.append(img,h,p,provenance(r));configure(r,a,img);$('grid').append(a);img.src=r.image_url}$('status').textContent=filtered.length?filtered.length+' œuvres':'Aucune œuvre validée disponible pour cette recherche.';$('page').textContent=(page+1)+' / '+pages;$('prev').disabled=page===0;$('next').disabled=page>=pages-1}
+function render(){const filtered=searchCatalogue($('q').value,$('category').value,$('geography').value);const pages=Math.max(1,Math.ceil(filtered.length/size));page=Math.min(page,pages-1);$('grid').replaceChildren();for(const r of filtered.slice(page*size,(page+1)*size)){const a=document.createElement('article'),img=document.createElement('img'),h=document.createElement('h2'),p=document.createElement('p');img.alt=r.title_fr;img.loading='lazy';img.decoding='async';const rejectPreview=()=>{img.remove();const msg=document.createElement('p');msg.textContent='Image indisponible ou différente de l’aperçu contrôlé — œuvre non commandable';a.prepend(msg)};img.addEventListener('error',rejectPreview,{once:true});img.addEventListener('load',()=>{if(!previewMatches(r,img.naturalWidth,img.naturalHeight))rejectPreview()},{once:true});h.textContent=r.title_fr;p.textContent=r.artist||'';a.append(img,h,p,provenance(r));configure(r,a,img);$('grid').append(a);img.src=r.image_url}$('status').textContent=filtered.length?filtered.length+' œuvres':'Aucune œuvre validée disponible pour cette recherche.';$('page').textContent=(page+1)+' / '+pages;$('prev').disabled=page===0;$('next').disabled=page>=pages-1}
 $('q').oninput=()=>{page=0;render()};$('category').onchange=$('geography').onchange=()=>{page=0;render()};$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
 // Afficher immédiatement le catalogue, même si les aperçus du panier restauré sont lents.
 async function activateCatalogue(){
   cartRestoring=true;
   try{
+    searchCatalogue=createCatalogueSearch(records);
     populateFilters();
     render();
     $('order').disabled=true;
@@ -191,3 +208,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-27 : provenance : distinction explicite entre titre source et titre français éditorial ; liens justificatifs dimensions et affiches cinéma lorsqu'ils existent et sont validés ; refus de liens à identifiants, espaces, hôtes locaux ou protocoles non HTTPS. 13/13 assertions V8 sur fonctions exactes, DOM et URL simulés, sans navigateur. Chromium minimal : expiration (124), CMA DNS curl 6 et API directe web inaccessible ; politique CC0 officielle https://www.clevelandart.org/open-access-api consultée, API v5 https://openaccess-api.clevelandart.org/api/docs, documentation AIC https://api.artic.edu/docs/ accessible, pages de licence AIC non accessibles. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
 
 <!-- 2026-12-28 : le contrôle du catalogue exige une URL HTTPS de justificatif des dimensions originales pour toutes les œuvres, et non uniquement les affiches cinéma. Régression reproduite avant correction ; 14/14 cas unitaires synthétiques sur les fonctions exactes dans V8, sans catalogue fictif enregistré. Chromium minimal : expiration (124), aucun test navigateur V2 ni public. CMA v5 : documentation https://openaccess-api.clevelandart.org/api/docs et politique https://www.clevelandart.org/open-access-api consultées ; endpoint groupé inaccessible via web et DNS local curl 6. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
+
+<!-- 2026-12-28 15h10 : préindexation des chaînes normalisées du catalogue et cache du dernier filtre pour ne pas rescanner jusqu'à 20 000 notices à chaque changement de page. Résultats comparés à l'ancien filtrage, ordre et géographie vérifiée inchangés. 23/23 assertions V8 sur la fonction extraite du nouveau HTML et 20 000 notices synthétiques (non enregistrées). Aucun nouveau test navigateur V2 ou public. Politique CC0 CMA consultée https://www.clevelandart.org/open-access-api ; requête directe web inaccessible, DNS local curl 6. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
