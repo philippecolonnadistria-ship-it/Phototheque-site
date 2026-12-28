@@ -1,0 +1,193 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-28",
+  "status": "review-only",
+  "records": [
+    {
+      "id": "parismusees-160021211",
+      "institution": "Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+      "accession": "PPD3577",
+      "title_fr": "Ajaccio",
+      "title_fr_reviewed": true,
+      "title_original": "Ajaccio",
+      "artist": "Henry Brokman",
+      "date": "1920",
+      "category": "Corse",
+      "geography": "France — Corse, Ajaccio",
+      "geography_verified": true,
+      "geography_evidence": "La notice indexe Ajaccio parmi les lieux représentés et décrit un paysage marin.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/ajaccio",
+      "original_dimensions": "13.3 × 9 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+      "rights_verified": true,
+      "rights_url": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest",
+      "rights_license": "CC0 1.0",
+      "rights_policy_url": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
+      "rights_evidence": {
+        "checked": "2026-12-28",
+        "canvas": "https://apicollections.parismusees.paris.fr/iiif/160021211/manifest/canvas/LPDP_47572-2",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+        "scope": "Mention CC0 attachée au canvas de la reproduction dans le manifeste institutionnel, confirmée par la fiche de collection. Respect du droit moral et crédit."
+      },
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/47572-2.jpg?itok=qDnMqBXx",
+      "image_verified": false,
+      "image_visual_check": {
+        "checked": "2026-12-28",
+        "status": "aperçu institutionnel affiché et examiné via consultation web, sans récupération des octets ni SHA-256 local"
+      },
+      "source_large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/47572-2.jpg?itok=duM_8Nbm",
+      "source_large_dimensions_reported": {
+        "width": 2910,
+        "height": 2160
+      },
+      "production_note": "Le visuel montre le dessin et un bord de montage.",
+      "editorial_status": "review-only; audit binaire et recette navigateur nécessaires"
+    },
+    {
+      "id": "parismusees-160051373",
+      "institution": "Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+      "accession": null,
+      "title_fr": "Les calanques de Piana",
+      "title_fr_reviewed": true,
+      "title_original": "Les calanques de Piana",
+      "artist": "Alexandre Nozal",
+      "date": "1903-04-27",
+      "category": "Corse",
+      "geography": "France — Corse, Piana",
+      "geography_verified": true,
+      "geography_evidence": "Le titre et la description iconographique identifient un paysage corse des calanques.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/les-calanques-de-piana",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/les-calanques-de-piana",
+      "original_dimensions": "27.6 × 21.9 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://apicollections.parismusees.paris.fr/iiif/160051373/manifest",
+      "rights_verified": true,
+      "rights_url": "https://apicollections.parismusees.paris.fr/iiif/160051373/manifest",
+      "rights_license": "CC0 1.0",
+      "rights_policy_url": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
+      "rights_evidence": {
+        "checked": "2026-12-28",
+        "canvas": "https://apicollections.parismusees.paris.fr/iiif/160051373/manifest/canvas/AZE_PPD05650_012",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+        "scope": "Mention CC0 attachée au canvas de la reproduction dans le manifeste institutionnel, confirmée par la fiche de collection. Respect du droit moral et crédit."
+      },
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_012.jpg?itok=Azm-mWgp",
+      "image_verified": false,
+      "image_visual_check": {
+        "checked": "2026-12-28",
+        "status": "aperçu institutionnel affiché et examiné via consultation web, sans récupération des octets ni SHA-256 local"
+      },
+      "source_large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd05650_012.jpg?itok=4vVw7KLD",
+      "source_large_dimensions_reported": {
+        "width": 3000,
+        "height": 1250
+      },
+      "production_note": "Double page de carnet visible ; le rapport de l'image diffère des dimensions de la notice. Ne pas proposer une reproduction au format original sans clarification.",
+      "editorial_status": "review-only; audit binaire et recette navigateur nécessaires"
+    },
+    {
+      "id": "parismusees-160051383",
+      "institution": "Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+      "accession": null,
+      "title_fr": "Corte, matinée",
+      "title_fr_reviewed": true,
+      "title_original": "Corte, matinée",
+      "artist": "Alexandre Nozal",
+      "date": "1903-04-24",
+      "category": "Corse",
+      "geography": "France — Corse, Corte",
+      "geography_verified": true,
+      "geography_evidence": "Le titre, la date et la description iconographique identifient un paysage corse de Corte.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/corte-matinee",
+      "original_dimensions": "27.6 × 21.9 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+      "rights_verified": true,
+      "rights_url": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest",
+      "rights_license": "CC0 1.0",
+      "rights_policy_url": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
+      "rights_evidence": {
+        "checked": "2026-12-28",
+        "canvas": "https://apicollections.parismusees.paris.fr/iiif/160051383/manifest/canvas/AZE_PPD05650_008",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+        "scope": "Mention CC0 attachée au canvas de la reproduction dans le manifeste institutionnel, confirmée par la fiche de collection. Respect du droit moral et crédit."
+      },
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/PPA/aze_ppd05650_008.jpg?itok=d0kJwNOf",
+      "image_verified": false,
+      "image_visual_check": {
+        "checked": "2026-12-28",
+        "status": "aperçu institutionnel affiché et examiné via consultation web, sans récupération des octets ni SHA-256 local"
+      },
+      "source_large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppd05650_008.jpg?itok=4HrOHf3Z",
+      "source_large_dimensions_reported": {
+        "width": 3000,
+        "height": 1251
+      },
+      "production_note": "Double page de carnet visible ; ne pas assimiler les dimensions de la notice au format de la reproduction entière.",
+      "editorial_status": "review-only; audit binaire et recette navigateur nécessaires"
+    },
+    {
+      "id": "parismusees-320358390",
+      "institution": "Musée Carnavalet - Histoire de Paris",
+      "accession": "G.40992",
+      "title_fr": "Vue de la maison natale de Napoléon Bonaparte à Ajaccio",
+      "title_fr_reviewed": true,
+      "title_original": "N° 12. / Vue de la maison ou est né Nap : Bonaparte à Ajaccio.",
+      "artist": "Anonyme ; Godefroy Engelmann (imprimeur-lithographe)",
+      "date": null,
+      "category": "Corse",
+      "geography": "France — Corse, Ajaccio",
+      "geography_verified": true,
+      "geography_evidence": "Le titre inscrit identifie la maison natale à Ajaccio ; la reproduction montre la façade.",
+      "geography_evidence_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/ndeg-12-vue-de-la-maison-ou-est-ne-nap-bonaparte-a-ajaccio",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/ndeg-12-vue-de-la-maison-ou-est-ne-nap-bonaparte-a-ajaccio",
+      "original_dimensions": "51.9 × 38.1 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://apicollections.parismusees.paris.fr/iiif/320358390/manifest",
+      "rights_verified": true,
+      "rights_url": "https://apicollections.parismusees.paris.fr/iiif/320358390/manifest",
+      "rights_license": "CC0 1.0",
+      "rights_policy_url": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
+      "rights_evidence": {
+        "checked": "2026-12-28",
+        "canvas": "https://apicollections.parismusees.paris.fr/iiif/320358390/manifest/canvas/AZE_CARG040992_001",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "CC0 Paris Musées / Musée Carnavalet - Histoire de Paris",
+        "scope": "Mention CC0 attachée au canvas de la reproduction dans le manifeste institutionnel, confirmée par la fiche de collection. Respect du droit moral et crédit."
+      },
+      "image_url": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama/public/atoms/images/CAR/aze_carg040992_001.jpg?itok=BblnR1N0",
+      "image_verified": false,
+      "image_visual_check": {
+        "checked": "2026-12-28",
+        "status": "aperçu institutionnel affiché et examiné via consultation web, sans récupération des octets ni SHA-256 local"
+      },
+      "source_large_image_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/aze_carg040992_001.jpg?itok=GwPVVb3X",
+      "source_large_dimensions_reported": {
+        "width": 2861,
+        "height": 2160
+      },
+      "production_note": "Estampe sur montage ; dimensions de l'œuvre, non du montage.",
+      "editorial_status": "review-only; audit binaire et recette navigateur nécessaires"
+    }
+  ],
+  "checks": {
+    "source_notices": 4,
+    "iiif_manifests": 4,
+    "cc0_canvas": 4,
+    "web_preview_visual_checks": 4,
+    "binary_audits": 0,
+    "promoted": 0,
+    "local_network": "curl vers CMA et Paris Musées : DNS non résolu (6). API AIC et CMA groupées non accessibles via web. Les quatre images haute définition du manifeste n'ont pas été accessibles directement via web.",
+    "browser_local": "Chromium Playwright démarré ; test HTTP localhost minimal bloqué ERR_BLOCKED_BY_ADMINISTRATOR. Pas de test fonctionnel de la boutique.",
+    "browser_public": "non effectué",
+    "unit_tests": "aucun nouveau test unitaire boutique",
+    "hosting": "aucune modification",
+    "notes": "Ne pas compter les quatre fiches dans le palier validé. Le lot AIC n'est pas modifié. Sources françaises CC0, non Gallica (licence commerciale payante selon https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica)."
+  }
+}
