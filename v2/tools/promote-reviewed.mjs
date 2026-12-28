@@ -59,7 +59,7 @@ function promote(input,auditInput,minimum=100){
     if(!nonempty(r.artist)||!nonempty(r.institution)||!nonempty(r.category))why.push('auteur / institution / collection');
     if(!https(r.source_url)||sources.get(canonical(r.source_url))!==1)why.push('notice');
     if(r.rights_verified!==true||!https(r.rights_url||r.rights_source))why.push('droits');
-    if(r.dimensions_verified!==true||!nonempty(r.original_dimensions))why.push('dimensions');
+    if(r.dimensions_verified!==true||!nonempty(r.original_dimensions)||!https(r.dimensions_source))why.push('dimensions');
     if(nonempty(r.geography)&&(r.geography_verified!==true||!nonempty(r.geography_evidence)||!https(r.geography_evidence_url)))why.push('géographie');
     if(!specialCollectionOk(r))why.push('collection spécifique non documentée');
     if(!https(r.image_url)||images.get(imageKey(r.image_url))!==1)why.push('URL image');
@@ -72,7 +72,7 @@ function promote(input,auditInput,minimum=100){
 }
 
 function selfTest(){
-  const r={id:'a',title_fr:'Titre',title_fr_reviewed:true,title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',rights_verified:true,rights_url:'https://museum.example/rights',source_url:'https://museum.example/1',original_dimensions:'10 × 20 cm',dimensions_verified:true,image_url:'https://museum.example/1.jpg'};
+  const r={id:'a',title_fr:'Titre',title_fr_reviewed:true,title_original:'Title',artist:'Auteur non identifié',institution:'Musée fictif',category:'Peinture',rights_verified:true,rights_url:'https://museum.example/rights',source_url:'https://museum.example/1',original_dimensions:'10 × 20 cm',dimensions_verified:true,dimensions_source:'https://museum.example/1',image_url:'https://museum.example/1.jpg'};
   const a={id:'a',image_url:r.image_url,ok:true,width:843,height:600,bytes:1000,sha256:'a'.repeat(64),checked_at:'2026-12-22T12:00:00Z'};
   const b={...r,id:'b',source_url:'https://museum.example/2',image_url:'https://museum.example/2.jpg'};
   const ba={...a,id:'b',image_url:b.image_url,sha256:'b'.repeat(64)};
@@ -81,6 +81,7 @@ function selfTest(){
     ['initial minimum',()=>!promote([r],[a]).ready],
     ['unverified rights rejected',()=>!promote([{...r,rights_verified:false}],[a],1).ready],
     ['unreviewed French title rejected',()=>!promote([{...r,title_fr_reviewed:false}],[a],1).ready],
+    ...([null,'','http://museum.example/1','https://museum.example:443/1','https://museum.example/with space'].map(value=>['dimensions source rejected '+value,()=>!promote([{...r,dimensions_source:value}],[a],1).ready])),
     ['unverified dimensions rejected',()=>!promote([{...r,dimensions_verified:false}],[a],1).ready],
     ['wrong image URL rejected',()=>!promote([r],[{...a,image_url:b.image_url}],1).ready],
     ['missing hash rejected',()=>!promote([r],[{...a,sha256:undefined}],1).ready],
@@ -145,3 +146,9 @@ else if(process.argv.length===5){
 // Chromium Playwright : page mémoire minimale réussie ; navigation HTTP locale minimale bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de recette V2 ni publique.
 // API AIC : DNS local curl 6 ; quatre notices et URL IIIF inaccessibles via web. Documentation https://api.artic.edu/docs/ accessible.
 // Aucune image réelle validée, aucun catalogue promu, aucun déploiement. IA suspendue.
+
+// 2026-12-28 09h10 : justificatif HTTPS des dimensions obligatoire pour toute œuvre,
+// comme dans index.html. 47/47 assertions synthétiques sur les fonctions exactes en moteur JS ;
+// ni CLI Node complète, ni navigateur V2/public exécutés. API CMA groupée inaccessible via web,
+// DNS local en échec. Politique CC0 : https://www.clevelandart.org/open-access-api
+// Aucun catalogue promu, aucun déploiement, aucune dépense, IA suspendue.
