@@ -142,15 +142,18 @@ function provenance(r){
   return div;
 }
 // Préindexation unique à l'ouverture du catalogue : les changements de page ne refont pas la recherche.
+function normalizeSearch(value){
+  return normalize(value).replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+}
 function createCatalogueSearch(rows){
   const indexed=rows.map(record=>({record,category:categoryOf(record),geography:represented(record),
-    text:normalize([record.title_fr,record.title_original,record.artist,record.category,represented(record)].join(' '))}));
+    text:normalizeSearch([record.title_fr,record.title_original,record.artist,record.category,represented(record)].join(' '))}));
   let previous=null,result=[];
   return (query='',category='',geography='')=>{
-    const words=normalize(query).trim().split(/\s+/).filter(Boolean);
+    const words=normalizeSearch(query).split(/\s+/).filter(Boolean);
     const key=JSON.stringify([words,category,geography]);
     if(key!==previous){
-      result=indexed.filter(x=>(!category||x.category===category)&&(!geography||x.geography===geography)&&words.every(w=>x.text.includes(w))).map(x=>x.record);
+      result=indexed.filter(x=>(!category||x.category===category)&&(!geography||x.geography===geography)&&words.every(w=>w.length===1?(' '+x.text+' ').includes(' '+w+' '):x.text.includes(w))).map(x=>x.record);
       previous=key;
     }
     return result;
@@ -210,3 +213,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-28 : le contrôle du catalogue exige une URL HTTPS de justificatif des dimensions originales pour toutes les œuvres, et non uniquement les affiches cinéma. Régression reproduite avant correction ; 14/14 cas unitaires synthétiques sur les fonctions exactes dans V8, sans catalogue fictif enregistré. Chromium minimal : expiration (124), aucun test navigateur V2 ni public. CMA v5 : documentation https://openaccess-api.clevelandart.org/api/docs et politique https://www.clevelandart.org/open-access-api consultées ; endpoint groupé inaccessible via web et DNS local curl 6. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
 
 <!-- 2026-12-28 15h10 : préindexation des chaînes normalisées du catalogue et cache du dernier filtre pour ne pas rescanner jusqu'à 20 000 notices à chaque changement de page. Résultats comparés à l'ancien filtrage, ordre et géographie vérifiée inchangés. 23/23 assertions V8 sur la fonction extraite du nouveau HTML et 20 000 notices synthétiques (non enregistrées). Aucun nouveau test navigateur V2 ou public. Politique CC0 CMA consultée https://www.clevelandart.org/open-access-api ; requête directe web inaccessible, DNS local curl 6. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
+
+<!-- 2026-12-29 : recherche tolérante aux ligatures françaises œ/æ et aux séparateurs typographiques (apostrophes, traits d’union) ; les mots d’une seule lettre sont recherchés comme mots entiers, sans modifier les filtres exacts ni la validation des notices. 18/18 assertions V8 sur les fonctions extraites du HTML, données synthétiques non enregistrées; régression « coeur » reproduite avant correction. Aucun test navigateur V2 ni public. CMA : politique CC0 https://www.clevelandart.org/open-access-api vérifiée ; endpoint groupé non accessible via web, DNS local curl 6. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
