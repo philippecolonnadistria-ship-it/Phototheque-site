@@ -8,6 +8,12 @@ PASS desktop 1280x800; PASS mobile 390x844; PASS missing catalogue.
 Normal page.goto blocked (ERR_BLOCKED_BY_ADMINISTRATOR), including intercepted test origin.
 The in-memory DOM test does not certify HTTP hosting, real images or public navigation.
 100 synthetic valid rows + one synthetic rejected row; no catalogue promoted.
+2026-12-29: updated fixtures for current gate (institution and evidence URLs),
+provenance link assertions, first price paragraph, and unexpected traffic checks.
+9/9 synthetic assertions against the exact current validation functions in a JS engine
+(Git blob 812bed844956c1c1a5e6e1e92e23e4e76483330e); old fixtures rejected 100% by current gate.
+Minimal Chromium set_content probe succeeded locally; full updated browser suite not run.
+No real images decoded. CMA API DNS and direct web endpoint still unavailable.
 Institutional API DNS failure locally; direct AIC/CMA requests via web also inaccessible.
 CMA policy: https://www.clevelandart.org/open-access
 AIC documentation: https://api.artic.edu/docs/
@@ -26,10 +32,12 @@ PIXEL = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQV
 
 def fixture(i):
     return dict(id=f'test-{i}', title_fr=f'Épreuve fictive {i:03}', title_original=f'Test {i:03}',
-                title_fr_reviewed=True, artist='Artiste fictif', category='Estampe' if i < 50 else 'Peinture',
+                title_fr_reviewed=True, artist='Artiste fictif', institution='Musée fictif', category='Estampe' if i < 50 else 'Peinture',
                 geography='Corse' if i == 0 else None, geography_verified=i == 0,
                 geography_evidence='Fixture synthétique' if i == 0 else '',
+                geography_evidence_url=f'{ORIGIN}/location/{i}' if i == 0 else None,
                 original_dimensions='20 × 30 cm', dimensions_verified=True,
+                dimensions_source=f'{ORIGIN}/notice/{i}',
                 rights_verified=True, image_verified=True,
                 source_url=f'{ORIGIN}/notice/{i}', rights_url=f'{ORIGIN}/rights',
                 image_url=f'{ORIGIN}/image/{i}.png', preview_width=1, preview_height=1,
@@ -41,7 +49,7 @@ ROWS.append(dict(fixture(100), rights_verified=False))
 def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore=False):
     page = browser.new_page(viewport=viewport)
     page.set_default_timeout(5000)
-    errors = []
+    errors, unexpected_requests = [], []
     page.on('pageerror', lambda e: errors.append(str(e)))
     # Inject a fixture transport in an isolated about:blank document; no network navigation.
     # The application HTML/JS is otherwise unchanged. Image decode uses actual data PNGs.
@@ -74,7 +82,10 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore
       srcDescriptor.set.call(this,url.endsWith('/1.png')?'data:image/png;base64,AAAA':'data:image/png;base64,{pixel}');
     }}}});
     </script>"""
-    page.route('**/*', lambda route: route.abort())
+    def reject_request(route):
+        unexpected_requests.append(route.request.url)
+        route.abort()
+    page.route('**/*', reject_request)
     page.set_content(HTML.decode('utf-8').replace('<script type="module">',shim+'<script type="module">',1),wait_until='domcontentloaded')
     expect(page).to_have_title('La Fifoutheque')
     if missing_catalogue:
@@ -115,12 +126,14 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore
         page.locator('#q').fill('epreuve fictive 000')
         card = page.locator('#grid article')
         expect(card).to_have_count(1)
-        expect(card.locator('a')).to_have_count(2)
+        expect(card.locator('a')).to_have_count(4)
+        expect(card.get_by_role('link', name='Justificatif des dimensions originales')).to_have_attribute('href', f'{ORIGIN}/notice/0')
+        expect(card.get_by_role('link', name='Justificatif géographique')).to_have_attribute('href', f'{ORIGIN}/location/0')
         selects = card.locator('select')
         selects.nth(0).select_option(label='50 × 70 cm')
         selects.nth(1).select_option(label='Toile')
         selects.nth(2).select_option(label='Protection mate')
-        expect(card.locator('form p')).to_contain_text('74,00')
+        expect(card.locator('form p').first).to_contain_text('74,00')
         card.locator('button').scroll_into_view_if_needed()
         expect(card.locator('button')).to_be_enabled()
         card.locator('button').click()
@@ -136,6 +149,7 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore
         expect(page.locator('#grid article')).to_have_count(0)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Horizontal overflow'
     assert not errors, errors
+    assert not unexpected_requests, unexpected_requests
     page.close()
 
 with sync_playwright() as p:
