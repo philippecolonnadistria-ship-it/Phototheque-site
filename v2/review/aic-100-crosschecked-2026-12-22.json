@@ -1850,7 +1850,7 @@
       "category": "Paysages",
       "geography": "France — Pourville",
       "geography_verified": true,
-      "original_dimensions": null,
+      "original_dimensions": "66,5 × 82,3 cm (hauteur × largeur, toile hors cadre)",
       "rights_url": "https://www.artic.edu/image-licensing",
       "prior_catalogue_license": "CC0 1.0",
       "rights_verified": false,
@@ -1858,11 +1858,11 @@
       "image_verified": false,
       "prior_thumbnail_path": "thumbs/m14620.jpg",
       "prior_thumbnail_indexed": true,
-      "editorial_status": "à vérifier",
+      "editorial_status": "Dimensions, sujet géographique, domaine public de l’œuvre et manifeste IIIF confirmés ; droits image et accès effectif non validés.",
       "category_status": "Classement éditorial préparatoire ; thème, pas attribution du médium",
-      "geography_evidence": "Toponyme explicite dans le titre source institutionnel de l’export : Cliff Walk at Pourville",
-      "geography_evidence_url": "https://www.artic.edu/artworks/14620",
-      "geography_review_scope": "Sujet géographique nommé par le titre ; non vérifié visuellement",
+      "geography_evidence": "La notice institutionnelle situe le paysage à Pourville en Normandie et identifie les deux promeneuses.",
+      "geography_evidence_url": "https://api.artic.edu/api/v1/artworks/14620",
+      "geography_review_scope": "Sujet documenté par la notice institutionnelle ; contrôle visuel non effectué.",
       "secondary_dimensions_evidence": {
         "dimensions": "66,5 × 82,3 cm (toile, hors cadre)",
         "source": "https://artwalkchicago.app/artwork/14620",
@@ -1870,7 +1870,36 @@
       },
       "rights_source": "https://www.artic.edu/image-licensing",
       "title_fr_review_note": "2026-12-22 : relecture éditoriale du titre français contre le titre source institutionnel enregistré ; noms propres et intitulés de séries conservés ou traduits. Ne constitue pas un titre français officiel du musée ni une validation des droits, des dimensions ou de l’image.",
-      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images"
+      "previous_rights_policy_url": "https://www.artic.edu/open-access/open-access-images",
+      "dimensions_verified": true,
+      "dimensions_source": "https://api.artic.edu/api/v1/artworks/14620",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/14620",
+        "consulted": "2026-12-29",
+        "is_public_domain": true,
+        "copyright_notice": null,
+        "image_id": "b0effb1c-ff23-bbaa-f809-9fd94e31c1a0",
+        "policy": "https://api.artic.edu/docs/#copyright",
+        "note": "Domaine public de l’œuvre confirmé ; licence commerciale de la reproduction non confirmée séparément."
+      },
+      "image_master_pixels_reported": {
+        "width": 6356,
+        "height": 5090,
+        "source": "https://api.artic.edu/api/v1/artworks/14620"
+      },
+      "iiif_manifest_evidence": {
+        "source": "https://api.artic.edu/api/v1/artworks/14620/manifest.json",
+        "consulted": "2026-12-29",
+        "accession": "1933.443",
+        "image_url": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/843,/0/default.jpg",
+        "reported_width": 843,
+        "reported_height": 675,
+        "attribution": "Digital image courtesy of the Art Institute of Chicago.",
+        "manifest_has_explicit_license": false,
+        "scope": "Correspondance exacte de la notice et de l’URL image. Dimensions déclarées, JPEG non téléchargé ni décodé."
+      },
+      "image_check_note": "2026-12-29 : URL IIIF directe non accessible via web ; dimensions du manifeste uniquement."
     },
     {
       "id": "aic-91",
@@ -4260,5 +4289,17 @@
     ],
     "source": "https://api.artic.edu/docs/",
     "scope": "Aucun changement des indicateurs de droits, images ou dimensions. Les dimensions secondaires sont des pistes à confirmer."
+  },
+  "institutional_review_2026_12_29": {
+    "source": "https://api.artic.edu/api/v1/artworks/14620",
+    "manifest": "https://api.artic.edu/api/v1/artworks/14620/manifest.json",
+    "counts": {
+      "records": 100,
+      "dimensions": 8,
+      "institutional_public_domain": 3,
+      "rights": 0,
+      "images": 0
+    },
+    "scope": "Une fiche enrichie; aucune promotion. CMA politique CC0 et API v5 consultées : https://www.clevelandart.org/open-access-api ; https://openaccess-api.clevelandart.org/api/docs. Endpoint CMA groupé inaccessible via web et DNS local (curl 6). AIC 82287 et 90048 non accessibles via web. Aucun test unitaire, navigateur local ou public effectué sur cette modification de données. Aucun déploiement."
   }
 }
