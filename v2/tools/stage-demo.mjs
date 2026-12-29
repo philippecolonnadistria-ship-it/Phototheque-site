@@ -32,7 +32,13 @@ function prepareCatalogue(rows,minimum=100){
     if(!specialCollectionOk(r))throw Error('Collection spéciale sans preuve documentaire');
     for(const [set,key] of [[ids,r.id],[sources,canon(r.source_url)],[images,imageKey(r.image_url)],[hashes,a.sha256.toLowerCase()]]){if(set.has(key))throw Error('Doublon');set.add(key);}
     const fields=['id','title_fr','title_original','artist','institution','accession','accession_number','date','date_display','category','original_dimensions','source_url','rights_url','rights_source','image_url','title_fr_reviewed','rights_verified','dimensions_verified','image_verified','preview_width','preview_height','geography','geography_verified','geography_evidence','geography_evidence_url','cinema_poster_verified','cinema_poster_evidence_url','dimensions_source'];
-    const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)).map(k=>[k,r[k]]));
+    // Les métadonnées publiques sont des scalaires. Refuser les structures imbriquées
+    // même sous un nom de champ autorisé : elles peuvent contenir des notes privées.
+    const booleanFields=new Set(['title_fr_reviewed','rights_verified','dimensions_verified','image_verified','geography_verified','cinema_poster_verified']);
+    const numberFields=new Set(['preview_width','preview_height']);
+    const out=Object.fromEntries(fields.filter(k=>Object.hasOwn(r,k)&&
+      (booleanFields.has(k)?typeof r[k]==='boolean':numberFields.has(k)?Number.isSafeInteger(r[k]):str(r[k]))
+    ).map(k=>[k,r[k]]));
     // La langue de la notice et celle de création peuvent différer : conserver
     // les titres documentés et leur note publique sans exporter les notes internes.
     for(const k of ['title_source','title_original_note']){
@@ -86,6 +92,10 @@ function selfTest(){
  ()=>{const out=prepareCatalogue([{...r,title_original:'猿橋',title_source:'The Monkey Bridge',title_original_note:'Titre japonais transcrit dans la notice.',internal_note:'privé'}],1)[0];return out.title_original==='猿橋'&&out.title_source==='The Monkey Bridge'&&out.title_original_note==='Titre japonais transcrit dans la notice.'&&!Object.hasOwn(out,'internal_note');},
  ()=>{const out=prepareCatalogue([{...r,title_source:'  ',title_original_note:{private:'ne pas diffuser'}}],1)[0];return !Object.hasOwn(out,'title_source')&&!Object.hasOwn(out,'title_original_note');},
  ()=>{const out=prepareCatalogue([{...r,title_source:'  Title  ',title_original_note:'  Titre anglais de la notice.  '}],1)[0];return out.title_source==='Title'&&out.title_original_note==='Titre anglais de la notice.';}
+ );
+ cases.push(
+ ()=>{const out=prepareCatalogue([{...r,accession:{secret:'private'},date:['private'],geography:42,geography_evidence_url:{private:'x'},cinema_poster_verified:'true'}],1)[0];return ['accession','date','geography','geography_evidence_url','cinema_poster_verified'].every(k=>!Object.hasOwn(out,k));},
+ ()=>{const out=prepareCatalogue([{...r,accession:'1930.2',date:'1900',geography_verified:false,image_audit:{...r.image_audit,private_note:'x'}}],1)[0];return out.accession==='1930.2'&&out.date==='1900'&&out.geography_verified===false&&out.preview_width===843&&!Object.hasOwn(out.image_audit,'private_note');}
  );
  cases.forEach((f,i)=>{if(!f())throw Error('FAIL '+(i+1))});return cases.length;
 }
@@ -157,3 +167,11 @@ else if(process.argv.length===3){
 // DNS API CMA en échec. Documentation vérifiée : https://openaccess-api.clevelandart.org/api/docs
 // Politique CC0 : https://www.clevelandart.org/open-access. Aucun catalogue réel promu,
 // aucun déploiement, aucune dépense. IA suspendue.
+
+// 2026-12-29 : empêcher la diffusion de structures internes imbriquées sous des noms
+// de métadonnées autorisés dans le paquet. Seuls les scalaires attendus sont conservés.
+// 51/51 tests unitaires synthétiques des fonctions exactes en V8 ; contrôle inter-portes
+// 100/100 fiches synthétiques acceptées après projection, et rejet du fichier réel de
+// 100 candidats. CLI Node et navigateur V2/public non exécutés. Aucun catalogue promu.
+// API CMA groupée inaccessible via web et DNS local en échec ; politique CC0 consultée :
+// https://www.clevelandart.org/open-access-api. Aucun déploiement, tarifs fictifs, IA suspendue.
