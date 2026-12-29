@@ -1381,6 +1381,15 @@
         "ordinary_fr_term_expired": true,
         "legal_source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
         "scope": "Indice biographique et calcul du délai patrimonial ordinaire en France (article L123-1), sous réserve de l’identité et de l’attribution de tous les coauteurs, règles particulières, droits moraux, droits de tiers et droits sur la reproduction. Ne constitue pas une validation commerciale de la fiche ou du fichier image."
+      },
+      "textile_dimension_review_2026_12_29": {
+        "source": "https://www.artic.edu/files/e7120ed7-7da0-430d-aa51-1479629de179/AIC_MuseumStudies_18-2_UPDF.pdf#page=7",
+        "source_type": "Publication institutionnelle, légende fig. 2 indexée ; PDF direct non accessible",
+        "dimensions": "97 × 65,5 cm",
+        "medium": "Panneau textile en coton imprimé",
+        "scope": "Dimensions du panneau inventorié, pas celles du raccord répétitif. À confirmer sur notice ou PDF intégral avant validation.",
+        "checked_at": "2026-12-29",
+        "verified": false
       }
     },
     {
@@ -1423,6 +1432,16 @@
         "ordinary_fr_term_expired": true,
         "legal_source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
         "scope": "Indice biographique et calcul du délai patrimonial ordinaire en France (article L123-1), sous réserve de l’identité et de l’attribution de tous les coauteurs, règles particulières, droits moraux, droits de tiers et droits sur la reproduction. Ne constitue pas une validation commerciale de la fiche ou du fichier image."
+      },
+      "textile_dimension_review_2026_12_29": {
+        "source": "https://meaninglayer.com/artwork/aic-102142/",
+        "source_type": "Source secondaire reprenant la notice AIC",
+        "dimensions": "218,5 × 126,9 cm",
+        "repeat_dimensions": "83,2 × 41,7 cm",
+        "medium": "Quatre panneaux de laine tissée assemblés",
+        "scope": "Dimensions de l'objet et du raccord distinctes ; ne pas déduire une tuile numérique ni la taille d'un papier peint. Confirmation institutionnelle nécessaire.",
+        "checked_at": "2026-12-29",
+        "verified": false
       }
     },
     {
@@ -4419,5 +4438,28 @@
     "tests": "Contrôles structurels : 100 identifiants distincts, correspondance exacte des numéros d’inventaire et variation attendue des seuls indicateurs dimensions. Aucun test unitaire de la boutique, navigateur local ou public effectué lors de cette modification.",
     "network": "DNS local CMA et AIC en échec (curl 6). Endpoint CMA direct non accessible via web. Endpoint AIC 27992 accessible mais hors lot. Politique CC0 CMA consultée : https://www.clevelandart.org/open-access-api. Aucun téléchargement ni décodage de reproduction.",
     "publication": "Aucune promotion, aucun déploiement. IA suspendue."
+  },
+  "textile_dimension_review_2026_12_29": {
+    "date": "2026-12-29",
+    "ids": [
+      "aic-39146",
+      "aic-102142"
+    ],
+    "before": {
+      "records": 100,
+      "dimensions": 16,
+      "rights": 0,
+      "images": 0
+    },
+    "after": {
+      "records": 100,
+      "dimensions": 16,
+      "rights": 0,
+      "images": 0
+    },
+    "scope": "Deux pistes documentaires sur textiles Morris ; conserver séparément dimensions de l'objet, raccord et dimensions de reproduction. Aucun droit, dimension ni image promu. Ne pas proposer de papier peint répétitif à partir du seul aperçu.",
+    "network": "CMA et AIC API directes non accessibles via web, DNS local CMA échec curl 6. PDF AIC direct non accessible ; légende indexée consultée, capture de page impossible.",
+    "tests": "Contrôle structurel des 100 identifiants distincts et invariance des compteurs. Aucun nouveau test unitaire ni navigateur local ou public.",
+    "publication": "Aucune. IA suspendue."
   }
 }
