@@ -100,7 +100,15 @@
       "source_url": "https://www.loc.gov/pictures/item/2001700143/",
       "dimensions_source": "https://www.loc.gov/pictures/item/2001700143/",
       "cinema_poster_evidence_url": "https://www.loc.gov/pictures/item/2001700143/",
-      "image_url": null
+      "image_url": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g09000/3g09000/3g09015v.jpg",
+      "image_review": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://www.loc.gov/pictures/item/2001700143/",
+        "source_evidence": "La notice indexée fournit explicitement l’URL JPEG de grande taille (180 kb), dérivée de la transparence couleur LC-USZC4-9015. Le JPEG n'a pas été récupéré ni décodé.",
+        "medium_url": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g09000/3g09000/3g09015r.jpg",
+        "master_url": "https://cdn.loc.gov/master/pnp/cph/3g00000/3g09000/3g09000/3g09015u.tif",
+        "master_scope": "TIFF annoncé de 45,8 Mo, non téléchargé, non validé pour impression."
+      }
     }
   ],
   "checks": {
@@ -111,6 +119,15 @@
     "unit_tests": "Contrôle JS structurel de ces 3 candidats uniquement ; pas de test unitaire boutique.",
     "hosting": "Cloudflare Pages Free : 20 000 fichiers et 500 builds mensuels, requêtes statiques gratuites et illimitées ; aucun compte créé. https://developers.cloudflare.com/pages/platform/limits/ ; https://developers.cloudflare.com/pages/functions/pricing/ . Les 20 000 images auto-hébergées + code dépasseraient la limite ; architecture finale à valider.",
     "deployment": "Aucun",
-    "ai": "Suspendue"
+    "ai": "Suspendue",
+    "follow_up_2026_12_29": {
+      "source": "https://www.loc.gov/pictures/item/2001700143/",
+      "result": "URL JPEG et TIFF documentées par la notice institutionnelle ; accès direct JPEG via lecteur web indisponible. Aucun droit ni audit binaire promu.",
+      "cma_source": "https://www.clevelandart.org/open-access-api",
+      "network": "API CMA : erreur DNS locale et requête groupée inaccessible via lecteur web.",
+      "browser": "Chromium minimal : délai dépassé ; aucune recette V2 locale ou publique.",
+      "checks": "Contrôle de structure et concordance identifiant de reproduction / URL ; pas de test unitaire boutique.",
+      "publication": false
+    }
   }
 }
