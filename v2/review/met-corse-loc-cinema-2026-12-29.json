@@ -1,0 +1,104 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-29",
+  "status": "review-only",
+  "records": [
+    {
+      "id": "met-16082",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "50.130.151kk verso",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "title_fr": "Corse, 1904 (extrait d’un carnet de croquis)",
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice source, traduction française éditoriale.",
+      "date": "1904",
+      "category": "Corse",
+      "geography": "Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre institutionnel explicitement localisé en Corse et inscription visible sur le panorama. Vue de montagnes depuis la mer ; localité précise non déterminée.",
+      "geography_evidence_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "original_dimensions": "14,9 × 21,9 cm (dimensions de la notice ; une page du carnet, non assimilées au format de la double-page numérisée)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/16082",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "medium": "Graphite et aquarelle sur papier",
+      "rights_url": "https://www.metmuseum.org/policies/terms-and-conditions",
+      "rights_evidence": {
+        "designation": "Public Domain",
+        "policy": "La politique du Met autorise l’usage commercial des images d’œuvres du domaine public identifiées Open Access sous CC0.",
+        "source": "https://www.metmuseum.org/art/collection/search/16082",
+        "policy_source": "https://www.metmuseum.org/policies/image-resources",
+        "checked_at": "2026-12-29",
+        "scope": "Domaine public indiqué sur la notice, politique CC0 institutionnelle consultée. Vérification finale du fichier et des éventuels droits tiers avant promotion."
+      },
+      "rights_verified": false,
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "image_verified": false,
+      "image_visual_check": {
+        "checked_at": "2026-12-29",
+        "method": "Lien image de la notice institutionnelle ouvert avec succès via consultation web, reproduction effectivement rendue et examinée : panorama côtier, pli central, inscription Corsica.",
+        "scope": "Image accessible via le service web ; téléchargement binaire local en échec. Pas d'empreinte SHA-256, ni dimensions intrinsèques mesurées, ni JPEG optimisé enregistré. Ne pas promouvoir."
+      },
+      "duplicate_group": "met-sargent-corsica-panorama-1904"
+    },
+    {
+      "id": "loc-2007676115",
+      "institution": "Library of Congress",
+      "accession": "2007676115",
+      "artist": "Non identifié dans la notice consultée",
+      "title_original": "The Pastime moving picture show",
+      "title_fr": "Le spectacle cinématographique Pastime",
+      "title_fr_reviewed": true,
+      "date": "1913",
+      "category": "Affiches cinéma",
+      "geography": null,
+      "geography_verified": false,
+      "original_dimensions": "76 × 58 cm (ordre de la notice)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.loc.gov/pictures/item/2007676115/",
+      "source_url": "https://www.loc.gov/pictures/item/2007676115/",
+      "cinema_poster_verified": true,
+      "cinema_poster_evidence_url": "https://www.loc.gov/pictures/item/2007676115/",
+      "rights_url": "https://www.loc.gov/research-centers/prints-and-photographs/researcher-resources/copyright-and-rights-and-restrictions-information/",
+      "rights_evidence": {
+        "designation": "No known restrictions on publication",
+        "scope": "Avis de la LOC, pas une licence CC0 ou garantie commerciale en France. Attribution et droits de la reproduction à contrôler.",
+        "checked_at": "2026-12-29"
+      },
+      "rights_verified": false,
+      "image_reference": "LC-DIG-ppmsc-03750",
+      "image_verified": false,
+      "image_check_note": "Notice indexée consultée, ouverture directe non accessible. Aucune image téléchargée ni URL JPEG vérifiée. Ne pas promouvoir."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "id": "met-16083",
+      "accession": "50.130.151ll recto",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16083",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image",
+      "duplicate_group": "met-sargent-corsica-panorama-1904",
+      "reason": "Les deux liens images officiels affichent visuellement la même double-page (montagnes, pli central et inscription identiques). Conserver une seule reproduction candidate même si les inventaires sont distincts. Comparaison SHA-256 à effectuer quand les fichiers seront téléchargeables."
+    }
+  ],
+  "review": {
+    "new_candidates": 2,
+    "visual_images_accessible_via_web": 1,
+    "excluded_visual_duplicates": 1,
+    "rights_verified": 0,
+    "image_verified": 0,
+    "promoted": 0,
+    "tests": "Contrôle structurel des identifiants, preuves et séparation du doublon. Aucun test unitaire de la boutique, navigateur local ou public.",
+    "network": "CMA : DNS local curl 6, endpoint groupé non accessible via web. Met : API JSON non accessible via web, deux liens images de notices effectivement rendus ; téléchargement local de la première image en échec. LOC : notice indexée accessible, ouverture directe en échec.",
+    "sources": [
+      "https://www.clevelandart.org/open-access-api",
+      "https://www.metmuseum.org/policies/image-resources",
+      "https://www.metmuseum.org/policies/terms-and-conditions",
+      "https://www.metmuseum.org/art/collection/search/16082",
+      "https://www.metmuseum.org/art/collection/search/16083",
+      "https://www.loc.gov/pictures/item/2007676115/"
+    ],
+    "publication": "Aucune. IA suspendue. Ancienne branche et Render non modifiés."
+  }
+}
