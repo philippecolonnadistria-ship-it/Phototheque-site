@@ -9,6 +9,8 @@ from PIL import Image
 
 AIC = re.compile(r'https://www\.artic\.edu/iiif/2/[a-fA-F0-9-]+/full/(?:400|843),/0/default\.jpg')
 CMA = re.compile(r'https://openaccess-cdn\.clevelandart\.org/([A-Za-z0-9][A-Za-z0-9.-]*)/\1_web\.jpg')
+# Narrow allowlist for the exact 640px institutional notice proxy; no arbitrary target.
+CMA_PROXY = re.compile(r'https://www\.clevelandart\.org/_next/image\?q=75&url=https%3A%2F%2Fpiction\.clevelandart\.org%2Fcma%2Fump\.di%3Fe%3D[0-9A-Fa-f]{32,128}%26s%3D[0-9]{1,12}%26se%3D[0-9]{1,12}%26v%3D[0-9]{1,6}%26f%3D[0-9]{4}\.[0-9]+(?:\.[0-9]+)*_o[0-9]+\.jpg&w=640')
 MIA = re.compile(r'https://api\.artsmia\.org/images/[1-9][0-9]*/large\.jpg')
 PARIS = re.compile(r'https://apicollections\.parismusees\.paris\.fr/sites/default/files/styles/thumbnail/collections/atoms/images/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+\.jpg\?itok=[A-Za-z0-9_-]+')
 MET_IIIF = re.compile(r'https://collectionapi\.metmuseum\.org/api/collection/v1/iiif/[1-9][0-9]*/[1-9][0-9]*/main-image')
@@ -28,7 +30,7 @@ def loc_supported(url):
     return all(x.endswith('00') and int(x) <= int(m[5]) for x in m.group(2, 3, 4)) and int(m[5]) - int(m[4]) < 100
 
 def supported(url):
-    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url) or loc_supported(url))
+    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or CMA_PROXY.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url) or loc_supported(url))
 
 def decode(data):
     if len(data) > MAX_BYTES:
@@ -90,6 +92,20 @@ class Tests(unittest.TestCase):
         self.assertTrue(supported('https://www.artic.edu/iiif/2/abcd-1234/full/843,/0/default.jpg'))
     def test_cma(self):
         self.assertTrue(supported('https://openaccess-cdn.clevelandart.org/1998.78.14/1998.78.14_web.jpg'))
+    def test_cma_notice_proxy(self):
+        base = 'https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D'
+        a = base + '3ADD11EFAEA511BECFBAB68FD8CEFF9C09AFF6A4665B0BFBB929F6285FBE718A%26s%3D24247294%26se%3D399313166%26v%3D5%26f%3D1993.9_o5.jpg&w=640'
+        b = base + '17919EA123D5A305A7A861A8FD28C954C4F26963337057AF7EED460C6FACE206%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1934.340_o5.jpg&w=640'
+        for u in [a, b]:
+            self.assertTrue(supported(u), u)
+        for u in [a.replace('www.clevelandart.org','www.clevelandart.org.evil.test'),
+                  a.replace('piction.clevelandart.org','piction.clevelandart.org.evil.test'),
+                  a.replace('https%3A','http%3A'), a.replace('ump.di','redirect'),
+                  a+'&x=1', a.replace('w=640','w=99999'),
+                  a.replace('1993.9_o5.jpg','..%2Ftest.jpg'),
+                  a.replace('%26s%3D','%26redirect%3D'),
+                  a.replace('q=75','q=100'), a.replace('o5.jpg','o5.png')]:
+            self.assertFalse(supported(u), u)
     def test_reject(self):
         for u in ['http://openaccess-cdn.clevelandart.org/1998.78.14/1998.78.14_web.jpg',
                   'https://openaccess-cdn.clevelandart.org/1998.78.14/other_web.jpg',
@@ -176,3 +192,18 @@ if __name__ == '__main__':
 # sur la nouvelle expression et sa fonction de contrôle (pas la suite entière).
 # Téléchargement CDN : DNS indisponible. Aucun décodage réel, ni validation
 # des droits, ni recette navigateur V2. Pas de publication ni de dépense.
+
+# 2026-12-29 23h10 : deux aperçus de notices CMA (1993.9, 1934.340)
+# entraient en revue mais étaient refusés par le filtre de transport. Autorise
+# uniquement la forme institutionnelle 640 px observée, cible Piction fixe,
+# paramètres stricts. Pas d'autorisation de redirection ni de fichier print.
+# 12 assertions locales Python sur l'expression exacte (2 URL de notices, 10
+# variantes invalides) réussies ; suite intégrale et transport non testés.
+# Notices https://www.clevelandart.org/art/1993.9 et
+# https://www.clevelandart.org/art/1934.340 ; droits CC0 :
+# https://www.clevelandart.org/open-access ; API v5 :
+# https://openaccess-api.clevelandart.org/api/docs . API et CDN en échec DNS
+# local (curl 6). Chromium minimal data: interrompu après 10 s (124),
+# pas de recette navigateur V2 ou publique. Aucun décodage institutionnel,
+# aucune promotion, aucun déploiement. IA suspendue. Si le proxy renvoie
+# autre chose que JPEG, le rejet MIME/décodage actuel reste obligatoire.
