@@ -2,7 +2,7 @@
   "name": "La Fifoutheque",
   "date": "2026-12-29",
   "status": "review-only",
-  "method": "Notices individuelles officielles et politique CC0 CMA consultées le 29 décembre. Essai des variantes CDN par inventaire, URL conservée uniquement si image affichée. Les traductions sont éditoriales. Ne pas additionner ces notices sans dédoublonner le stock préparatoire.",
+  "method": "Notices individuelles officielles et politique CC0 CMA consultées le 29 décembre. Essai des variantes CDN par inventaire, URL conservée uniquement si image affichée. Les traductions sont éditoriales. Ne pas additionner ces notices sans dédoublonner le stock préparatoire. Complément 21:10 : contrôle des liens image de notice pour les deux variantes CDN web inaccessibles ; séparation explicite de la vérification documentaire des droits et du contrôle binaire.",
   "checks": {
     "notice_count": 3,
     "web_variants_rendered": 1,
@@ -13,7 +13,20 @@
     "browser": "Chromium minimal data URL expiré après 12 s ; aucun test navigateur V2",
     "unit_tests": "aucun ; contrôle de structure des trois nouvelles notices dans JS",
     "public_browser": "non effectué",
-    "publication": false
+    "publication": false,
+    "recheck_2026_12_29_2110": {
+      "individual_notices": 3,
+      "documentary_rights_pass": 3,
+      "notice_proxy_previews_rendered": 2,
+      "cdn_preview_rendered": 1,
+      "local_binary_decodes": 0,
+      "local_dns": "échec résolution DNS API",
+      "container_download": "échec pour 1926.211_web.jpg",
+      "minimal_chromium": "expiration après 8 s, page data: ; recette V2 non effectuée",
+      "public_browser": "non effectué",
+      "publication": false,
+      "unit_tests": "aucun ; assertions structurelles sur les trois notices et correspondance des inventaires dans les deux URL publiques liées"
+    }
   },
   "records": [
     {
@@ -41,8 +54,8 @@
       "rights_url": "https://www.clevelandart.org/open-access",
       "rights_source": "https://www.clevelandart.org/art/108501",
       "institutional_open_access_notice": true,
-      "rights_verified": false,
-      "rights_evidence": "Notice individuelle autorisant copie, modification et distribution ; politique institutionnelle CC0 autorisant la réutilisation commerciale des images ouvertes. Vérification du fichier binaire et des éventuels droits tiers restante.",
+      "rights_verified": true,
+      "rights_evidence": "Notice individuelle Open Access et politique institutionnelle CC0 vérifiées le 29 décembre 2026 ; œuvre ancienne d’auteur mort en 1528. Validation documentaire indépendante du contrôle binaire.",
       "rights_checked_at": "2026-12-29",
       "image_url": "https://openaccess-cdn.clevelandart.org/1926.211/1926.211_web.jpg",
       "cdn_preview_observed": true,
@@ -52,7 +65,8 @@
       "visual_note": "Figure ailée, carré magique, polyèdre, chien et inscription MELENCOLIA I.",
       "image_verified": false,
       "image_check_note": "Lecture visuelle web uniquement pour les variantes observées. Pas d’octets locaux ni de SHA-256 ; URL non accessible laissée nulle.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "rights_verification_scope": "Validation documentaire : œuvre de Dürer (1471–1528), notice individuelle autorisant réutilisation et politique CC0 du musée couvrant les images ouvertes, y compris commercialement. Aucune restriction tierce signalée dans la notice consultée. Ne valide ni les octets ni une image provenant d'un tiers."
     },
     {
       "id": "cma-accession-1993.9",
@@ -79,18 +93,20 @@
       "rights_url": "https://www.clevelandart.org/open-access",
       "rights_source": "https://www.clevelandart.org/art/1993.9",
       "institutional_open_access_notice": true,
-      "rights_verified": false,
-      "rights_evidence": "Notice individuelle autorisant copie, modification et distribution ; politique institutionnelle CC0 autorisant la réutilisation commerciale des images ouvertes. Vérification du fichier binaire et des éventuels droits tiers restante.",
+      "rights_verified": true,
+      "rights_evidence": "Notice individuelle Open Access et politique institutionnelle CC0 vérifiées le 29 décembre 2026 ; œuvre ancienne d’auteur mort en 1528. Validation documentaire indépendante du contrôle binaire.",
       "rights_checked_at": "2026-12-29",
-      "image_url": null,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D3ADD11EFAEA511BECFBAB68FD8CEFF9C09AFF6A4665B0BFBB929F6285FBE718A%26s%3D24247294%26se%3D399313166%26v%3D5%26f%3D1993.9_o5.jpg&w=640",
       "cdn_preview_observed": false,
       "image_print_url": "https://openaccess-cdn.clevelandart.org/1993.9/1993.9_print.jpg",
       "cdn_print_observed": true,
       "web_visual_reviewed": true,
       "visual_note": "Rhinocéros de profil, inscription RHINOCERVS, date 1515 et monogramme AD.",
       "image_verified": false,
-      "image_check_note": "Lecture visuelle web uniquement pour les variantes observées. Pas d’octets locaux ni de SHA-256 ; URL non accessible laissée nulle.",
-      "review_status": "pending"
+      "image_check_note": "Aperçu optimisé directement lié dans la notice et rendu par lecteur web ; URL de proxy institutionnel potentiellement temporaire. Variante CDN web indisponible. Aucun téléchargement binaire local, aucune empreinte ; à auditer et conserver localement avant promotion.",
+      "review_status": "pending",
+      "rights_verification_scope": "Validation documentaire : œuvre de Dürer (1471–1528), notice individuelle autorisant réutilisation et politique CC0 du musée couvrant les images ouvertes, y compris commercialement. Aucune restriction tierce signalée dans la notice consultée. Ne valide ni les octets ni une image provenant d'un tiers.",
+      "notice_preview_observed": true
     },
     {
       "id": "cma-accession-1934.340",
@@ -117,18 +133,21 @@
       "rights_url": "https://www.clevelandart.org/open-access",
       "rights_source": "https://www.clevelandart.org/art/1934.340",
       "institutional_open_access_notice": true,
-      "rights_verified": false,
-      "rights_evidence": "Notice individuelle autorisant copie, modification et distribution ; politique institutionnelle CC0 autorisant la réutilisation commerciale des images ouvertes. Vérification du fichier binaire et des éventuels droits tiers restante.",
+      "rights_verified": true,
+      "rights_evidence": "Notice individuelle Open Access et politique institutionnelle CC0 vérifiées le 29 décembre 2026 ; œuvre ancienne d’auteur mort en 1528. Validation documentaire indépendante du contrôle binaire.",
       "rights_checked_at": "2026-12-29",
-      "image_url": null,
+      "image_url": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D17919EA123D5A305A7A861A8FD28C954C4F26963337057AF7EED460C6FACE206%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D1934.340_o5.jpg&w=640",
       "cdn_preview_observed": false,
       "image_print_url": null,
       "cdn_print_observed": false,
-      "web_visual_reviewed": false,
-      "visual_note": null,
+      "web_visual_reviewed": true,
+      "visual_note": "Créature marine anthropomorphe portant une femme, ville et château en arrière-plan, monogramme AD au bas de l’estampe.",
       "image_verified": false,
-      "image_check_note": "Lecture visuelle web uniquement pour les variantes observées. Pas d’octets locaux ni de SHA-256 ; URL non accessible laissée nulle.",
-      "review_status": "pending"
+      "image_check_note": "Aperçu optimisé directement lié dans la notice et rendu par lecteur web ; URL de proxy institutionnel potentiellement temporaire. Variante CDN web indisponible. Aucun téléchargement binaire local, aucune empreinte ; à auditer et conserver localement avant promotion.",
+      "review_status": "pending",
+      "rights_verification_scope": "Validation documentaire : œuvre de Dürer (1471–1528), notice individuelle autorisant réutilisation et politique CC0 du musée couvrant les images ouvertes, y compris commercialement. Aucune restriction tierce signalée dans la notice consultée. Ne valide ni les octets ni une image provenant d'un tiers.",
+      "notice_preview_observed": true,
+      "geography_note": "La notice identifie le château de Nuremberg dans un paysage mythologique ; aucun classement comme vue géographique documentaire."
     }
   ]
 }
