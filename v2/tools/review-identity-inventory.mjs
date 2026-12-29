@@ -58,8 +58,26 @@ function inventory(batches) {
     blockedByRejection:g.some(x=>rejected(x.r)),
     auditCandidates:g.filter(({r})=>documentary(r)&&notice(r.image_url)&&notice(r.rights_url||r.rights_source)&&notice(r.dimensions_source)&&clean(r.title_fr)&&clean(r.artist)&&clean(r.original_dimensions)).map(({file,index,r})=>({file,index,id:r.id,source_url:r.source_url,image_url:r.image_url,title_fr:r.title_fr,category:r.category??null}))
   }));
-  const readyForImageAudit=identityGroups.filter(g=>!g.blockedByRejection&&!g.conflicts.length&&g.auditCandidates.length).map(g=>g.auditCandidates[0]);
-  return {inputFiles:Object.keys(batches).length,ignoredFiles,skippedRows,occurrences:rows.length,distinctIdentityGroups:groups.size,duplicateOccurrences:rows.length-groups.size,groupsWithDocumentaryReview:identityGroups.filter(g=>!g.blockedByRejection&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed)).length,groupsWithAllFlagsOnSameRecord:identityGroups.filter(g=>!g.blockedByRejection&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed&&x.image_verified)).length,readyForImageAudit,withheldConflicts:identityGroups.filter(g=>g.conflicts.length||g.blockedByRejection).map(g=>({ids:g.ids,conflicts:g.conflicts,blockedByRejection:g.blockedByRejection})),duplicates:identityGroups.filter(g=>g.occurrences.length>1)};
+  // A single asset may appear under several institutional identities.
+  // Keep the identities distinct, quarantine the shared asset, and never
+  // infer equivalence of different proxy query strings.
+  const assetGroups=new Map(),manifestGroups=new Map();
+  const register=(map,key,g)=>{if(!key)return;if(!map.has(key))map.set(key,new Set());map.get(key).add(g);};
+  const imageIdentity=v=>{const m=/^https:\/\/([a-z0-9.-]+\.[a-z]{2,})(\/[^?#\s]*)?(\?[^#\s]*)?(?:#[^\s]*)?$/i.exec(clean(v));return m&&!clean(v).includes('\\')?'https://'+m[1].toLowerCase()+(m[2]||'/')+(m[3]||''):'';};
+  const parisManifest=v=>{const m=/^https:\/\/apicollections\.parismusees\.paris\.fr\/iiif\/([0-9]+)\/manifest\/?$/i.exec(clean(v));return m?'paris:'+m[1]:'';};
+  for(const [i,g] of [...groups.values()].entries()){
+    const output=identityGroups[i];
+    for(const {r} of g){
+      register(assetGroups,imageIdentity(r.image_url),output);
+      if(institution(r)==='parismuseescollections.paris.fr')register(manifestGroups,parisManifest(r.iiif_manifest||r.manifest_url),output);
+    }
+  }
+  for(const [map,reason] of [[assetGroups,'shared_image_across_identities'],[manifestGroups,'shared_manifest_across_identities']]){
+    for(const set of map.values())if(set.size>1)for(const g of set)if(!g.conflicts.includes(reason))g.conflicts.push(reason);
+  }
+  const eligible=g=>!g.blockedByRejection&&!g.conflicts.length;
+  const readyForImageAudit=identityGroups.filter(g=>eligible(g)&&g.auditCandidates.length).map(g=>g.auditCandidates[0]);
+  return {inputFiles:Object.keys(batches).length,ignoredFiles,skippedRows,occurrences:rows.length,distinctIdentityGroups:groups.size,duplicateOccurrences:rows.length-groups.size,groupsWithDocumentaryReview:identityGroups.filter(g=>!g.blockedByRejection&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed)).length,groupsWithAllFlagsOnSameRecord:identityGroups.filter(g=>eligible(g)&&g.occurrences.some(x=>x.rights_verified&&x.dimensions_verified&&x.title_fr_reviewed&&x.image_verified)).length,readyForImageAudit,withheldConflicts:identityGroups.filter(g=>g.conflicts.length||g.blockedByRejection).map(g=>({ids:g.ids,conflicts:g.conflicts,blockedByRejection:g.blockedByRejection})),duplicates:identityGroups.filter(g=>g.occurrences.length>1)};
 }
 function extraSelfTest(inventory){
  const r={id:'a',institution:'Cleveland Museum of Art',accession:'X.1',source_url:'https://www.clevelandart.org/art/X.1',title_original:'Original',title_fr:'Titre',artist:'Artiste',original_dimensions:'10 × 20 cm',original_width_cm:10,original_height_cm:20,rights_verified:true,dimensions_verified:true,title_fr_reviewed:true,rights_url:'https://www.clevelandart.org/open-access',dimensions_source:'https://www.clevelandart.org/art/X.1',image_url:'https://example.org/a.jpg'};
@@ -80,7 +98,17 @@ function extraSelfTest(inventory){
   test(inventory({a:[explicit],b:[{...explicit,original_height_cm:98}]}).readyForImageAudit.length===0,'contradictory explicit fields remain conflict');
   test(inventory({a:[{...explicit,original_height_cm:98}]}).readyForImageAudit.length===0,'single contradictory record blocked');
   test(inventory({a:[explicit],b:[{...textOnly,original_dimensions:'99 × 79,8 cm (hors cadre, largeur × hauteur)'}]}).readyForImageAudit.length===0,'reversed orientation remains conflict');
-  return 14;
+  const sibling={...r,id:'b',accession:'X.2',source_url:'https://clevelandart.org/art/X.2'};
+  const shared=inventory({a:[r],b:[sibling]});
+  test(shared.distinctIdentityGroups===2&&shared.readyForImageAudit.length===0&&shared.withheldConflicts.every(g=>g.conflicts.includes('shared_image_across_identities')),'shared image quarantines two identities');
+  test(inventory({a:[{...r,image_verified:true}],b:[{...sibling,image_verified:true}]}).groupsWithAllFlagsOnSameRecord===0,'conflicted images excluded from fully flagged count');
+  test(inventory({a:[r],b:[{...sibling,image_url:r.image_url+'#detail'}]}).readyForImageAudit.length===0,'fragments do not change asset identity');
+  test(inventory({a:[r],b:[{...sibling,image_url:r.image_url+'?variant=other'}]}).readyForImageAudit.length===2,'different query not assumed same binary');
+  const p={...r,id:'p1',accession:'P1',institution:'Paris Musées',source_url:'https://parismuseescollections.paris.fr/fr/node/123',iiif_manifest:'https://apicollections.parismusees.paris.fr/iiif/456/manifest'};
+  const q={...p,id:'p2',accession:'P2',source_url:'https://parismuseescollections.paris.fr/fr/node/124',image_url:'https://example.org/b.jpg'};
+  test(inventory({a:[p],b:[q]}).withheldConflicts.every(g=>g.conflicts.includes('shared_manifest_across_identities'))&&inventory({a:[p],b:[q]}).readyForImageAudit.length===0,'shared Paris manifest not counted twice before review');
+  test(inventory({a:[p],b:[{...p,id:'alias'}]}).readyForImageAudit.length===1,'aliases of one identity do not trigger shared manifest conflict');
+  return 20;
 }
 function selfTest(){
 const r={id:'a',institution:'Cleveland Museum of Art',accession:'X.1',source_url:'https://www.clevelandart.org/art/X.1',title_original:'Original',title_fr:'Titre',image_url:'https://example.org/a.jpg'};
@@ -110,3 +138,5 @@ const paths=process.argv.slice(2);if(paths[0]==='--self-test'){console.log((self
 // Notice CMA 2011.73 : 53,3 (H) × 63,5 (L) cm hors cadre, https://www.clevelandart.org/art/2011.73.
 // Le lieu représenté reste une preuve distincte. Aucune promotion ni validation image.
 // DNS CMA indisponible localement ; Chromium minimal délai dépassé (124), aucun test navigateur V2/public.
+
+// 2026-12-29 : les images ou manifestes Paris Musées partagés entre identités distinctes bloquent la file d’audit ; pas de fusion automatique. Les groupes en conflit ne sont plus comptés parmi les fiches portant tous les indicateurs. 26 assertions synthétiques sur le code exact (moteur JS), pas de recette navigateur V2. Réseau CMA : DNS local en échec, API directe web inaccessible. Aucun catalogue promu.
