@@ -1,0 +1,70 @@
+{
+  "identity": "La Fifoutheque",
+  "checked_on": "2026-12-29",
+  "purpose": "Revue manuelle hors catalogue ; ne pas compter dans le palier validé. Le statut des droits repose sur les notices Public Domain et la politique CC0 du Met. Les aperçus ont été ouverts visuellement, sans accès à leurs octets ni validation de qualité d’impression.",
+  "records": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "rights_label": "Public Domain / Open Access CC0",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "dimensions_verified": true,
+      "title_fr_reviewed": false,
+      "image_verified": false,
+      "image_web_visually_opened_at": "2026-12-29",
+      "status": "review_only",
+      "image_audit": null,
+      "id": "met-16082",
+      "accession": "50.130.151kk verso",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "title_fr": "Corse, 1904 (extrait d’un carnet de croquis)",
+      "artist": "Mary Newbold Sargent (1826–1906)",
+      "date": "1904",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/16082",
+      "original_dimensions": "14.9 × 21.9 cm (ordre de la notice)",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "category": "Corse",
+      "geography": "Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre institutionnel explicitement localisé en Corse ; dessin de paysage côtier. Aucun village précis identifié.",
+      "geography_evidence_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "review_note": "Reproduction affichée via le lien institutionnel ; pas de téléchargement binaire local ni SHA-256. Ne pas déduire le ratio de reproduction du format de la feuille : l'image montre une double page."
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "rights_label": "Public Domain / Open Access CC0",
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_verified": true,
+      "dimensions_verified": true,
+      "title_fr_reviewed": false,
+      "image_verified": false,
+      "image_web_visually_opened_at": "2026-12-29",
+      "status": "review_only",
+      "image_audit": null,
+      "id": "met-812230",
+      "accession": "53.600.1530",
+      "title_original": "The Corsican Fishermen",
+      "title_fr": "Les pêcheurs corses",
+      "artist": "Robert Daudet, d’après Joseph Vernet",
+      "date": "1767",
+      "source_url": "https://www.metmuseum.org/art/collection/search/812230",
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/812230",
+      "original_dimensions": "34.3 × 43.2 cm (feuille rognée, ordre de la notice)",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/812230/1831421/main-image",
+      "category": "Marines",
+      "geography_verified": false,
+      "review_note": "Titre français inscrit sur la gravure. Le titre concerne des pêcheurs corses, mais ne prouve pas à lui seul que le lieu représenté se trouve en Corse. Ne pas inclure dans le filtre Corse sans preuve complémentaire. Image affichée par le lien institutionnel ; pas de SHA-256 local."
+    }
+  ],
+  "excluded_geography": [
+    {
+      "source_url": "https://www.clevelandart.org/art/2003.284",
+      "reason": "Corsica e Satiro : scène mythologique ; ne prouve pas un paysage corse."
+    },
+    {
+      "source_url": "https://www.clevelandart.org/art/1916.1535",
+      "reason": "Corsèque : arme dont le nom évoque la Corse, non une représentation de l’île."
+    }
+  ]
+}
