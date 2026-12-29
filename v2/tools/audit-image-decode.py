@@ -14,14 +14,21 @@ PARIS = re.compile(r'https://apicollections\.parismusees\.paris\.fr/sites/defaul
 MET_IIIF = re.compile(r'https://collectionapi\.metmuseum\.org/api/collection/v1/iiif/[1-9][0-9]*/[1-9][0-9]*/main-image')
 MET_CDN = re.compile(r'https://images\.metmuseum\.org/CRDImages/[a-z]{2}/(?:original|web-large)/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg')
 PARIS_NOTICE = re.compile(r'https://www\.parismuseescollections\.paris\.fr/sites/default/files/styles/pm_notice/public/atoms/images/[A-Za-z0-9_-]+/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg\?itok=[A-Za-z0-9_-]+')
+LOC_CPH = re.compile(r'https://cdn\.loc\.gov/service/pnp/cph/([0-9][a-z])([0-9]{5})/\1([0-9]{5})/\1([0-9]{5})/\1([0-9]{5})[rv]\.jpg')
 MAX_BYTES = 12 * 1024 * 1024
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
 
+def loc_supported(url):
+    m = LOC_CPH.fullmatch(url)
+    if not m:
+        return False
+    return all(x.endswith('00') and int(x) <= int(m[5]) for x in m.group(2, 3, 4)) and int(m[5]) - int(m[4]) < 100
+
 def supported(url):
-    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url))
+    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url) or loc_supported(url))
 
 def decode(data):
     if len(data) > MAX_BYTES:
@@ -69,6 +76,16 @@ def main():
     return 0 if report and all(r['ok'] for r in report) else 1
 
 class Tests(unittest.TestCase):
+    def test_loc_cph(self):
+        root = 'https://cdn.loc.gov/service/pnp/cph/3g00000/3g09000/3g09000/'
+        for suffix in ['3g09015v.jpg', '3g09015r.jpg']:
+            self.assertTrue(supported(root + suffix))
+        for url in [root + '3g09015_150px.jpg', root + '3g09015u.tif',
+                    root + '3g09115v.jpg', root + '3g09015v.jpg?x=1',
+                    root + '4g09015v.jpg',
+                    root.replace('cdn.loc.gov', 'cdn.loc.gov.evil.test') + '3g09015v.jpg']:
+            self.assertFalse(supported(url))
+
     def test_aic(self):
         self.assertTrue(supported('https://www.artic.edu/iiif/2/abcd-1234/full/843,/0/default.jpg'))
     def test_cma(self):
@@ -153,3 +170,9 @@ if __name__ == '__main__':
 # DNS local CMA, Met et Paris Musées : curl 6 ; aucun nouvel actif décodé.
 # Chromium minimal data: interrompu après 12 s (124), aucun test navigateur V2/public.
 # Aucun catalogue promu, aucun déploiement, IA suspendue.
+
+# 2026-12-29 : URL LOC CPH, JPEG r/v, dérivée d'une notice officielle :
+# https://www.loc.gov/pictures/item/2001700143/ . 8 assertions Python locales
+# sur la nouvelle expression et sa fonction de contrôle (pas la suite entière).
+# Téléchargement CDN : DNS indisponible. Aucun décodage réel, ni validation
+# des droits, ni recette navigateur V2. Pas de publication ni de dépense.
