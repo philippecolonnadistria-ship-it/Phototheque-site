@@ -1,0 +1,136 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-30",
+  "status": "review-only",
+  "records": [
+    {
+      "id": "met-16082",
+      "institution": "The Metropolitan Museum of Art",
+      "source_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "rights_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_verified": true,
+      "license": "CC0",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "Public Domain",
+        "policy": "https://www.metmuseum.org/hubs/open-access",
+        "scope": "Notice de l’objet portant sur l’image principale, avec accès ouvert aux usages commerciaux et non commerciaux. Ne dispense pas de contrôler les droits de tiers."
+      },
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16082/12032/main-image",
+      "image_verified": false,
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice du Met ; traduction française éditoriale.",
+      "image_web_review": {
+        "date": "2026-12-30",
+        "rendered": true,
+        "scope": "Rendu visible via consultation web de l’image principale de la notice ; pas de téléchargement binaire local, de SHA-256 ni de mesure des pixels source."
+      },
+      "accession": "50.130.151kk verso",
+      "artist": "Mary Newbold Sargent",
+      "title_original": "Corsica, 1904 (from Sketchbook)",
+      "title_fr": "Corse, 1904 (extrait d’un carnet de croquis)",
+      "date": "1904",
+      "category": "Corse",
+      "geography": "France — Corse",
+      "geography_verified": true,
+      "geography_evidence": "Titre explicite de la notice et vue de côte montagneuse avec inscription Corsica dans le dessin ; aucune commune identifiable.",
+      "geography_evidence_url": "https://www.metmuseum.org/art/collection/search/16082",
+      "original_dimensions": "14,9 × 21,9 cm (dimensions d’une feuille)",
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/16082",
+      "dimensions_verified": false,
+      "dimensions_note": "L’image accessible représente deux pages côte à côte ; ne pas assimiler la dimension d’une feuille à celle de la double page. Dimensions totales à documenter.",
+      "duplicate_review": {
+        "alternate_notice": "https://www.metmuseum.org/art/collection/search/16083",
+        "alternate_image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16083/12034/main-image",
+        "alternate_accession": "50.130.151ll recto",
+        "status": "exclure du comptage indépendant : même double page visuellement, empreinte binaire non disponible"
+      }
+    },
+    {
+      "id": "met-399685",
+      "institution": "The Metropolitan Museum of Art",
+      "source_url": "https://www.metmuseum.org/art/collection/search/399685",
+      "rights_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_verified": true,
+      "license": "CC0",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "Public Domain",
+        "policy": "https://www.metmuseum.org/hubs/open-access",
+        "scope": "Notice de l’objet portant sur l’image principale, avec accès ouvert aux usages commerciaux et non commerciaux. Ne dispense pas de contrôler les droits de tiers."
+      },
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/399685/779291/main-image",
+      "image_verified": false,
+      "title_fr_reviewed": true,
+      "title_original_note": "Titre de la notice du Met ; traduction française éditoriale.",
+      "image_web_review": {
+        "date": "2026-12-30",
+        "rendered": true,
+        "scope": "Rendu visible via consultation web de l’image principale de la notice ; pas de téléchargement binaire local, de SHA-256 ni de mesure des pixels source."
+      },
+      "accession": "2012.136.663",
+      "artist": "Bartholomeus Breenbergh",
+      "title_original": "Corsica seated before satyrs on the bank of a river, from a pair of plates for Battista Guarini's \"Il Pastor fido\"",
+      "title_fr": "Corsica assise devant des satyres au bord d’une rivière, d’après « Il Pastor fido » de Battista Guarini",
+      "date": "1640",
+      "category": "Estampes",
+      "geography": "",
+      "geography_verified": false,
+      "geography_exclusion": "Corsica est un personnage de la pastorale, non la preuve d’un paysage corse. Ne pas classer dans Corse.",
+      "original_dimensions": "8,8 × 12,1 cm (feuille, ordre de la notice)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.metmuseum.org/art/collection/search/399685"
+    }
+  ],
+  "cinema_leads_not_importable": [
+    {
+      "id": "loc-2002709067",
+      "title_original": "U.S. official war pictures",
+      "title_fr": "Films officiels de guerre des États-Unis",
+      "artist": "Louis D. Fancher",
+      "date": "1917",
+      "source_url": "https://www.loc.gov/pictures/item/2002709067/",
+      "original_dimensions": "100 × 71 cm (ordre de la notice)",
+      "reproduction_number": "LC-USZC4-10042",
+      "rights_notice": "No known restrictions on publication",
+      "category": "Affiches cinéma",
+      "cinema_poster_verified": true,
+      "rights_verified": false,
+      "image_verified": false,
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.loc.gov/pictures/item/2002709067/",
+      "cinema_poster_evidence_url": "https://www.loc.gov/pictures/item/2002709067/",
+      "note": "Classé comme affiche de cinéma par la notice institutionnelle ; ordre physique non explicite, aucun format original commandable avant clarification."
+    },
+    {
+      "id": "loc-2001700143",
+      "title_original": "Official United States war films",
+      "title_fr": "Films de guerre officiels des États-Unis",
+      "artist": "H. Devitt Welsh",
+      "date": "1917",
+      "source_url": "https://www.loc.gov/pictures/item/2001700143/",
+      "original_dimensions": "107 × 72 cm (ordre de la notice)",
+      "reproduction_number": "LC-USZC4-9015",
+      "rights_notice": "No known restrictions on reproduction",
+      "category": "Affiches cinéma — à confirmer",
+      "rights_verified": false,
+      "image_verified": false,
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.loc.gov/pictures/item/2001700143/"
+    }
+  ],
+  "loc_rights_policy": "https://guides.loc.gov/p-and-p-rights-and-restrictions/risk-assessment",
+  "checks": {
+    "record_count": 2,
+    "rights_documented": 2,
+    "web_images_rendered": 2,
+    "binary_images_verified": 0,
+    "promoted": 0,
+    "unit_tests": "Contrôle structurel des notices avant sauvegarde, pas de test du code de la boutique.",
+    "local_network": "DNS indisponible pour api.artic.edu et collectionapi.metmuseum.org ; aucun octet d’image source obtenu localement.",
+    "browser_local": "Chromium, test minimal data: expiré (code 124) ; aucune recette V2.",
+    "browser_public": "Non effectué",
+    "publication": "Aucune",
+    "decision": "Exclure les doublons visuels du carnet et le personnage Corsica de la collection géographique. Les pistes LOC ne sont pas assimilées à CC0."
+  }
+}
