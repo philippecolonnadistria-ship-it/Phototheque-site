@@ -13,7 +13,11 @@ function cleanCart(value) {
   return value.slice(0,100).filter(x=>x && typeof x.id==='string' && x.id.trim() && typeof x.title==='string' && x.title.trim() && typeof x.options==='string' && x.options.trim() && Number.isSafeInteger(x.price) && x.price>0 && x.price<=1000000).map(x=>({id:x.id,title:x.title.slice(0,300),options:x.options.slice(0,300),price:x.price}));
 }
 function loadCart(storage,records) {
-  try {const ids=new Map(records.map(r=>[r.id,r.title_fr]));return cleanCart(JSON.parse(storage.getItem(CART_KEY))).filter(x=>ids.get(x.id)===x.title);} catch {return [];}
+  try {
+    const titles=new Map(records.filter(r=>r&&typeof r.id==='string'&&typeof r.title_fr==='string'&&r.title_fr.trim()).map(r=>[r.id,r.title_fr]));
+    // Le libellé de la notice actuelle prévaut sur le libellé local tronqué ou ancien.
+    return cleanCart(JSON.parse(storage.getItem(CART_KEY))).filter(x=>titles.has(x.id)).map(x=>({...x,title:titles.get(x.id)}));
+  } catch {return [];}
 }
 function saveCart(storage,cart) {
   try {storage.setItem(CART_KEY,JSON.stringify(cleanCart(cart)));return true;} catch {return false;}
@@ -295,3 +299,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-30 : support facultatif des aperçus WebP locaux (1000 px maximum, chemin dérivé du SHA-256, lien à l’audit de l’image source, dimensions et proportions contrôlées). Repli sur l’URL source si métadonnées locales invalides ; catalogue institutionnel et critères de validation inchangés. 23/23 assertions JS sur les fonctions extraites du HTML, données synthétiques, sans navigateur. Chromium minimal : expiration (124), DNS AIC curl 6, téléchargement Met impossible. Aucun aperçu réel généré ou validé, aucun candidat promu, aucun déploiement. -->
 
 <!-- 2026-12-30 07h10 : accès direct au panier depuis l'en-tête, compteur et total synchronisés à chaque mise à jour, confirmation et erreurs au niveau du configurateur avec rôle status. 8 assertions unitaires sur les fonctions extraites du HTML et 5 contrôles statiques, toutes réussies dans V8, sans données institutionnelles nouvelles. DNS local Met et AIC indisponible ; Chromium minimal expiré (124), aucun test navigateur V2 ni public. Aucun déploiement, paiement, modification de main ou Render. IA suspendue. -->
+
+<!-- 2026-12-30 12h10 : restauration du panier sur l’identifiant de la notice validée et son titre français actuel, au lieu de comparer le titre complet au titre tronqué dans localStorage. Prix, options et disponibilité restent revérifiés. 13/13 assertions exécutées dans V8 sur les fonctions extraites du HTML, dont reproduction de la régression avant correction. Test Chromium minimal (fichier local, hors V2) : expiration à 12 s, code 124. DNS Met et GitHub depuis le terminal indisponible ; GitHub accessible par connecteur. Aucun ajout de notice validée, aucun test navigateur V2 ni public. -->
