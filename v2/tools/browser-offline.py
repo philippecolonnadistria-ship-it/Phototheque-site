@@ -17,6 +17,17 @@ No real images decoded. CMA API DNS and direct web endpoint still unavailable.
 Institutional API DNS failure locally; direct AIC/CMA requests via web also inaccessible.
 CMA policy: https://www.clevelandart.org/open-access
 AIC documentation: https://api.artic.edu/docs/
+
+2026-12-30 15h10: optional CHROMIUM_SINGLE_PROCESS=1 mode, one shared
+context with a keeper page. Corrected stale-title regression expectation:
+current index.html blob d9a0ea11a5903f82408acfb3fae4926a416ad694 retains
+valid item test-2, replacing its title from the notice, alongside test-0.
+Five minimal local Chromium 144.0.7559.96 DOM probes (1280/390 px) passed
+with this context/page lifecycle, not the full V2 suite. Local HTTP probe
+failed with ERR_BLOCKED_BY_ADMINISTRATOR; AIC and raw GitHub DNS unavailable
+in the container. AIC API documentation accessible by web search.
+Full revised UI suite not executed. No real catalogue, HTTP-local or public
+V2 acceptance, no image promotion, deployment or AI.
 """
 import base64
 import json
@@ -46,8 +57,9 @@ def fixture(i):
 ROWS = [fixture(i) for i in range(100)]
 ROWS.append(dict(fixture(100), rights_verified=False))
 
-def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore=False):
-    page = browser.new_page(viewport=viewport)
+def run(context, viewport, missing_catalogue=False, below_minimum=False, restore=False):
+    page = context.new_page()
+    page.set_viewport_size(viewport)
     page.set_default_timeout(5000)
     errors, unexpected_requests = [], []
     page.on('pageerror', lambda e: errors.append(str(e)))
@@ -98,15 +110,20 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore
         expect(page.locator('#order')).to_be_disabled()
     elif restore:
         expect(page.locator('#status')).to_have_text('100 œuvres')
-        expect(page.locator('#cart > p')).to_have_count(1)
+        expect(page.locator('#cart > p')).to_have_count(2)
         expect(page.locator('#cart')).to_contain_text(ROWS[0]['title_fr'])
-        expect(page.locator('#total')).to_contain_text('74,00')
+        expect(page.locator('#cart')).to_contain_text(ROWS[2]['title_fr'])
+        expect(page.locator('#cart')).not_to_contain_text('Titre obsolète')
+        expect(page.locator('#total')).to_contain_text('148,00')
         expect(page.locator('#order')).to_be_enabled()
         assert page.evaluate("""() => {
             const rows=JSON.parse(localStorage.getItem('la-fifoutheque:v2:cart'));
-            return rows.length===1 && rows[0].id==='test-0' && rows[0].price===7400;
+            return rows.length===2 && rows[0].id==='test-0' && rows[0].price===7400 &&
+                   rows[1].id==='test-2' && rows[1].title==='Épreuve fictive 002' && rows[1].price===7400;
         }""")
-        page.get_by_role('button', name='Retirer').click()
+        page.get_by_role('button', name='Retirer', exact=True).first.click()
+        expect(page.locator('#total')).to_contain_text('74,00')
+        page.get_by_role('button', name='Retirer', exact=True).click()
         expect(page.locator('#order')).to_be_disabled()
         assert page.evaluate("JSON.parse(localStorage.getItem('la-fifoutheque:v2:cart')).length===0")
     else:
@@ -153,17 +170,26 @@ def run(browser, viewport, missing_catalogue=False, below_minimum=False, restore
     page.close()
 
 with sync_playwright() as p:
+    args = ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu']
+    if os.getenv('CHROMIUM_SINGLE_PROCESS') == '1':
+        args += ['--no-zygote', '--single-process']
     browser = p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH', '/usr/bin/chromium'),
-                                headless=True, args=['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])
-    print('Chromium', browser.version)
-    run(browser, {'width': 1280, 'height': 800})
+                                headless=True, args=args, timeout=10000)
+    print('Chromium', browser.version, flush=True)
+    # One context and keeper page: restricted single-process Chromium must not
+    # destroy its final page between scenarios. Each tested page has its own shim.
+    context = browser.new_context()
+    keeper = context.new_page()
+    run(context, {'width': 1280, 'height': 800})
     print('PASS desktop: pagination, filters, rights gate, pricing, cart, fake order, broken image')
-    run(browser, {'width': 390, 'height': 844})
+    run(context, {'width': 390, 'height': 844})
     print('PASS mobile: same scenarios')
-    run(browser, {'width': 390, 'height': 844}, missing_catalogue=True)
+    run(context, {'width': 390, 'height': 844}, missing_catalogue=True)
     print('PASS unavailable catalogue: no products, no order')
-    run(browser, {'width': 390, 'height': 844}, below_minimum=True)
+    run(context, {'width': 390, 'height': 844}, below_minimum=True)
     print('PASS 99 valid rows: catalogue and order blocked')
-    run(browser, {'width': 390, 'height': 844}, restore=True)
-    print('PASS synthetic cart restoration: stale title, altered price, rejected artwork, failed image excluded; removal persisted in shim')
+    run(context, {'width': 390, 'height': 844}, restore=True)
+    print('PASS synthetic cart restoration: stale title corrected; altered price, rejected artwork, failed image excluded; removal persisted in shim')
+    keeper.close()
+    context.close()
     browser.close()
