@@ -51,8 +51,24 @@ function mockPrice(r,options){
   for(const [f,a] of formatOptions(r))for(const [m,b] of supports)for(const [t,c] of finishes)if([f,m,t].join(' / ')===options)return a+b+c;
   return undefined;
 }
+// An optional optimized local copy retains the audit of the institutional source.
+function displayPreview(record){
+  const source={url:record.image_url,width:record.preview_width,height:record.preview_height};
+  const p=record.optimized_preview;
+  if(!p||typeof p!=='object')return source;
+  const sha=typeof p.sha256==='string'?p.sha256:'';
+  const original=record.image_audit?.sha256;
+  if(!/^[a-f0-9]{64}$/.test(sha)||typeof original!=='string'||p.source_sha256!==original.toLowerCase()||
+     p.path!=='assets/previews/'+sha+'.webp'||!Number.isSafeInteger(p.bytes)||p.bytes<1||
+     ![p.width,p.height,source.width,source.height].every(x=>Number.isSafeInteger(x)&&x>0)||
+     p.width>source.width||p.height>source.height||Math.max(p.width,p.height)>1000||
+     Math.abs(p.width*source.height-p.height*source.width)>Math.max(source.width,source.height))return source;
+  return {url:p.path,width:p.width,height:p.height};
+}
 function previewMatches(record,width,height){
-  return !!record&&[width,height,record.preview_width,record.preview_height].every(x=>Number.isSafeInteger(x)&&x>0)&&width===record.preview_width&&height===record.preview_height;
+  if(!record)return false;
+  const p=displayPreview(record);
+  return [width,height,p.width,p.height].every(x=>Number.isSafeInteger(x)&&x>0)&&width===p.width&&height===p.height;
 }
 function checkCartImage(url,record){return new Promise(resolve=>{const img=new Image();let done=false;const finish=v=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;resolve(v)};const timer=setTimeout(()=>finish(false),4000);img.onload=()=>finish(previewMatches(record,img.naturalWidth,img.naturalHeight));img.onerror=()=>finish(false);img.src=url})}
 async function availableCart(items,records,check,limit=4){
@@ -64,7 +80,7 @@ async function availableCart(items,records,check,limit=4){
     while(next<ids.length){
       const id=ids[next++],record=byId.get(id);
       if(!record||!record.image_url)continue;
-      try{if(await check(record.image_url,record)===true)available.add(id)}catch{}
+      try{if(await check(displayPreview(record).url,record)===true)available.add(id)}catch{}
     }
   }
   await Promise.all(Array.from({length:Math.min(ids.length,Math.max(1,Math.min(4,Number.isInteger(limit)?limit:4)))},worker));
@@ -212,7 +228,7 @@ $('page-jump').onsubmit=e=>{
   page=target;render();
 };
 function populateFilters(){for(const [id,extract] of [['category',categoryOf],['geography',represented]]){const values=[...new Set(records.map(extract).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr'));for(const value of values)$(id).add(new Option(value,value))}}
-function render(){const filtered=searchCatalogue($('q').value,$('category').value,$('geography').value);const window=pageWindow(filtered.length,page,size);const pages=window.pages;page=window.page;$('grid').replaceChildren();for(const r of filtered.slice(window.start,window.end)){const a=document.createElement('article'),img=document.createElement('img'),h=document.createElement('h2'),p=document.createElement('p');img.alt=r.title_fr;img.loading='lazy';img.decoding='async';const rejectPreview=()=>{img.remove();const msg=document.createElement('p');msg.textContent='Image indisponible ou différente de l’aperçu contrôlé — œuvre non commandable';a.prepend(msg)};img.addEventListener('error',rejectPreview,{once:true});img.addEventListener('load',()=>{if(!previewMatches(r,img.naturalWidth,img.naturalHeight))rejectPreview()},{once:true});h.textContent=r.title_fr;p.textContent=r.artist||'';a.append(img,h,p,provenance(r));configure(r,a,img);$('grid').append(a);img.src=r.image_url}$('status').textContent=filtered.length?filtered.length+' œuvres':'Aucune œuvre validée disponible pour cette recherche.';$('page').textContent=(page+1)+' / '+pages;$('prev').disabled=page===0;$('next').disabled=page>=pages-1;refreshPageJump(pages)}
+function render(){const filtered=searchCatalogue($('q').value,$('category').value,$('geography').value);const window=pageWindow(filtered.length,page,size);const pages=window.pages;page=window.page;$('grid').replaceChildren();for(const r of filtered.slice(window.start,window.end)){const a=document.createElement('article'),img=document.createElement('img'),h=document.createElement('h2'),p=document.createElement('p');img.alt=r.title_fr;img.loading='lazy';img.decoding='async';const rejectPreview=()=>{img.remove();const msg=document.createElement('p');msg.textContent='Image indisponible ou différente de l’aperçu contrôlé — œuvre non commandable';a.prepend(msg)};img.addEventListener('error',rejectPreview,{once:true});img.addEventListener('load',()=>{if(!previewMatches(r,img.naturalWidth,img.naturalHeight))rejectPreview()},{once:true});h.textContent=r.title_fr;p.textContent=r.artist||'';a.append(img,h,p,provenance(r));configure(r,a,img);$('grid').append(a);img.src=displayPreview(r).url}$('status').textContent=filtered.length?filtered.length+' œuvres':'Aucune œuvre validée disponible pour cette recherche.';$('page').textContent=(page+1)+' / '+pages;$('prev').disabled=page===0;$('next').disabled=page>=pages-1;refreshPageJump(pages)}
 $('q').oninput=()=>{page=0;render()};$('category').onchange=$('geography').onchange=()=>{page=0;render()};$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
 // Afficher immédiatement le catalogue, même si les aperçus du panier restauré sont lents.
 async function activateCatalogue(){
@@ -273,3 +289,5 @@ try{const response=await fetch('./catalogue-validated.json');if(!response.ok)thr
 <!-- 2026-12-29 19h10 : quantité par configuration (1 à 100 exemplaires, limite cumulée 100), prix unitaire et total, regroupement des lignes identiques avec retrait unitaire ou du lot ; conservation du schéma de panier existant et du contrôle des aperçus. 17/17 assertions V8 sur fonctions exactes et syntaxe du module, données synthétiques non enregistrées. Aucun test navigateur V2 ou public sur cette révision. CMA politique CC0 https://www.clevelandart.org/open-access-api vérifiée ; endpoint groupé inaccessible via web et DNS local en échec. AIC API individuelle 3652, 81212, 81248 inaccessible via web, documentation https://api.artic.edu/docs/ accessible. Aucun candidat promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
 
 <!-- 2026-12-30 : mémorisation en RAM des choix de format, support, finition et quantité par œuvre pendant les changements de filtre ou de page. Aucune persistance supplémentaire dans le navigateur. 10/10 assertions V8 sur fonctions exactes, données synthétiques ; pas de recette navigateur de cette modification. API AIC : DNS local en échec. CMA politique CC0 consultée https://www.clevelandart.org/open-access-api. Aucun catalogue promu, aucun déploiement, tarifs fictifs, IA suspendue. -->
+
+<!-- 2026-12-30 : support facultatif des aperçus WebP locaux (1000 px maximum, chemin dérivé du SHA-256, lien à l’audit de l’image source, dimensions et proportions contrôlées). Repli sur l’URL source si métadonnées locales invalides ; catalogue institutionnel et critères de validation inchangés. 23/23 assertions JS sur les fonctions extraites du HTML, données synthétiques, sans navigateur. Chromium minimal : expiration (124), DNS AIC curl 6, téléchargement Met impossible. Aucun aperçu réel généré ou validé, aucun candidat promu, aucun déploiement. -->
