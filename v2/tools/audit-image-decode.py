@@ -66,19 +66,107 @@ def records_from(data):
     return rows
 
 def main():
-    with open(sys.argv[1], encoding='utf-8') as f:
+    # Un rapport par lot, avec reprise explicite dans un nouveau fichier.
+    # Les succès antérieurs sont conservés sans changer leur date de contrôle.
+    import argparse
+    parser = argparse.ArgumentParser(description='Audit des aperçus institutionnels')
+    parser.add_argument('candidates')
+    parser.add_argument('output')
+    parser.add_argument('--resume', help='Rapport précédent, explicitement choisi')
+    parser.add_argument('--limit', type=int, help='Nombre maximal de nouveaux téléchargements')
+    args = parser.parse_args()
+    if args.limit is not None and args.limit < 1:
+        parser.error('--limit doit être positif')
+    with open(args.candidates, encoding='utf-8') as f:
         rows = records_from(json.load(f))
+    previous = []
+    if args.resume:
+        with open(args.resume, encoding='utf-8') as f:
+            previous = records_from(json.load(f))
     report = []
-    for row in rows:
-        url = row.get('image_url')
-        report.append({'id': row.get('id'), 'image_url': url,
-                       'checked_at': datetime.now(timezone.utc).isoformat(), **audit(url)})
-        time.sleep(1)
-    with open(sys.argv[2], 'x', encoding='utf-8') as f:
+    # Aucun fichier existant écrasé, y compris si output == resume.
+    with open(args.output, 'x', encoding='utf-8') as f:
+        pending = audit_batch(rows, previous, args.limit, report, audit, time.sleep)
         json.dump(report, f, ensure_ascii=False, indent=2)
-    return 0 if report and all(r['ok'] for r in report) else 1
+    print(f'{len(report)} contrôles enregistrés ; {pending} restant à traiter.')
+    return 0 if report and not pending and all(r['ok'] for r in report) else 1
+
+def audit_batch(rows, previous, limit, report, check, pause):
+    """Réutilise seulement les succès complets du rapport local choisi, par ID + URL exacte.
+    Les erreurs sont retentées ; aucune date de contrôle ni preuve n'est inventée.
+    """
+    identities = [(r.get('id'), r.get('image_url')) for r in rows]
+    if any(not isinstance(i, str) or not i.strip() or not isinstance(u, str)
+           for i, u in identities) or len({i for i, u in identities}) != len(identities):
+        raise ValueError('Identifiants candidats absents ou dupliqués')
+    cache = {}
+    seen = set()
+    for a in previous:
+        i, u = a.get('id'), a.get('image_url')
+        if not isinstance(i, str) or not isinstance(u, str):
+            raise ValueError('Identité du rapport invalide')
+        key = (i, u)
+        if key in seen:
+            raise ValueError('Preuve dupliquée dans le rapport précédent')
+        seen.add(key)
+        try:
+            stamp = datetime.fromisoformat(a.get('checked_at', ''))
+            valid_time = stamp.utcoffset() is not None and stamp <= datetime.now(timezone.utc)
+        except (ValueError, TypeError):
+            valid_time = False
+        if (supported(u) and a.get('ok') is True and valid_time
+                and all(type(a.get(k)) is int and a[k] > 0 for k in ('width', 'height', 'bytes'))
+                and a['bytes'] <= MAX_BYTES and isinstance(a.get('sha256'), str)
+                and re.fullmatch(r'[0-9a-fA-F]{64}', a['sha256'])):
+            cache[key] = a
+    attempted = pending = 0
+    for i, u in identities:
+        key = (i, u)
+        if key in cache:
+            report.append(cache[key].copy())
+        elif limit is not None and attempted >= limit:
+            pending += 1
+        else:
+            report.append({'id': i, 'image_url': u,
+                           'checked_at': datetime.now(timezone.utc).isoformat(), **check(u)})
+            attempted += 1
+            pause(1)
+    return pending
 
 class Tests(unittest.TestCase):
+    def test_batch_resume(self):
+        u = 'https://www.artic.edu/iiif/2/abcd-1234/full/843,/0/default.jpg'
+        v = u.replace('abcd-1234', 'abcd-1235')
+        rows = [{'id': 'a', 'image_url': u}, {'id': 'b', 'image_url': v}]
+        success = {'id': 'a', 'image_url': u, 'ok': True, 'width': 843,
+                   'height': 500, 'bytes': 5000, 'sha256': 'a' * 64,
+                   'checked_at': '2026-01-01T00:00:00+00:00'}
+        calls = []
+        def check(url):
+            calls.append(url)
+            return {'ok': False, 'error': 'synthetic'}
+        report = []
+        self.assertEqual(audit_batch(rows, [success], 1, report, check, lambda n: None), 0)
+        self.assertEqual(calls, [v])
+        self.assertEqual(report[0], success)
+        self.assertFalse(report[1]['ok'])
+        calls.clear()
+        report = []
+        self.assertEqual(audit_batch(rows, [], 1, report, check, lambda n: None), 1)
+        self.assertEqual(calls, [u])
+        calls.clear()
+        report = []
+        self.assertEqual(audit_batch(rows, [{**success, 'image_url': v}], 1, report, check, lambda n: None), 1)
+        self.assertEqual(calls, [u])
+        calls.clear()
+        report = []
+        self.assertEqual(audit_batch(rows, [{**success, 'sha256': 'bad'}], 1, report, check, lambda n: None), 1)
+        self.assertEqual(calls, [u])
+        with self.assertRaises(ValueError):
+            audit_batch(rows, [success, success], 1, [], check, lambda n: None)
+        with self.assertRaises(ValueError):
+            audit_batch([rows[0], rows[0]], [], 1, [], check, lambda n: None)
+
     def test_loc_cph(self):
         root = 'https://cdn.loc.gov/service/pnp/cph/3g00000/3g09000/3g09000/'
         for suffix in ['3g09015v.jpg', '3g09015r.jpg']:
@@ -237,3 +325,12 @@ if __name__ == '__main__':
 # Les droits CC0 sont documentés par les notices et https://www.nga.gov/terms-and-notices .
 # Aucun image_verified activé ; décodage et hash requis avant promotion.
 # Aucune recette navigateur V2, aucune publication ni dépense. IA suspendue.
+
+# 2026-12-30 11h10 : audit par lots bornés (--limit), reprise explicite
+# (--resume) par ID + URL, date d'origine préservée, erreurs retentées,
+# sortie nouvelle obligatoire. Tests de reprise ajoutés, suite Python non
+# exécutée dans cette modification. Aucun audit institutionnel réalisé :
+# DNS AIC curl 6, API directe et politique image non accessibles par web ;
+# documentation https://api.artic.edu/docs/ accessible. Chromium minimal
+# interrompu après 12 s (124). Aucun test V2/public, aucune promotion,
+# aucun déploiement, aucune dépense. IA suspendue.
