@@ -1,0 +1,130 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-30",
+  "status": "review-only",
+  "source": "https://metmuseum.github.io/",
+  "method": "Deux notices API officielles effectivement consultées. Dimensions physiques Overall (hors cadre), traduction française et politique CC0 vérifiées ; aucun lieu représenté inféré. La géographie reste vide. Pas de preuve de décodage des JPEG.",
+  "records": [
+    {
+      "id": "met-436535",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "1993.132",
+      "title_fr": "Champ de blé avec cyprès",
+      "title_fr_reviewed": true,
+      "title_original": "Wheat Field with Cypresses",
+      "title_original_note": "Titre de la notice anglaise ; traduction française éditoriale relue.",
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1889",
+      "category": "Paysages",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535",
+      "original_dimensions": "93.4 × 73.2 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+      "rights_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_verified": true,
+      "rights_evidence": {
+        "consulted": "2026-12-30",
+        "object_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+        "isPublicDomain": true,
+        "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+        "policy": "https://www.metmuseum.org/hubs/open-access",
+        "scope": "Statut Open Access CC0 de l’image principale selon la notice API et la politique officielle du Met. Aucun droit déduit des seules métadonnées. Fichier non téléchargé; contrôle de correspondance et décodage requis avant promotion.",
+        "artist_death_year": 1890
+      },
+      "dimensions_evidence": {
+        "consulted": "2026-12-30",
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 73.2,
+          "Width": 93.4
+        }
+      },
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+      "image_verified": false,
+      "image_check_note": "30 décembre : ouverture web des JPEG impossible et résolution DNS locale du domaine API impossible. Aucun SHA-256 ou dimension pixel mesurée.",
+      "editorial_status": "Revue uniquement — image non auditée"
+    },
+    {
+      "id": "met-436532",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "67.187.70a",
+      "title_fr": "Autoportrait au chapeau de paille (recto : L’Éplucheur de pommes de terre)",
+      "title_fr_reviewed": true,
+      "title_original": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+      "title_original_note": "Titre de la notice anglaise ; traduction française éditoriale relue.",
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1887",
+      "category": "Portraits",
+      "geography": null,
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436532",
+      "original_dimensions": "31.8 × 40.6 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+      "rights_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_verified": true,
+      "rights_evidence": {
+        "consulted": "2026-12-30",
+        "object_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+        "isPublicDomain": true,
+        "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1502_cropped2.jpg",
+        "policy": "https://www.metmuseum.org/hubs/open-access",
+        "scope": "Statut Open Access CC0 de l’image principale selon la notice API et la politique officielle du Met. Aucun droit déduit des seules métadonnées. Fichier non téléchargé; contrôle de correspondance et décodage requis avant promotion.",
+        "artist_death_year": 1890
+      },
+      "dimensions_evidence": {
+        "consulted": "2026-12-30",
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 40.6,
+          "Width": 31.8
+        }
+      },
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1502_cropped2.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+      "image_verified": false,
+      "image_check_note": "30 décembre : ouverture web des JPEG impossible et résolution DNS locale du domaine API impossible. Aucun SHA-256 ou dimension pixel mesurée.",
+      "editorial_status": "Revue uniquement — image non auditée"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "met-437133",
+      "title": "Garden at Sainte-Adresse",
+      "reason": "API isPublicDomain=false ; aucune URL image",
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437133"
+    },
+    {
+      "id": "met-437127",
+      "title": "Bridge over a Pond of Water Lilies",
+      "reason": "API isPublicDomain=false ; aucune URL image",
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437127"
+    }
+  ],
+  "attempts": {
+    "unavailable_api_ids": [
+      437984,
+      436533,
+      436534,
+      436536
+    ],
+    "local_dns": "curl 6 collectionapi.metmuseum.org",
+    "image_bytes_checked": 0,
+    "browser_local": "non effectué sur cette modification",
+    "browser_public": "non effectué",
+    "publication": "aucune"
+  },
+  "tests": {
+    "static_data_checks_passed": 8,
+    "scope": "Cohérence des fiches de revue en V8, sans audit binaire ni navigateur"
+  }
+}
