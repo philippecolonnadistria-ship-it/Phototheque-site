@@ -1,4 +1,4 @@
-"""La Fifoutheque: audit des aperçus AIC, CMA, Mia, Met et Paris Musées, hors publication.
+"""La Fifoutheque: audit des aperçus AIC, CMA, Mia, Met, NGA et Paris Musées, hors publication.
 Usage: python audit-image-decode.py candidates.json report.json
 Tests locaux: python audit-image-decode.py --self-test
 Dépendance: Pillow. Aucune validation des droits ou du fichier maître.
@@ -17,6 +17,7 @@ MET_IIIF = re.compile(r'https://collectionapi\.metmuseum\.org/api/collection/v1/
 MET_CDN = re.compile(r'https://images\.metmuseum\.org/CRDImages/[a-z]{2}/(?:original|web-large)/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg')
 PARIS_NOTICE = re.compile(r'https://www\.parismuseescollections\.paris\.fr/sites/default/files/styles/pm_notice/public/atoms/images/[A-Za-z0-9_-]+/[A-Za-z0-9][A-Za-z0-9_.-]*\.jpg\?itok=[A-Za-z0-9_-]+')
 LOC_CPH = re.compile(r'https://cdn\.loc\.gov/service/pnp/cph/([0-9][a-z])([0-9]{5})/\1([0-9]{5})/\1([0-9]{5})/\1([0-9]{5})[rv]\.jpg')
+NGA = re.compile(r'https://api\.nga\.gov/iiif/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}/full/!800,800/0/default\.jpg')
 MAX_BYTES = 12 * 1024 * 1024
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -30,7 +31,7 @@ def loc_supported(url):
     return all(x.endswith('00') and int(x) <= int(m[5]) for x in m.group(2, 3, 4)) and int(m[5]) - int(m[4]) < 100
 
 def supported(url):
-    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or CMA_PROXY.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url) or loc_supported(url))
+    return isinstance(url, str) and bool(AIC.fullmatch(url) or CMA.fullmatch(url) or CMA_PROXY.fullmatch(url) or MIA.fullmatch(url) or PARIS.fullmatch(url) or MET_IIIF.fullmatch(url) or MET_CDN.fullmatch(url) or PARIS_NOTICE.fullmatch(url) or NGA.fullmatch(url) or loc_supported(url))
 
 def decode(data):
     if len(data) > MAX_BYTES:
@@ -87,6 +88,27 @@ class Tests(unittest.TestCase):
                     root + '4g09015v.jpg',
                     root.replace('cdn.loc.gov', 'cdn.loc.gov.evil.test') + '3g09015v.jpg']:
             self.assertFalse(supported(url))
+
+    def test_nga(self):
+        base = 'https://api.nga.gov/iiif/'
+        suffix = '/full/!800,800/0/default.jpg'
+        ids = ['0b9cefb5-1ee4-401a-8154-8d4039191a28',
+               '54ee6643-e0f9-4b92-a1d2-441e5108724d',
+               '99758d9d-c10b-4d02-a198-7e49afb1f3a6',
+               '57b84473-f6f3-4bab-ad88-344bb4d56fb7']
+        valid = [base + i + suffix for i in ids]
+        sample = valid[0]
+        invalid = [sample.replace('https:', 'http:'),
+                   sample.replace('api.nga.gov', 'api.nga.gov.evil.test'),
+                   sample + '?x=1', sample.replace('!800,800', 'full'),
+                   sample.replace('!800,800', '!8000,8000'),
+                   sample.replace('/full/', '/../'),
+                   sample.replace(ids[0], 'abcd-1234'),
+                   sample.replace('default.jpg', 'default.png')]
+        for url in valid:
+            self.assertTrue(supported(url), url)
+        for url in invalid:
+            self.assertFalse(supported(url), url)
 
     def test_aic(self):
         self.assertTrue(supported('https://www.artic.edu/iiif/2/abcd-1234/full/843,/0/default.jpg'))
@@ -207,3 +229,11 @@ if __name__ == '__main__':
 # pas de recette navigateur V2 ou publique. Aucun décodage institutionnel,
 # aucune promotion, aucun déploiement. IA suspendue. Si le proxy renvoie
 # autre chose que JPEG, le rejet MIME/décodage actuel reste obligatoire.
+
+# 2026-12-30 : support des quatre URL d'aperçus NGA institutionnels 800 px
+# consultées et affichées dans le lecteur web (voir review/nga-open-access-2026-12-30.json).
+# 12/12 assertions Python locales sur l'expression NGA exacte (4 URL, 8 variantes).
+# Suite complète et téléchargement non testés : DNS local api.nga.gov indisponible.
+# Les droits CC0 sont documentés par les notices et https://www.nga.gov/terms-and-notices .
+# Aucun image_verified activé ; décodage et hash requis avant promotion.
+# Aucune recette navigateur V2, aucune publication ni dépense. IA suspendue.
