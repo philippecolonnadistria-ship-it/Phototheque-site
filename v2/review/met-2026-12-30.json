@@ -1,0 +1,227 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-30",
+  "status": "review-only",
+  "scope": "Quatre notices individuelles authentiques supplémentaires, hors lot AIC et hors catalogue validé. Aucune géographie déduite de la nationalité de l’artiste, aucune catégorie Corse ou cinéma attribuée sans preuve.",
+  "policy": "https://www.metmuseum.org/policies/image-resources",
+  "records": [
+    {
+      "id": "met-436535",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "1993.132",
+      "title_original": "Wheat Field with Cypresses",
+      "title_original_note": "Titre de la notice institutionnelle ; pas nécessairement le titre de création.",
+      "title_fr": "Champ de blé avec cyprès",
+      "title_fr_reviewed": true,
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1889",
+      "category": "Paysages",
+      "category_status": "Classement éditorial d’après le titre et les mots-clés institutionnels.",
+      "geography": "",
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535",
+      "institutional_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+      "source_metadata_date": "2026-12-03T04:52:51.443Z",
+      "original_dimensions": "93.4 × 73.2 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+      "dimensions_evidence": {
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 73.2,
+          "Width": 93.4
+        }
+      },
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+        "isPublicDomain": true,
+        "policy": "https://www.metmuseum.org/policies/image-resources",
+        "designation": "CC0 pour les images Open Access signalées par le musée",
+        "checked_at": "2026-12-30"
+      },
+      "rights_verified": false,
+      "rights_review_note": "Politique CC0 et statut individuel documentés ; validation finale pour la reproduction commerciale et identification des fichiers effectivement reçus encore requises.",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+      "image_verified": false,
+      "image_check_note": "URL déclarée par la notice API officielle ; ouverture web en échec, aucun octet d’image ni empreinte SHA-256 contrôlés."
+    },
+    {
+      "id": "met-436524",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "49.41",
+      "title_original": "Sunflowers",
+      "title_original_note": "Titre de la notice institutionnelle ; pas nécessairement le titre de création.",
+      "title_fr": "Tournesols",
+      "title_fr_reviewed": true,
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1887",
+      "category": "Natures mortes",
+      "category_status": "Classement éditorial d’après le titre et les mots-clés institutionnels.",
+      "geography": "",
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436524",
+      "institutional_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436524",
+      "source_metadata_date": "2026-12-17T04:53:45.72Z",
+      "original_dimensions": "61 × 43.2 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436524",
+      "dimensions_evidence": {
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 43.2,
+          "Width": 61
+        }
+      },
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436524",
+        "isPublicDomain": true,
+        "policy": "https://www.metmuseum.org/policies/image-resources",
+        "designation": "CC0 pour les images Open Access signalées par le musée",
+        "checked_at": "2026-12-30"
+      },
+      "rights_verified": false,
+      "rights_review_note": "Politique CC0 et statut individuel documentés ; validation finale pour la reproduction commerciale et identification des fichiers effectivement reçus encore requises.",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-41223-001.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-41223-001.jpg",
+      "image_verified": false,
+      "image_check_note": "URL déclarée par la notice API officielle ; ouverture web en échec, aucun octet d’image ni empreinte SHA-256 contrôlés."
+    },
+    {
+      "id": "met-436529",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "51.112.3",
+      "title_original": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+      "title_original_note": "Titre de la notice institutionnelle ; pas nécessairement le titre de création.",
+      "title_fr": "L’Arlésienne : Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+      "title_fr_reviewed": true,
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1888–89",
+      "category": "Portraits",
+      "category_status": "Classement éditorial d’après le titre et les mots-clés institutionnels.",
+      "geography": "",
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436529",
+      "institutional_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436529",
+      "source_metadata_date": "2026-12-10T04:57:21.563Z",
+      "original_dimensions": "73.7 × 91.4 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436529",
+      "dimensions_evidence": {
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 91.4,
+          "Width": 73.7
+        }
+      },
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436529",
+        "isPublicDomain": true,
+        "policy": "https://www.metmuseum.org/policies/image-resources",
+        "designation": "CC0 pour les images Open Access signalées par le musée",
+        "checked_at": "2026-12-30"
+      },
+      "rights_verified": false,
+      "rights_review_note": "Politique CC0 et statut individuel documentés ; validation finale pour la reproduction commerciale et identification des fichiers effectivement reçus encore requises.",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1396.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DT1396.jpg",
+      "image_verified": false,
+      "image_check_note": "URL déclarée par la notice API officielle ; ouverture web en échec, aucun octet d’image ni empreinte SHA-256 contrôlés."
+    },
+    {
+      "id": "met-436532",
+      "institution": "The Metropolitan Museum of Art",
+      "accession": "67.187.70a",
+      "title_original": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+      "title_original_note": "Titre de la notice institutionnelle ; pas nécessairement le titre de création.",
+      "title_fr": "Autoportrait au chapeau de paille (avers : L’Éplucheuse de pommes de terre)",
+      "title_fr_reviewed": true,
+      "artist": "Vincent van Gogh",
+      "artist_death_year": 1890,
+      "date": "1887",
+      "category": "Portraits",
+      "category_status": "Classement éditorial d’après le titre et les mots-clés institutionnels.",
+      "geography": "",
+      "geography_verified": false,
+      "source_url": "https://www.metmuseum.org/art/collection/search/436532",
+      "institutional_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+      "source_metadata_date": "2026-12-03T04:52:51.443Z",
+      "original_dimensions": "31.8 × 40.6 cm (largeur × hauteur)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+      "dimensions_evidence": {
+        "elementName": "Overall",
+        "elementMeasurements": {
+          "Height": 40.6,
+          "Width": 31.8
+        }
+      },
+      "rights_url": "https://www.metmuseum.org/policies/image-resources",
+      "institutional_public_domain_verified": true,
+      "institutional_rights_evidence": {
+        "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532",
+        "isPublicDomain": true,
+        "policy": "https://www.metmuseum.org/policies/image-resources",
+        "designation": "CC0 pour les images Open Access signalées par le musée",
+        "checked_at": "2026-12-30"
+      },
+      "rights_verified": false,
+      "rights_review_note": "Politique CC0 et statut individuel documentés ; validation finale pour la reproduction commerciale et identification des fichiers effectivement reçus encore requises.",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1502_cropped2.jpg",
+      "image_master_url": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+      "image_verified": false,
+      "image_check_note": "URL déclarée par la notice API officielle ; ouverture web en échec, aucun octet d’image ni empreinte SHA-256 contrôlés."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "met-437133",
+      "title_original": "Garden at Sainte-Adresse",
+      "artist": "Claude Monet",
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437133",
+      "isPublicDomain": false,
+      "primaryImage": "",
+      "primaryImageSmall": "",
+      "reason": "Refus de candidature à cette date : API institutionnelle sans image Open Access et statut domaine public négatif. Ne pas anticiper une future mise à jour."
+    },
+    {
+      "id": "met-437127",
+      "title_original": "Bridge over a Pond of Water Lilies",
+      "artist": "Claude Monet",
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437127",
+      "isPublicDomain": false,
+      "primaryImage": "",
+      "primaryImageSmall": "",
+      "reason": "Refus de candidature à cette date : API institutionnelle sans image Open Access et statut domaine public négatif. Ne pas anticiper une future mise à jour."
+    },
+    {
+      "id": "met-437112",
+      "title_original": "Bouquet of Sunflowers",
+      "artist": "Claude Monet",
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437112",
+      "isPublicDomain": false,
+      "primaryImage": "",
+      "primaryImageSmall": "",
+      "reason": "Refus de candidature à cette date : API institutionnelle sans image Open Access et statut domaine public négatif. Ne pas anticiper une future mise à jour."
+    }
+  ],
+  "checks": {
+    "api_individual": "7 réponses JSON exploitables ; 4 candidates et 3 exclusions ; 2 autres identifiants essayés non accessibles",
+    "api_search": "La documentation https://metmuseum.github.io/ indique v1.1/search depuis septembre 2026 ; requête paginée directe non accessible via web.",
+    "local_network": "curl code 6 sur collectionapi.metmuseum.org",
+    "local_browser": "Chromium minimal data: code 124, aucune recette V2",
+    "public_browser": "non effectué",
+    "publication": "aucune",
+    "hosting": "Render existant contrôlé : branche main, non modifié. Cloudflare Pages gratuit reste limité à 20 000 fichiers par site et 25 MiB par fichier (https://developers.cloudflare.com/pages/platform/limits/). GitHub Pages non autorisé pour un véritable site e-commerce (https://docs.github.com/fr/pages/getting-started-with-github-pages/github-pages-limits). Aucun hébergement configuré.",
+    "data_assertions": "10/10 contrôles de cohérence JSON en V8, sans test de téléchargement d’image, sans recette navigateur ni test de l’application."
+  }
+}
