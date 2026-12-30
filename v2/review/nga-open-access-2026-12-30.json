@@ -1,0 +1,216 @@
+{
+  "name": "La Fifoutheque",
+  "date": "2026-12-30",
+  "status": "review_only",
+  "scope": "Nouvelle source institutionnelle ; quatre notices et quatre aperçus affichés via le lecteur web, droits CC0 explicitement documentés. Aucune œuvre promue dans le catalogue final.",
+  "policy": "https://www.nga.gov/terms-and-notices",
+  "open_data": "https://www.nga.gov/artworks/free-images-and-open-access",
+  "records": [
+    {
+      "id": "nga-74796",
+      "institution": "National Gallery of Art, Washington",
+      "accession": "1992.9.1",
+      "title_fr": "Le Pont japonais",
+      "title_fr_reviewed": true,
+      "title_original": "The Japanese Footbridge",
+      "title_original_note": "Titre de la notice institutionnelle en anglais, non titre original autographe attesté.",
+      "artist": "Claude Monet",
+      "date": "1899",
+      "category": "Peinture — impressionnisme",
+      "source_url": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+      "original_dimensions": "81,3 × 101,6 cm (hauteur × largeur, hors cadre)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+      "rights": "CC0 — NGA Open Access",
+      "rights_verified": true,
+      "rights_url": "https://www.nga.gov/terms-and-notices",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+        "scope": "La notice déclare explicitement le média libre et dans le domaine public et renvoie à la politique Open Access, qui autorise la reproduction commerciale sous CC0 ; réserve des éventuels droits de tiers.",
+        "credit": "Courtesy National Gallery of Art, Washington"
+      },
+      "image_url": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!800,800/0/default.jpg",
+      "image_verified": false,
+      "web_visual_check": {
+        "checked_at": "2026-12-30",
+        "status": "aperçu institutionnel affiché et sujet concordant dans le lecteur web",
+        "scope": "Pas de téléchargement local, de SHA-256, de contrôle MIME ou de décodage du JPEG original ; non éligible à la promotion."
+      },
+      "geography": "France — Giverny",
+      "geography_verified": true,
+      "geography_evidence": "La notice situe le jardin d'eau créé par Monet à Giverny et indique que ce tableau représente son pont et son bassin.",
+      "geography_evidence_url": "https://www.nga.gov/artworks/74796-japanese-footbridge"
+    },
+    {
+      "id": "nga-106382",
+      "institution": "National Gallery of Art, Washington",
+      "accession": "1998.74.5",
+      "title_fr": "Autoportrait",
+      "title_fr_reviewed": true,
+      "title_original": "Self-Portrait",
+      "title_original_note": "Titre de la notice institutionnelle en anglais, non titre original autographe attesté.",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "category": "Peinture — postimpressionnisme",
+      "source_url": "https://www.nga.gov/artworks/106382-self-portrait",
+      "original_dimensions": "57,79 × 44,5 cm (hauteur × largeur, hors cadre)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.nga.gov/artworks/106382-self-portrait",
+      "rights": "CC0 — NGA Open Access",
+      "rights_verified": true,
+      "rights_url": "https://www.nga.gov/terms-and-notices",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "https://www.nga.gov/artworks/106382-self-portrait",
+        "scope": "La notice déclare explicitement le média libre et dans le domaine public et renvoie à la politique Open Access, qui autorise la reproduction commerciale sous CC0 ; réserve des éventuels droits de tiers.",
+        "credit": "Courtesy National Gallery of Art, Washington"
+      },
+      "image_url": "https://api.nga.gov/iiif/54ee6643-e0f9-4b92-a1d2-441e5108724d/full/!800,800/0/default.jpg",
+      "image_verified": false,
+      "web_visual_check": {
+        "checked_at": "2026-12-30",
+        "status": "aperçu institutionnel affiché et sujet concordant dans le lecteur web",
+        "scope": "Pas de téléchargement local, de SHA-256, de contrôle MIME ou de décodage du JPEG original ; non éligible à la promotion."
+      },
+      "place_of_creation": "Saint-Rémy-de-Provence",
+      "place_of_creation_source": "https://www.nga.gov/artworks/106382-self-portrait"
+    },
+    {
+      "id": "nga-61379",
+      "institution": "National Gallery of Art, Washington",
+      "accession": "1983.1.29",
+      "title_fr": "La Femme à l’ombrelle — Madame Monet et son fils",
+      "title_fr_reviewed": true,
+      "title_original": "Woman with a Parasol - Madame Monet and Her Son",
+      "title_original_note": "Titre de la notice institutionnelle en anglais, non titre original autographe attesté.",
+      "artist": "Claude Monet",
+      "date": "1875",
+      "category": "Peinture — impressionnisme",
+      "source_url": "https://www.nga.gov/artworks/61379-woman-parasol-madame-monet-and-her-son",
+      "original_dimensions": "100 × 81 cm (hauteur × largeur, hors cadre)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.nga.gov/artworks/61379-woman-parasol-madame-monet-and-her-son",
+      "rights": "CC0 — NGA Open Access",
+      "rights_verified": true,
+      "rights_url": "https://www.nga.gov/terms-and-notices",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "https://www.nga.gov/artworks/61379-woman-parasol-madame-monet-and-her-son",
+        "scope": "La notice déclare explicitement le média libre et dans le domaine public et renvoie à la politique Open Access, qui autorise la reproduction commerciale sous CC0 ; réserve des éventuels droits de tiers.",
+        "credit": "Courtesy National Gallery of Art, Washington"
+      },
+      "image_url": "https://api.nga.gov/iiif/99758d9d-c10b-4d02-a198-7e49afb1f3a6/full/!800,800/0/default.jpg",
+      "image_verified": false,
+      "web_visual_check": {
+        "checked_at": "2026-12-30",
+        "status": "aperçu institutionnel affiché et sujet concordant dans le lecteur web",
+        "scope": "Pas de téléchargement local, de SHA-256, de contrôle MIME ou de décodage du JPEG original ; non éligible à la promotion."
+      }
+    },
+    {
+      "id": "nga-43624",
+      "institution": "National Gallery of Art, Washington",
+      "accession": "1956.10.1",
+      "title_fr": "Le Chemin de fer",
+      "title_fr_reviewed": true,
+      "title_original": "The Railway",
+      "title_original_note": "Titre anglais de la notice ; la bibliographie d'expositions atteste également Le chemin de fer en 1884.",
+      "artist": "Édouard Manet",
+      "date": "1873",
+      "category": "Peinture",
+      "source_url": "https://www.nga.gov/artworks/43624-railway",
+      "original_dimensions": "93,3 × 111,5 cm (hauteur × largeur, hors cadre)",
+      "dimensions_verified": true,
+      "dimensions_source": "https://www.nga.gov/artworks/43624-railway",
+      "rights": "CC0 — NGA Open Access",
+      "rights_verified": true,
+      "rights_url": "https://www.nga.gov/terms-and-notices",
+      "rights_evidence": {
+        "checked_at": "2026-12-30",
+        "notice": "https://www.nga.gov/artworks/43624-railway",
+        "scope": "La notice déclare explicitement le média libre et dans le domaine public et renvoie à la politique Open Access, qui autorise la reproduction commerciale sous CC0 ; réserve des éventuels droits de tiers.",
+        "credit": "Courtesy National Gallery of Art, Washington"
+      },
+      "image_url": "https://api.nga.gov/iiif/57b84473-f6f3-4bab-ad88-344bb4d56fb7/full/!800,800/0/default.jpg",
+      "image_verified": false,
+      "web_visual_check": {
+        "checked_at": "2026-12-30",
+        "status": "aperçu institutionnel affiché et sujet concordant dans le lecteur web",
+        "scope": "Pas de téléchargement local, de SHA-256, de contrôle MIME ou de décodage du JPEG original ; non éligible à la promotion."
+      },
+      "geography": "France — Paris, pont de l’Europe",
+      "geography_verified": true,
+      "geography_evidence": "La notice identifie le pont de l’Europe et l'atelier de Manet dans la scène ; le pont est un lieu parisien.",
+      "geography_evidence_url": "https://www.nga.gov/artworks/43624-railway"
+    }
+  ],
+  "excluded_corse": [
+    {
+      "id": "nga-54117",
+      "title_original": "Nonza, Corsica",
+      "source_url": "https://www.nga.gov/artworks/54117-nonza-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-54115",
+      "title_original": "Calvi, Corsica",
+      "source_url": "https://www.nga.gov/artworks/54115-calvi-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-55176",
+      "title_original": "Gulf of Porto, Corsica",
+      "source_url": "https://www.nga.gov/artworks/55176-gulf-porto-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-61023",
+      "title_original": "Calanche of Piana, Corsica",
+      "source_url": "https://www.nga.gov/artworks/61023-calanche-piana-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-54116",
+      "title_original": "Corsica, Calanche",
+      "source_url": "https://www.nga.gov/artworks/54116-corsica-calanche",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-54114",
+      "title_original": "Pineta of Calvi, Corsica",
+      "source_url": "https://www.nga.gov/artworks/54114-pineta-calvi-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-144066",
+      "title_original": "Corsican Hillside",
+      "source_url": "https://www.nga.gov/artworks/144066-corsican-hillside",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    },
+    {
+      "id": "nga-52233",
+      "title_original": "Street at Corté, Corsica",
+      "source_url": "https://www.nga.gov/artworks/52233-street-corte-corsica",
+      "reason": "Média indiqué non téléchargeable par la notice institutionnelle ; autorisation commerciale non documentée. Ne pas importer."
+    }
+  ],
+  "checks": {
+    "data_checks": "4 identifiants, 4 URL d'images uniques, droits et dimensions documentés ; aucun indicateur image_verified activé.",
+    "local_image": "Téléchargement de nga-74796 via outil fichier : échec ; tentative HTTPS locale : résolution DNS api.nga.gov indisponible.",
+    "local_browser": "Chromium headless minimal data: interrompu après 12 s, aucune recette V2.",
+    "public_browser": "non effectué",
+    "unit_tests": "aucun nouveau test unitaire ; contrôle structurel du lot en JavaScript seulement",
+    "hosting": {
+      "sources": [
+        "https://developers.cloudflare.com/pages/functions/pricing/",
+        "https://developers.cloudflare.com/pages/platform/limits/",
+        "https://docs.github.com/fr/pages/getting-started-with-github-pages/github-pages-limits"
+      ],
+      "assessment": "Cloudflare Pages Free statique : requêtes statiques gratuites et illimitées, 20 000 fichiers et 25 MiB par fichier. Les 20 000 œuvres avec un aperçu local individuel plus HTML/JSON dépasseraient ce plafond. GitHub Pages n'est pas retenu pour une boutique commerciale. Aucun hébergement configuré."
+    },
+    "publication": false,
+    "expense": false,
+    "ai": false
+  }
+}
